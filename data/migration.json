@@ -33,38 +33,94 @@
   ],
   "services": [
     {
-      "name": "하수구 막힘",
-      "status": "verify"
+      "name": "하수구막힘",
+      "source": "user screenshot"
     },
     {
-      "name": "싱크대 막힘",
-      "status": "verify"
+      "name": "싱크대막힘",
+      "source": "user screenshot"
     },
     {
-      "name": "변기 막힘",
-      "status": "verify"
+      "name": "변기막힘",
+      "source": "user screenshot"
     },
     {
-      "name": "욕실 배관",
-      "status": "verify"
+      "name": "욕실·배수구막힘",
+      "source": "user screenshot"
     },
     {
-      "name": "배관 청소",
-      "status": "verify"
+      "name": "배관청소",
+      "source": "user screenshot"
     },
     {
       "name": "고압세척",
-      "status": "verify"
-    },
-    {
-      "name": "누수탐지",
-      "status": "verify"
+      "source": "user screenshot"
     }
   ],
-  "areas": [],
+  "areas": [
+    {
+      "name": "서울",
+      "source": "user screenshot",
+      "coverage": "주요 지역"
+    },
+    {
+      "name": "경기",
+      "source": "user screenshot",
+      "coverage": "주요 지역"
+    },
+    {
+      "name": "인천",
+      "source": "user screenshot",
+      "coverage": "주요 지역"
+    },
+    {
+      "name": "경남",
+      "source": "user screenshot",
+      "coverage": "주요 지역"
+    },
+    {
+      "name": "전남광주통합특별시",
+      "source": "user screenshot",
+      "coverage": "주요 지역"
+    }
+  ],
   "cases": [],
-  "prices": [],
+  "prices": [
+    {
+      "name": "싱크대 단순막힘",
+      "amount": 50000,
+      "currency": "KRW",
+      "source": "user screenshot"
+    },
+    {
+      "name": "아파트 배관막힘",
+      "amount": 150000,
+      "currency": "KRW",
+      "source": "user screenshot"
+    },
+    {
+      "name": "빌라·단독주택 배관막힘",
+      "amount": 200000,
+      "currency": "KRW",
+      "source": "user screenshot"
+    },
+    {
+      "name": "변기 단순막힘",
+      "amount": 50000,
+      "currency": "KRW",
+      "source": "user screenshot"
+    },
+    {
+      "name": "하수구 단순막힘",
+      "amount": 50000,
+      "currency": "KRW",
+      "source": "user screenshot"
+    }
+  ],
   "faq": [],
   "assets": [],
-  "contact": null
+  "contact": {
+    "phone": "010-9726-5024",
+    "source": "user screenshot"
+  }
 }
