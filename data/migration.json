@@ -1,0 +1,70 @@
+{
+  "source": "https://ghostpipe.co.kr/",
+  "status": "source-unavailable; provisional inventory from prior discussion, verify before release",
+  "routes": [
+    {
+      "path": "/",
+      "status": "unverified"
+    },
+    {
+      "path": "/service/",
+      "status": "unverified"
+    },
+    {
+      "path": "/area/",
+      "status": "unverified"
+    },
+    {
+      "path": "/case/",
+      "status": "unverified"
+    },
+    {
+      "path": "/tips/",
+      "status": "unverified"
+    },
+    {
+      "path": "/about/",
+      "status": "unverified"
+    },
+    {
+      "path": "/contact/",
+      "status": "unverified"
+    }
+  ],
+  "services": [
+    {
+      "name": "하수구 막힘",
+      "status": "verify"
+    },
+    {
+      "name": "싱크대 막힘",
+      "status": "verify"
+    },
+    {
+      "name": "변기 막힘",
+      "status": "verify"
+    },
+    {
+      "name": "욕실 배관",
+      "status": "verify"
+    },
+    {
+      "name": "배관 청소",
+      "status": "verify"
+    },
+    {
+      "name": "고압세척",
+      "status": "verify"
+    },
+    {
+      "name": "누수탐지",
+      "status": "verify"
+    }
+  ],
+  "areas": [],
+  "cases": [],
+  "prices": [],
+  "faq": [],
+  "assets": [],
+  "contact": null
+}
