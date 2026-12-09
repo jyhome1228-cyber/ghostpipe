@@ -1,0 +1,50 @@
+{
+  "productionOrigin": "https://ghostpipe.co.kr",
+  "publishApproved": false,
+  "routes": [
+    {
+      "path": "/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/drain/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/sink/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/toilet/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/bathroom/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/cleaning/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/service/jetting/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/area/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/price/",
+      "status": "hold-source-verification"
+    },
+    {
+      "path": "/case/",
+      "status": "hold-empty-content"
+    },
+    {
+      "path": "/tips/",
+      "status": "hold-empty-content"
+    }
+  ]
+}
