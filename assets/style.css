@@ -170,3 +170,77 @@ body:has(.site-callbar){padding-bottom:calc(76px + env(safe-area-inset-bottom,0p
 .detail-related{display:flex;align-items:center;justify-content:space-between;gap:24px}.detail-related h2{margin-bottom:8px}.detail-related p{margin:0;color:var(--muted)}.detail-related .actions{margin:0}
 @media(max-width:900px){.service-detail-body{gap:28px;grid-template-columns:minmax(0,1fr) 260px}.service-intro-grid{gap:20px}.side-phone{font-size:24px}}
 @media(max-width:700px){.service-detail-hero{padding:20px 0 24px}.service-intro-grid{grid-template-columns:1fr;gap:14px;min-height:0}.service-detail-hero .service-lead{font-size:19px!important}.service-detail-art svg{max-width:220px}.service-detail-body{grid-template-columns:1fr;gap:24px}.detail-block h2{font-size:23px}.detail-block p{font-size:15px}.detail-cost .detail-price{padding:16px}.detail-cost .detail-price strong{font-size:28px}.detail-related{flex-direction:column;align-items:flex-start}.side-contact{padding:20px}}
+
+/* UI10 — responsive audit: intrinsic sizing, readable Korean and safe fixed navigation */
+html{scroll-padding-bottom:92px;-webkit-text-size-adjust:100%}
+main,section,article,aside,.shell,.hero-copy,.footer-main>*{min-width:0}
+img{max-width:100%}
+h1,h2,h3,p{overflow-wrap:break-word;word-break:keep-all}
+.crumb{overflow-wrap:anywhere;line-height:1.6}
+.site-header #navlinks{min-width:0}
+.site-header .service-nav{overscroll-behavior-inline:contain}
+.site-header .menu{min-width:44px;min-height:44px;margin-left:0}
+.area-card-name{min-width:0}
+.area-card-name h3{overflow-wrap:anywhere}
+.quote-result,.quote-layout>*,.content-filters>*{min-width:0}
+.quote-option span{min-width:0;overflow-wrap:anywhere}
+.price-ledger .price-card strong{font-size:clamp(22px,2.2vw,32px)}
+.footer-contact .footer-phone{font-size:clamp(20px,2.1vw,30px)}
+body:has(.site-callbar){padding-bottom:calc(77px + env(safe-area-inset-bottom,0px))}
+@media(max-width:1100px){
+  .site-header #navlinks{max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto}
+  .site-header .service-nav a{min-height:48px}
+}
+@media(min-width:701px) and (max-width:900px){
+  .hero-v2 .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);min-height:350px}
+  .hero-v2 h1{font-size:32px}
+  .price-ledger{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .price-ledger .price-card{border-bottom:1px solid var(--line)}
+  .price-ledger .price-card:nth-child(3){border-right:0}
+  .price-ledger .price-card:last-child{border-right:1px solid var(--line)}
+  .service-showcase .service-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .area-showcase .area-feature{grid-template-columns:1fr}
+  .area-feature-list{border-left:1px solid var(--line);border-top:0}
+  .service-detail-body{grid-template-columns:minmax(0,1fr) 240px;gap:24px}
+  .quote-layout{grid-template-columns:1fr}
+  .quote-result{position:static}
+}
+@media(max-width:700px){
+  html{scroll-padding-top:126px;scroll-padding-bottom:82px}
+  body:has(.site-callbar){padding-bottom:calc(67px + env(safe-area-inset-bottom,0px))}
+  .site-header #navlinks{max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px)}
+  .site-header .service-nav a{min-height:46px}
+  .site-header .nav{grid-template-columns:minmax(0,1fr) auto}
+  .header-actions{min-width:0}
+  .hero-v2 .hero-grid{padding-block:30px 24px}
+  .hero-v2 .intro br{display:none}
+  .hero-v2 .hero-art img{max-width:min(100%,290px)}
+  .hero-v2 .actions,.service-detail-hero .actions{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);width:100%}
+  .hero-v2 .actions .btn,.service-detail-hero .actions .btn{min-width:0;white-space:normal;text-align:center;padding-inline:10px;font-size:14px}
+  .service-tiles .tile-copy h3{overflow-wrap:anywhere}
+  .service-tiles .tile-art{width:100%;max-width:190px}
+  .price-ledger .price-card strong{font-size:clamp(22px,6vw,28px)}
+  .area-filter-buttons button{min-height:44px}
+  .area-ledger .area-card .textlink{min-height:44px}
+  .tips-feature{flex-wrap:wrap}
+  .case-empty-strip .btn{white-space:normal;text-align:center}
+  .detail-related .actions{width:100%}
+  .detail-related .actions .btn{flex:1;text-align:center}
+  .footer-links a{display:block;padding-block:3px}
+  .site-callbar .callbar-phone,.site-callbar .callbar-price{min-height:48px}
+  .content-filters input,.content-filters select,.area-search{font-size:16px}
+}
+@media(max-width:360px){
+  .shell{width:calc(100% - 28px)}
+  .site-header .brand{font-size:18px}
+  .header-phone{font-size:12px;padding:7px 8px}
+  .site-header .menu{padding:6px;min-width:40px}
+  .hero-v2 h1{font-size:25px}
+  .service-tiles .tile-copy h3{font-size:15px}
+  .service-tiles .tile-copy p{font-size:12px}
+  .area-feature-list{padding:16px}
+  .area-ledger .area-card h3{font-size:15px}
+  .site-callbar .callbar-phone{font-size:14px;gap:5px}
+  .site-callbar .callbar-price{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.service-tiles .service-tile:hover .tile-art{transform:none}}
