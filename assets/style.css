@@ -266,3 +266,13 @@ body:has(.site-callbar){padding-bottom:calc(77px + env(safe-area-inset-bottom,0p
 }
 @media(hover:none){.service-tiles .service-tile:hover{filter:none}.service-tiles .service-tile:hover .tile-art{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* UI12 — final static review fixes */
+.site-header .service-nav a[aria-current=page]{box-shadow:inset 0 -2px var(--brand)}
+.site-header #navlinks a[aria-current=page]{text-decoration:underline;text-underline-offset:8px}
+.service-tiles .tile-action>span{margin-top:0}
+.price-ledger .price-card h3{overflow-wrap:anywhere}
+.area-links strong{min-width:0;overflow-wrap:anywhere}
+.site-callbar .callbar-phone:focus-visible,.header-phone:focus-visible{outline-offset:2px}
+@media(min-width:701px) and (max-width:900px){.price-ledger .price-card:nth-child(n+4){border-bottom:0}.price-ledger .price-card:last-child{border-right:0}}
+@media(max-width:700px){.site-header .brand{overflow-wrap:normal}.service-detail-hero .actions .btn{line-height:1.4}.area-filter-buttons{max-width:100%}.area-filter-buttons button{white-space:normal;overflow-wrap:anywhere}.price-ledger .price-card strong{font-size:clamp(20px,5.6vw,28px)}.footer-main>*{overflow-wrap:anywhere}}
