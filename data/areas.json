@@ -1,5 +1,208 @@
 {
   "source": "https://ghostpipe.co.kr/area/",
-  "status": "source inaccessible; district inventory pending",
-  "districts": []
+  "status": "30 representative listings recovered from screenshot; remaining names and legacy URLs pending",
+  "districts": [
+    {
+      "region": "서울",
+      "name": "강서구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "서울",
+      "name": "구로구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "서울",
+      "name": "강동구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "서울",
+      "name": "강북구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "서울",
+      "name": "관악구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "서울",
+      "name": "성북구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "부천",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "파주",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "일산",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "광명",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "김포",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경기",
+      "name": "하남",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "인천",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "강화군",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "검단구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "계양구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "남동구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "인천",
+      "name": "미추홀구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "거제",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "남해군",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "사천",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "진주",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "창원 마산합포구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "경남",
+      "name": "창원 마산회원구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "광산구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "광양",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "나주",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "남구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "담양군",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    },
+    {
+      "region": "전남광주통합특별시",
+      "name": "동구",
+      "status": "verified",
+      "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified"
+    }
+  ],
+  "reportedTotals": [
+    {
+      "region": "서울",
+      "total": 25
+    },
+    {
+      "region": "경기",
+      "total": 52
+    },
+    {
+      "region": "인천",
+      "total": 12
+    },
+    {
+      "region": "경남",
+      "total": 10
+    },
+    {
+      "region": "전남광주통합특별시",
+      "total": 14
+    }
+  ]
 }
