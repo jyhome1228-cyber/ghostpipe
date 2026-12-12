@@ -1,0 +1,3 @@
+# Ghostpipe UI design system
+
+UI01: shared CSS tokens and typography, based on the user-selected KCCI-style reference: solid color blocks, restrained corners, organized spacing. Brand blue #1040AB retained; supporting blue values are provisional. Max content width 1440px, desktop gutter 48px, tablet 32px, mobile 18px. Pretendard, -3% tracking, main heading up to 44px, section heading up to 32px, body 16px. No decorative gradients or shadows for common surfaces. Keep focus indicators and reduced-motion support. Existing HTML, content, routes and functionality remain unchanged in UI01. UI02 header, UI03 hero illustration, UI04 price section and UI05 service color blocks are separate tasks. Original logo and photographs are pending. Browser verification required.
