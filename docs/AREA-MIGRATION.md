@@ -1,0 +1,3 @@
+# Region migration
+
+Original area page inaccessible on 2026-12-12. Do not infer actual coverage from administrative boundaries. The existing five broad labels are retained from supplied screenshot. Add entries to data/areas.json only after source or operator verification, with name, region (exact existing label), status: verified, source, and optional legacyPath. Search displays only verified records. Empty results do not establish unavailability. Before generating static district landing pages, verify legacy URLs, distinct local content, actual coverage and approval. No district pages or SEO indexing enabled yet.
