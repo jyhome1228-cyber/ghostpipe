@@ -73,3 +73,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .band .price-ledger + p{margin-top:16px}
 @media(max-width:1050px){.price-ledger .price-card{padding:18px 14px}.price-ledger .price-card strong{font-size:27px}}
 @media(max-width:700px){.price-section{padding-block:26px}.price-section .price-heading{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}.price-section .price-heading h2{font-size:24px}.price-link{min-height:42px;padding:8px 12px}.price-ledger{grid-template-columns:repeat(2,minmax(0,1fr))}.price-ledger .price-card{min-height:96px;padding:16px;border-bottom:1px solid #dce2ea}.price-ledger .price-card:nth-child(even){border-right:0}.price-ledger .price-card:last-child{grid-column:1/-1;border-bottom:0;min-height:76px;flex-direction:row;align-items:center;gap:10px}.price-ledger .price-card:last-child h3{margin:0}.price-ledger .price-card strong{font-size:28px}.price-ledger .price-card h3{font-size:14px}.price-ledger .price-card small{font-size:15px}}
+
+/* UI05 — illustrated service color blocks */
+.service-showcase .service-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.service-tiles .service-tile{position:relative;display:flex;flex-direction:column;align-items:stretch;min-width:0;min-height:260px;padding:24px 26px 18px;border:0;border-radius:0;overflow:hidden;color:var(--tile-ink);background:var(--tile-bg);transition:filter .2s}
+.tile-1{--tile-bg:#d9eaff;--tile-ink:#163b91}.tile-2{--tile-bg:#163b91;--tile-ink:#fff}.tile-3{--tile-bg:#e8f1ff;--tile-ink:#163b91}.tile-4{--tile-bg:#eef3f9;--tile-ink:#163b91}.tile-5{--tile-bg:#1040ab;--tile-ink:#fff}.tile-6{--tile-bg:#d2e3fa;--tile-ink:#163b91}
+.service-tiles .service-tile:hover{background:var(--tile-bg);filter:brightness(.97)}
+.service-tiles .tile-copy{position:relative;z-index:1}.service-tiles .tile-copy h3{font-size:23px;line-height:1.35;font-weight:750;margin:0 0 7px;color:inherit;word-break:keep-all}.service-tiles .tile-copy p{font-size:14px;line-height:1.5;color:inherit;margin:0;word-break:keep-all}
+.service-tiles .tile-art{align-self:flex-end;display:block;width:65%;max-width:240px;height:auto;margin:6px 0 0;flex:0 0 auto;transform-origin:center;transition:transform .22s ease}
+.service-tiles .service-tile:hover .tile-art{transform:translateY(-4px)}
+.service-tiles .tile-action{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:13px;font-weight:650;color:inherit}.service-tiles .tile-action span{font-size:22px;line-height:1;color:inherit}
+.service-tiles .service-tile:focus-visible{outline-offset:-4px;outline-color:#6395ef}
+@media(max-width:1050px){.service-tiles .service-tile{min-height:230px;padding:20px}.service-tiles .tile-copy h3{font-size:20px}}
+@media(max-width:700px){.service-showcase .service-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.service-tiles .service-tile{min-height:218px;padding:15px}.service-tiles .tile-copy h3{font-size:17px}.service-tiles .tile-copy p{font-size:13px}.service-tiles .tile-art{width:90%;margin-top:12px}.service-tiles .tile-action{font-size:12px}}
+@media(max-width:360px){.service-tiles .service-tile{padding:12px}.service-tiles .tile-copy h3{font-size:16px}}
