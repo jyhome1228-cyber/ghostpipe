@@ -45,6 +45,10 @@
     {
       "path": "/tips/",
       "status": "hold-empty-content"
+    },
+    {
+      "path": "/faq/",
+      "status": "hold-source-verification"
     }
   ]
 }
