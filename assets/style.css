@@ -279,3 +279,14 @@ body:has(.site-callbar){padding-bottom:calc(77px + env(safe-area-inset-bottom,0p
 
 /* V2-01 — practical consultation guidance */
 .consultation-guide{padding-top:12px}.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--brand);background:var(--surface)}.guide-grid article{padding:26px;border-right:1px solid var(--line)}.guide-grid article:last-child{border:0}.guide-index{color:var(--brand);font-size:13px;font-weight:750}.guide-grid h3{margin:9px 0 10px;font-size:19px}.guide-grid p,.guide-caution p{font-size:15px;line-height:1.75;color:var(--muted);margin:0}.guide-caution{padding:20px 0;border-bottom:1px solid var(--line)}.guide-caution strong{display:block;margin-bottom:5px}.guide-actions{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}.service-tiles .tile-copy p{max-width:30ch}@media(max-width:700px){.guide-grid{grid-template-columns:1fr}.guide-grid article{padding:20px;border-right:0;border-bottom:1px solid var(--line)}.guide-grid p,.guide-caution p{font-size:14px}.guide-actions .btn{flex:1}.consultation-guide{padding-top:0}}
+
+/* V2-02 — service-specific editorial content */
+.symptom-list,.cause-list{list-style:none;padding:0;margin:0 0 14px}
+.symptom-list li,.cause-list li{position:relative;padding:13px 12px 13px 32px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
+.symptom-list li::before,.cause-list li::before{content:"";position:absolute;left:9px;top:22px;width:7px;height:7px;background:var(--brand)}
+.symptom-list{border-top:2px solid var(--brand);background:var(--surface)}
+.cause-list li::before{width:5px;height:5px;top:24px;background:var(--muted)}
+.detail-block .service-disclaimer{font-size:14px;color:var(--muted);margin-bottom:0}
+.service-caution{padding:20px 24px;background:var(--brand-soft);border-left:3px solid var(--brand)}
+.service-caution p{margin:0;color:var(--ink)}
+@media(max-width:700px){.symptom-list li,.cause-list li{font-size:15px;padding:12px 10px 12px 28px}.service-caution{padding:16px}.detail-block .service-disclaimer{font-size:13px}}
