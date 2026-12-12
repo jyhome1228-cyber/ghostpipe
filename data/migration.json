@@ -55,6 +55,10 @@
     {
       "name": "고압세척",
       "source": "user screenshot"
+    },
+    {
+      "name": "누수탐지",
+      "source": "2026-12-12 existing service screenshot"
     }
   ],
   "areas": [
@@ -200,5 +204,12 @@
   "contact": {
     "phone": "010-9726-5024",
     "source": "user screenshot"
+  },
+  "company": {
+    "name": "쿨컴퍼니",
+    "representative": "박규리",
+    "registrationNumber": "473-15-03096",
+    "tagline": "막힘이 유령처럼 사라집니다",
+    "source": "2026-12-12 existing footer screenshot"
   }
 }
