@@ -1,0 +1,46 @@
+{
+  "source": "https://ghostpipe.co.kr/area/",
+  "status": "awaiting original full area inventory",
+  "reportedTotal": 113,
+  "imported": 30,
+  "pending": 83,
+  "regions": [
+    {
+      "region": "서울",
+      "total": 25,
+      "imported": 6,
+      "pending": 19
+    },
+    {
+      "region": "경기",
+      "total": 52,
+      "imported": 6,
+      "pending": 46
+    },
+    {
+      "region": "인천",
+      "total": 12,
+      "imported": 6,
+      "pending": 6
+    },
+    {
+      "region": "경남",
+      "total": 10,
+      "imported": 6,
+      "pending": 4
+    },
+    {
+      "region": "전남광주통합특별시",
+      "total": 14,
+      "imported": 6,
+      "pending": 8
+    }
+  ],
+  "requiredFields": [
+    "region",
+    "name",
+    "legacyPath",
+    "source"
+  ],
+  "notes": "Counts refer to original website listings, not independently verified live coverage. Do not invent missing names or URLs."
+}
