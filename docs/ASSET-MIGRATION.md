@@ -1,0 +1,3 @@
+# Brand asset migration
+
+Temporary ghost symbol: cropped from user-supplied 2026-12-09 homepage screenshot, 48x48 raster, embedded in CSS. Text wordmark remains live text. Not an original master or vector; replace before final release. Original website access failed in external retrieval and DNS lookup in this session. No original field photos or logo master retrieved. Preserve existing illustrated hero until authorized clean photos are available. Obtain original logo SVG/PNG, hero photo, case images with corresponding case records, and verified source URLs; do not use screenshot background with overlaid text as a clean field photo. Confirm permissions and mobile visual quality before release.
