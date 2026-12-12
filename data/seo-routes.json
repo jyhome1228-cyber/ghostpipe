@@ -49,6 +49,126 @@
     {
       "path": "/faq/",
       "status": "hold-source-verification"
+    },
+    {
+      "path": "/area/seoul/gangseo/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/seoul/guro/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/seoul/gangdong/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/seoul/gangbuk/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/seoul/gwanak/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/seoul/seongbuk/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/bucheon/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/paju/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/ilsan/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/gwangmyeong/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/gimpo/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeonggi/hanam/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/incheon/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/ganghwa/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/geomdan/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/gyeyang/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/namdong/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/incheon/michuhol/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/geoje/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/namhae/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/sacheon/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/jinju/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/masanhappo/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gyeongnam/masanhoewon/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/gwangsan/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/gwangyang/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/naju/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/namgu/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/damyang/",
+      "status": "hold-local-content-and-legacy-url-verification"
+    },
+    {
+      "path": "/area/gwangju-jeonnam/donggu/",
+      "status": "hold-local-content-and-legacy-url-verification"
     }
   ]
 }
