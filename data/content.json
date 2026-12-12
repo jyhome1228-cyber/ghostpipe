@@ -1,4 +1,61 @@
 {
   "cases": [],
-  "tips": []
+  "tips": [
+    {
+      "id": "slow-drain",
+      "title": "하수구 물이 느리게 빠질 때 확인할 사항",
+      "service": "drain",
+      "summary": "배수구 주변에 눈에 보이는 이물질이 있는지 확인하세요. 물이 여러 곳에서 동시에 역류한다면 공용 또는 연결 배관에 문제가 있을 수 있습니다.",
+      "url": "tips/slow-drain/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "sink-care",
+      "title": "싱크대 배수 불량과 기름때 관리",
+      "service": "sink",
+      "summary": "음식물 찌꺼기와 기름은 배수구로 흘려보내지 않고 별도로 처리하세요. 거름망에 쌓인 음식물을 자주 비우는 것이 좋습니다.",
+      "url": "tips/sink-care/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "toilet-overflow",
+      "title": "변기 물이 넘칠 때 주의사항",
+      "service": "toilet",
+      "summary": "수위가 높아진 상태에서 물을 반복해서 내리면 넘칠 수 있습니다. 변기 사용을 중단하세요.",
+      "url": "tips/toilet-overflow/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "bathroom-care",
+      "title": "욕실 배수구 관리 방법",
+      "service": "bathroom",
+      "summary": "눈에 보이는 머리카락과 비누 찌꺼기를 정기적으로 제거하세요. 배수구 안쪽에 날카로운 도구를 무리하게 넣지 마세요.",
+      "url": "tips/bathroom-care/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "repeated-clog",
+      "title": "배관 막힘이 반복되는 경우",
+      "service": "cleaning",
+      "summary": "막힘이 해결된 뒤에도 증상이 반복된다면 연결 배관의 오염 또는 구조 문제 등 여러 원인을 고려할 수 있습니다.",
+      "url": "tips/repeated-clog/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "jetting-guide",
+      "title": "고압세척을 상담하기 전에 알아둘 점",
+      "service": "jetting",
+      "summary": "고압세척은 물의 압력을 활용해 배관 내부의 오염물을 제거하는 방식입니다. 배관의 재질과 상태에 따라 적합성이 달라집니다.",
+      "url": "tips/jetting-guide/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    },
+    {
+      "id": "leak-signs",
+      "title": "누수가 의심되는 대표적인 증상",
+      "service": "leak",
+      "summary": "수도요금의 갑작스러운 증가, 벽이나 바닥의 습기, 천장 물자국 등이 누수 의심 증상일 수 있습니다.",
+      "url": "tips/leak-signs/",
+      "source": "신규 작성 일반 배관 안내; 기존 게시글 아님"
+    }
+  ]
 }
