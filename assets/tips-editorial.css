@@ -5,10 +5,6 @@
   padding-block: 46px 54px;
 }
 
-.tips-pages .tips-hero-index {
-  min-height: 380px;
-}
-
 .tips-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(160px, 30%);
