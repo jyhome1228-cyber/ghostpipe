@@ -14,6 +14,8 @@
 }
 
 .about-hero .eyebrow { margin: 0 0 10px; }
+.about-page .about-hero h1 { font-size: clamp(22px, 2.1vw, 28px); }
+.about-page h2 { font-size: clamp(20px, 1.47vw, 22.5px); }
 .about-hero-copy p:not(.eyebrow), .about-dispatch p { max-width: 51ch; }
 
 .about-hero-art {
