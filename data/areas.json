@@ -7,7 +7,9 @@
       "name": "강서구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/gangseo/"
+      "path": "area/seoul/gangseo/",
+      "neighborhoods": ["가양동", "개화동", "공항동", "과해동", "내발산동", "등촌동", "마곡동", "방화동", "염창동", "오곡동", "오쇠동", "외발산동", "화곡동"],
+      "neighborhoodAliases": ["등촌1동", "등촌2동", "등촌3동", "화곡본동", "화곡1동", "화곡2동", "화곡3동", "화곡4동", "화곡6동", "화곡8동", "우장산동", "가양1동", "가양2동", "가양3동", "발산1동", "방화1동", "방화2동", "방화3동"]
     },
     {
       "region": "서울",

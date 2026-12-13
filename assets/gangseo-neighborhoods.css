@@ -1,0 +1,34 @@
+.gangseo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.gangseo-neighborhoods {
+  scroll-margin-top: 12px;
+}
+
+.gangseo-dong-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 8px;
+  margin: 16px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.gangseo-dong-list li {
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f6f8fc;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.gangseo-neighborhoods .gangseo-dong-note {
+  color: var(--muted);
+  font-size: 14px;
+}
