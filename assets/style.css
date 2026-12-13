@@ -527,3 +527,102 @@ h2{font-weight:720;letter-spacing:-.035em}
     gap: 5px;
   }
 }
+
+/* Service shortcut dock */
+html:has(.service-quick) {
+  scroll-padding-top: 90px;
+}
+
+.site-header .service-quick {
+  position: fixed;
+  inset-inline-end: max(14px, env(safe-area-inset-right));
+  bottom: calc(89px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+}
+
+.service-quick-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #d6e2f4;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--brand);
+  box-shadow: 0 4px 16px #12295518;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.service-quick-toggle:hover,
+.service-quick-toggle[aria-expanded=true] {
+  background: #eef4ff;
+}
+
+.site-header .service-quick .service-nav {
+  display: none;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+  width: 156px;
+  min-height: 0;
+  max-height: min(380px, calc(100dvh - 222px));
+  margin: 0;
+  padding: 6px;
+  overflow: auto;
+  border: 1px solid #dce6f4;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 22px #12295518;
+}
+
+.site-header .service-quick[data-open] .service-nav {
+  display: flex;
+}
+
+.site-header .service-quick .service-nav a {
+  flex: 0 0 auto;
+  justify-content: flex-start;
+  gap: 6px;
+  min-height: 40px;
+  padding: 4px 5px;
+  font-size: 13px;
+}
+
+.site-header .service-quick .service-nav svg {
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+}
+
+@media (max-width: 700px) {
+  .site-header .service-quick {
+    bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (min-width: 1800px) and (min-height: 560px) {
+  .site-header .service-quick {
+    inset-inline-end: max(12px, env(safe-area-inset-right));
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+  }
+
+  .site-header .service-quick .service-nav {
+    display: flex;
+    max-height: none;
+  }
+
+  .service-quick-toggle {
+    display: none;
+  }
+}
