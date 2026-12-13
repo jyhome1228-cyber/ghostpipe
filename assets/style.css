@@ -681,13 +681,8 @@ html:has(.service-quick) {
   inset: 0 auto auto 0;
   z-index: 30;
   display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  border: 1px solid #dce6f5;
-  border-radius: 9px;
-  background: #fff;
-  box-shadow: 0 2px 8px #102d6819;
+  width: 23px;
+  height: 23px;
   pointer-events: none;
   user-select: none;
 }

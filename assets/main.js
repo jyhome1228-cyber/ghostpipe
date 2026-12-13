@@ -102,9 +102,9 @@
     }
 
     if (!mascot) createMascot();
-    const edge = 48;
-    targetX = event.clientX + (event.clientX < innerWidth - edge ? 16 : -46);
-    targetY = event.clientY + (event.clientY < innerHeight - edge ? 16 : -46);
+    const edge = 41;
+    targetX = event.clientX + (event.clientX < innerWidth - edge ? 16 : -39);
+    targetY = event.clientY + (event.clientY < innerHeight - edge ? 16 : -39);
     if (mascot.hidden) {
       x = targetX;
       y = targetY;
@@ -127,4 +127,15 @@
   document.documentElement.addEventListener('pointerleave', hide);
   window.addEventListener('blur', hide);
   enabled.addEventListener('change', hide);
+})();
+
+(() => {
+  const script = document.currentScript;
+  if (!script?.src || document.querySelector('link[rel~="icon"]')) return;
+
+  const favicon = document.createElement('link');
+  favicon.rel = 'icon';
+  favicon.type = 'image/svg+xml';
+  favicon.href = new URL('favicon.svg', script.src).href;
+  document.head.append(favicon);
 })();
