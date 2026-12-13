@@ -59,7 +59,7 @@
 .case-lightbox img {
   display: block;
   width: 100%;
-  height: min(82dvh, calc(100dvh - 140px));
+  height: min(82dvh, calc(100dvh - 156px));
   object-fit: contain;
 }
 .case-lightbox button {
