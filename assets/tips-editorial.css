@@ -95,14 +95,33 @@
 }
 
 .tips-pages .content-filters {
-  max-width: 760px;
   padding: 14px 16px;
 }
 
-.tips-pages .guide-thumb {
-  height: 144px;
-  aspect-ratio: auto;
+.tips-pages .content-grid .guide-thumb {
+  position: relative;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 2 / 1;
+  background: #edf3fa;
 }
+
+.tips-pages .content-grid .guide-thumb img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center var(--guide-photo-focus, 52%);
+}
+
+.tips-pages .guide-thumb[data-service="drain"],
+.tips-pages .guide-thumb[data-service="bathroom"] {
+  --guide-photo-focus: 76%;
+}
+
+.tips-pages .guide-thumb[data-service="sink"] { --guide-photo-focus: 66%; }
+.tips-pages .guide-thumb[data-service="toilet"] { --guide-photo-focus: 46%; }
 
 .tips-pages .case-card-body .textlink { align-self: flex-start; }
 
@@ -123,15 +142,6 @@
   }
 
   .guide-jump { margin-bottom: 24px; }
-}
-
-.tips-pages .content-grid .guide-thumb,
-.tips-pages .content-grid .guide-thumb img {
-  background: #fff;
-}
-
-.tips-pages .content-grid .guide-thumb {
-  border-bottom: 1px solid #edf0f4;
 }
 
 .tips-pages .case-card-body .textlink {

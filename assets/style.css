@@ -951,10 +951,7 @@ html:has(.service-quick) { scroll-padding-top: 104px; }
 
 @media (min-width: 1140px) {
   .gp-home .service-showcase .service-tiles {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
   }
-
-  .gp-home .service-tiles .service-tile { grid-column: span 2; }
-  .gp-home .service-tiles .service-tile:nth-child(5) { grid-column: 2 / span 2; }
 }
