@@ -4,10 +4,10 @@
 
   const slides = Array.from(hero.querySelectorAll('[data-hero-slide]'));
   const controls = hero.querySelector('[data-hero-controls]');
-  const indicator = hero.querySelector('[data-hero-indicator]');
+  const selectors = Array.from(hero.querySelectorAll('[data-hero-select]'));
   const status = hero.querySelector('[data-hero-status]');
   const play = hero.querySelector('[data-hero-play]');
-  if (slides.length < 2 || !controls || !indicator || !status || !play) return;
+  if (slides.length < 2 || !controls || selectors.length !== slides.length || !status || !play) return;
 
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0;
@@ -16,14 +16,16 @@
   let timer;
 
   function show(index, announce) {
+    if (index === active) return;
     const previous = slides[active];
+    selectors[active].removeAttribute('aria-current');
     previous.hidden = true;
     delete previous.dataset.heroCurrent;
     active = (index + slides.length) % slides.length;
     const next = slides[active];
     next.hidden = false;
     next.dataset.heroCurrent = '';
-    indicator.textContent = (active + 1) + ' / ' + slides.length;
+    selectors[active].setAttribute('aria-current', 'true');
     if (announce) status.textContent = next.querySelector('.home-hero-eyebrow').textContent;
   }
 
@@ -39,14 +41,15 @@
 
   function setPlaying(next) {
     playing = next;
-    play.textContent = playing ? '일시정지' : '자동 재생';
+    play.dataset.playing = String(playing);
+    play.setAttribute('aria-label', playing ? '자동 전환 일시정지' : '자동 전환 재생');
     schedule();
   }
 
-  for (const button of hero.querySelectorAll('[data-hero-step]')) {
+  for (const button of selectors) {
     button.addEventListener('click', () => {
       setPlaying(false);
-      show(active + Number(button.dataset.heroStep), true);
+      show(Number(button.dataset.heroSelect), true);
     });
   }
 
