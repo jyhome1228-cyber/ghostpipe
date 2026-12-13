@@ -786,7 +786,7 @@ html:has(.service-quick) {
 @media(max-width:700px){.site-header .nav,.site-footer .footer-main,.site-footer .footer-bottom,.site-footer .footer-coverage{width:calc(100% - 28px)}.site-header .nav{min-height:64px;gap:8px}.site-header #navlinks{padding-inline:14px}.site-header .header-phone{padding:8px 10px;min-height:40px;font-size:13px}.site-footer .footer-main{padding-block:30px 24px;gap:24px 16px}.site-footer .footer-identity p,.site-footer .footer-links a{font-size:13px}.site-footer .footer-bottom{flex-wrap:wrap;gap:8px}}
 
 /* UI03 — consistent service artwork across home, catalog and detail */
-.service-overview-grid.svc-catalog .overview-service{border:1px solid #e1e6ee;border-radius:12px;background:#fff;overflow:hidden}.svc-catalog .overview-art{display:block;aspect-ratio:12/5;height:auto;min-height:0;padding:0;overflow:hidden;background:#e8f1ff}.svc-catalog .overview-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% var(--photo-focus,50%)}.svc-catalog .overview-copy{gap:0}.svc-catalog .svc-more{border-top:1px solid var(--line);padding-block:14px 0}.service-detail-art img.tile-art{display:block;width:min(100%,400px);height:auto;aspect-ratio:240/155;object-fit:contain;margin:0 auto}.gp-home .service-tiles img.tile-art{display:block;width:min(100%,240px);height:124px;object-fit:contain;margin:12px 0 0 auto;align-self:flex-end}.gp-home .service-tiles .service-tile:last-child:nth-child(7) img.tile-art{height:150px;margin:0;justify-self:end}.gp-home .service-tiles .tile-action{color:inherit!important}.gp-home .service-tiles .tile-2 .tile-action,.gp-home .service-tiles .tile-5 .tile-action{color:#fff!important}.gp-home .service-tiles .tile-action span{color:inherit!important}.gp-home .service-tiles .service-tile:focus-visible,.svc-catalog .overview-art:focus-visible{outline:2px solid #417ee0;outline-offset:3px}.service-detail-art{animation:none}@media(max-width:700px){.service-detail-art img.tile-art{width:min(100%,240px)}.gp-home .service-tiles img.tile-art{height:100px;margin-top:8px}.gp-home .service-tiles .service-tile:last-child:nth-child(7) img.tile-art{height:110px}}
+.service-overview-grid.svc-catalog .overview-service{border:1px solid #e1e6ee;border-radius:12px;background:#fff;overflow:hidden}.svc-catalog .overview-art{display:block;aspect-ratio:12/5;height:auto;min-height:0;padding:0;overflow:hidden;background:#e8f1ff}.svc-catalog .overview-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% var(--photo-focus,50%)}.svc-catalog .overview-copy{gap:0}.svc-catalog .svc-more{border-top:1px solid var(--line);padding-block:14px 0}.service-detail-art img.tile-art{display:block;width:min(100%,400px);height:auto;aspect-ratio:240/155;object-fit:contain;margin:0 auto}.gp-home .service-tiles .tile-action{color:inherit!important}.gp-home .service-tiles .tile-2 .tile-action,.gp-home .service-tiles .tile-5 .tile-action{color:#fff!important}.gp-home .service-tiles .tile-action span{color:inherit!important}.gp-home .service-tiles .service-tile:focus-visible,.svc-catalog .overview-art:focus-visible{outline:2px solid #417ee0;outline-offset:3px}.service-detail-art{animation:none}@media(max-width:700px){.service-detail-art img.tile-art{width:min(100%,240px)}}
 
 /* Page titles provide the visible location context. */
 .crumb {
@@ -887,3 +887,70 @@ html:has(.service-quick) { scroll-padding-top: 104px; }
 @container (min-width:380px){:where(.svc-method-grid article,.overview-copy,.guide-grid article,.tile-copy,.faq-answer,.side-contact) .meaning-line{display:block}}
 @media(max-width:900px){:root{--detail-space:24px;--heading-gap:12px}.meaning-line{display:inline}.detail-block>p{line-height:1.75}}
 @media(max-width:700px){:root{--detail-space:22px;--copy-gap:10px}.detail-block .service-disclaimer{font-size:13px}.svc-catalog .overview-copy h2{margin-bottom:8px}.svc-facts>div{padding-block:10px}.detail-block>p:last-child{margin-bottom:0}}
+
+/* Homepage service photos */
+.gp-home .service-tiles .service-tile {
+  --tile-inset: clamp(14px, 1.5vw, 24px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 43%);
+  grid-template-rows: 1fr auto;
+  padding: 0;
+}
+
+.gp-home .service-tiles .service-tile:last-child:nth-child(7) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+}
+
+.gp-home .service-tiles .tile-copy {
+  grid-area: 1 / 1;
+  padding: var(--tile-inset);
+}
+
+.gp-home .service-tiles .tile-action {
+  grid-area: 2 / 1;
+  gap: 8px;
+  padding: 0 var(--tile-inset) var(--tile-inset);
+}
+
+.gp-home .service-tiles .tile-photo {
+  position: relative;
+  grid-area: 1 / 2 / 3;
+  align-self: stretch;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.gp-home .service-tiles .tile-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--tile-photo-focus, center);
+}
+
+@media (max-width: 700px) {
+  .gp-home .service-tiles .service-tile,
+  .gp-home .service-tiles .service-tile:last-child:nth-child(7) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    min-height: 0;
+  }
+
+  .gp-home .service-tiles .tile-photo {
+    grid-area: 1 / 1;
+    aspect-ratio: 8 / 5;
+  }
+
+  .gp-home .service-tiles .service-tile:last-child:nth-child(7) .tile-photo {
+    aspect-ratio: 12 / 5;
+  }
+
+  .gp-home .service-tiles .tile-copy { grid-area: 2 / 1; }
+
+  .gp-home .service-tiles .tile-action,
+  .gp-home .service-tiles .service-tile:last-child:nth-child(7) .tile-action {
+    grid-area: 3 / 1;
+  }
+}
