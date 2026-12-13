@@ -1,0 +1,127 @@
+.quote-layout > .panel {
+  padding: clamp(18px, 2.5vw, 32px);
+  border-radius: 14px;
+}
+
+.quote-layout h2 {
+  margin: 0 0 20px;
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.35;
+}
+
+.quote-layout fieldset {
+  min-inline-size: 0;
+  margin: 0 0 22px;
+}
+
+.quote-layout legend {
+  margin-bottom: 8px;
+}
+
+.quote-layout .quote-option {
+  min-height: 44px;
+  gap: 9px;
+  padding: 9px 12px;
+  line-height: 1.4;
+}
+
+.quote-option input {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+
+.quote-layout .quote-option span {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.quote-layout .quote-option:hover {
+  background: #f6f8fc;
+}
+
+.quote-layout .quote-option:has(input:checked) {
+  border-color: var(--brand);
+  background: #edf3ff;
+}
+
+.quote-layout .quote-submit {
+  width: 100%;
+  min-height: 48px;
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.quote-layout .quote-result {
+  top: 148px;
+  scroll-margin-top: 134px;
+}
+
+.quote-summary {
+  padding: 16px;
+  border-radius: 10px;
+  background: #f2f6fd;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.quote-summary p {
+  margin: 0;
+}
+
+.quote-summary #quote-price {
+  margin: 6px 0 0;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.25;
+}
+
+.quote-summary #quote-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.quote-summary [hidden] {
+  display: none;
+}
+
+.quote-result .btn {
+  min-height: 46px;
+  margin: 8px 0 0;
+  text-align: center;
+}
+
+.quote-result .btn.primary {
+  margin-top: 16px;
+}
+
+.quote-result .quote-copy:disabled {
+  opacity: 1;
+  color: #596579;
+  background: #f6f8fc;
+}
+
+#copy-status {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+#copy-status:empty {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .quote-layout .quote-result {
+    position: static;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 700px) {
+  .quote-layout fieldset {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
