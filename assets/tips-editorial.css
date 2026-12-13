@@ -141,3 +141,6 @@
 .tips-pages .case-card-body .textlink {
   border-top: 0;
 }
+
+/* QA03 — editorial reading rhythm */
+.guide-section p{margin-bottom:12px;line-height:1.8}.guide-section p:last-child{margin-bottom:0}.guide-section h3{margin:18px 0 8px;line-height:1.45}.guide-faq details p{margin:8px 0 0}.guide-jump{margin-bottom:24px}.guide-jump a{word-break:keep-all;overflow-wrap:break-word}@media(max-width:700px){.guide-section p{line-height:1.75;margin-bottom:10px}.guide-jump{margin-bottom:20px}}

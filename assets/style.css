@@ -875,3 +875,15 @@ html:has(.service-quick) { scroll-padding-top: 104px; }
   html:has(.service-quick) { scroll-padding-top: 88px; }
   .site-footer.restored-footer .footer-main { padding-block: 26px 20px; gap: 20px 16px; }
 }
+
+/* QA03 — editorial rhythm and width-aware Korean wrapping */
+:root{--copy-gap:12px;--heading-gap:14px;--detail-space:28px}
+:where(main p,main li,main dd,main summary){word-break:keep-all;overflow-wrap:break-word}
+:where(main h1,main h2,main h3){word-break:keep-all;overflow-wrap:break-word}
+.detail-block{padding-block:var(--detail-space)}.detail-block:first-child{padding-top:0}.detail-block h2{margin-bottom:var(--heading-gap)}.detail-block>p{line-height:1.8;margin-bottom:var(--copy-gap)}.detail-block>p:last-child{margin-bottom:0}.detail-block .service-disclaimer{font-size:14px;line-height:1.65}.detail-block .service-caution p:last-child,.detail-block .svc-aftercare p:last-child{margin-bottom:0}.editorial-heading p,.area-directory-head p{line-height:1.7}.svc-catalog .overview-copy h2{margin-bottom:10px}.svc-catalog .svc-intro{margin-bottom:16px}.svc-facts>div{padding-block:10px}.svc-catalog .svc-note{line-height:1.65}.faq-answer p{line-height:1.75}.guide-grid article h3{line-height:1.4}.guide-grid article p,.case-summary{line-height:1.7}
+/* Narrow containers use natural wrapping; wide cards can preserve authored phrase boundaries. */
+.svc-method-grid article,.overview-copy,.guide-grid article,.tile-copy,.faq-answer,.side-contact{container-type:inline-size}
+:where(.svc-method-grid article,.overview-copy,.guide-grid article,.tile-copy,.faq-answer,.side-contact) .meaning-line{display:inline}
+@container (min-width:380px){:where(.svc-method-grid article,.overview-copy,.guide-grid article,.tile-copy,.faq-answer,.side-contact) .meaning-line{display:block}}
+@media(max-width:900px){:root{--detail-space:24px;--heading-gap:12px}.meaning-line{display:inline}.detail-block>p{line-height:1.75}}
+@media(max-width:700px){:root{--detail-space:22px;--copy-gap:10px}.detail-block .service-disclaimer{font-size:13px}.svc-catalog .overview-copy h2{margin-bottom:8px}.svc-facts>div{padding-block:10px}.detail-block>p:last-child{margin-bottom:0}}
