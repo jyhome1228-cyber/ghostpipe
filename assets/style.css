@@ -409,3 +409,121 @@ h2{font-weight:720;letter-spacing:-.035em}
 
 /* SVC05 — consultation price label */
 .detail-cost .svc-consult-price{font-size:20px;white-space:nowrap}@media(max-width:700px){.detail-cost .svc-consult-price{font-size:17px}}
+
+/* Shared header */
+.site-header {
+  border-bottom: 1px solid #dce5f1;
+}
+
+.site-header .brand {
+  justify-self: start;
+  line-height: 1;
+}
+
+.site-header .header-actions {
+  justify-self: end;
+}
+
+.site-header .header-phone {
+  gap: 8px;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.site-header .subnav {
+  border-top-color: #e6ecf5;
+  background: #f6f8fc;
+}
+
+.site-header .service-nav {
+  min-height: 56px;
+  gap: 6px;
+}
+
+.site-header .service-nav a {
+  min-height: 44px;
+  gap: 7px;
+  padding-inline: 6px;
+  border-radius: 8px;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+
+.site-header .service-nav svg {
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border-radius: 7px;
+  background: #e9f0fc;
+}
+
+.site-header .service-nav a:is(:hover,[aria-current=page]) {
+  color: var(--brand);
+  background: #e7effd;
+}
+
+.site-header .service-nav a:is(:hover,[aria-current=page]) svg {
+  background: #dce8fc;
+}
+
+@media (min-width: 1101px) {
+  .site-header .nav {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .site-header #navlinks {
+    gap: clamp(18px, 1.95vw, 32px);
+  }
+
+  .site-header #navlinks a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    line-height: 1.25;
+  }
+
+  .site-header #navlinks a:hover {
+    color: var(--brand);
+  }
+
+  .site-header .service-nav {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1100px) {
+  .site-header .service-nav {
+    gap: 6px;
+    padding-block: 3px;
+    scrollbar-width: thin;
+    scrollbar-color: #b9c9e1 transparent;
+  }
+
+  .site-header .service-nav a,
+  .site-header .service-nav a:first-child {
+    justify-content: flex-start;
+    padding-inline: 8px;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header .service-nav {
+    min-height: 50px;
+  }
+
+  .site-header .service-nav a {
+    font-size: 13px;
+  }
+
+  .site-header .service-nav svg {
+    width: 25px;
+    height: 25px;
+    padding: 4px;
+  }
+
+  .site-header .header-phone {
+    gap: 5px;
+  }
+}
