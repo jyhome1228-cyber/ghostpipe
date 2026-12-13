@@ -140,3 +140,9 @@
     padding: 22px;
   }
 }
+
+@media (min-width: 520px) {
+  .home-price-dialog #home-price-detail {
+    white-space: pre-line;
+  }
+}

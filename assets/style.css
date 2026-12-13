@@ -739,3 +739,16 @@ html:has(.service-quick) {
 #content-status[hidden] {
   display: none;
 }
+
+:where(main p, main .faq-answer li) {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.pointer-mascot svg > g:first-child {
+  stroke: #fff;
+  stroke-width: .9px;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+}
