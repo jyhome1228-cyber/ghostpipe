@@ -406,3 +406,6 @@ h2{font-weight:720;letter-spacing:-.035em}
 
 /* Korean editorial line breaks: preferred semantic boundaries, responsive fallback */
 .meaning-line{display:block;word-break:keep-all;overflow-wrap:break-word}.detail-block p,.overview-copy p,.tile-copy p{text-wrap:pretty;word-break:keep-all;overflow-wrap:break-word}.detail-block h2,.overview-copy h2{text-wrap:balance}@media(max-width:700px){.meaning-line{display:inline}}
+
+/* SVC05 — consultation price label */
+.detail-cost .svc-consult-price{font-size:20px;white-space:nowrap}@media(max-width:700px){.detail-cost .svc-consult-price{font-size:17px}}
