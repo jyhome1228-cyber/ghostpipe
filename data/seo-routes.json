@@ -812,5 +812,15 @@
   "excluded": [
     "/admin/",
     "/404.html"
-  ]
+  ],
+  "releaseChecks": {
+    "legacyUrlInventory": false,
+    "originalArticlesAndMedia": false,
+    "regionalCoverageApproved": false,
+    "businessTermsApproved": false,
+    "browserAndMobileQA": false,
+    "backupAndRollback": false,
+    "redirectsAndArchiveLinksVerified": false,
+    "adminAccessDecision": false
+  }
 }

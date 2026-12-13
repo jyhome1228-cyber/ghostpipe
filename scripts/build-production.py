@@ -7,13 +7,27 @@ parser=argparse.ArgumentParser()
 parser.add_argument("--output",required=True)
 args=parser.parse_args()
 m=json.loads((root/"data/seo-routes.json").read_text(encoding="utf-8"))
-if m.get("publishApproved") is not True:
-    parser.error("Release blocked: publishApproved is false.")
+required_checks=("legacyUrlInventory","originalArticlesAndMedia","regionalCoverageApproved","businessTermsApproved","browserAndMobileQA","backupAndRollback","redirectsAndArchiveLinksVerified","adminAccessDecision")
+checks=m.get("releaseChecks",{})
+pending=[key for key in required_checks if checks.get(key) is not True]
+if m.get("publishApproved") is not True or pending:
+    parser.error("Release blocked: approval and release checks required. Pending: "+", ".join(pending))
 origin=m["productionOrigin"].rstrip("/")
 preview=m["previewOrigin"].rstrip("/")
 if origin!="https://ghostpipe.co.kr":
     parser.error("Unexpected production origin.")
 routes=m["routes"]
+actual={"/"+p.relative_to(root).as_posix().removesuffix("index.html") for p in root.rglob("index.html") if not any(part.startswith(".") for part in p.relative_to(root).parts) and p.relative_to(root).parts[0]!="admin"}
+listed=[r["path"] for r in routes]
+if len(listed)!=len(set(listed)) or set(listed)!=actual:
+    parser.error("Public route inventory does not match HTML files.")
+content=json.loads((root/"data/content.json").read_text(encoding="utf-8"))
+for case in content.get("cases",[]):
+    image=case.get("image","")
+    if not image or image.startswith(("/", "http:", "https:", "//")) or ".." in pathlib.PurePosixPath(image).parts or not (root/image).is_file():
+        parser.error("Case representative image not locally migrated: "+str(case.get("id")))
+    if case.get("originalMigrationVerified") is not True:
+        parser.error("Case full article/media verification pending: "+str(case.get("id")))
 approved=[r["path"] for r in routes if r.get("approved") is True and r.get("status")=="approved"]
 if "/" not in approved:
     parser.error("Homepage is not approved.")
