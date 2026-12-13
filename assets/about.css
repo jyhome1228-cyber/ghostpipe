@@ -1,11 +1,12 @@
-.detail-hero.about-hero {
-  display: grid;
-  align-items: center;
-  min-height: 440px;
-  padding-block: 52px;
+.directory-hero[data-hero-art="about"] {
+  --directory-photo: url("service-photos/cleaning.webp");
+  --directory-photo-focus: 56%;
 }
 
-.about-hero-grid,
+.directory-hero[data-hero-art="about"] p:not(.eyebrow) {
+  max-width: 550px;
+}
+
 .about-info {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -13,17 +14,8 @@
   align-items: center;
 }
 
-.about-hero .eyebrow { margin: 0 0 10px; }
-.about-page .about-hero h1 { font-size: clamp(22px, 2.1vw, 28px); }
 .about-page h2 { font-size: clamp(20px, 1.47vw, 22.5px); }
-.about-hero-copy p:not(.eyebrow), .about-dispatch p { max-width: 51ch; }
-
-.about-hero-art {
-  display: block;
-  width: min(100%, 420px);
-  height: auto;
-  justify-self: center;
-}
+.about-dispatch p { max-width: 51ch; }
 
 .about-actions {
   display: flex;
@@ -78,10 +70,7 @@
 }
 
 @media (max-width: 800px) {
-  .about-hero-grid, .about-info { grid-template-columns: 1fr; }
-  .detail-hero.about-hero { min-height: 0; padding-block: 34px 42px; }
-  .about-hero-grid { gap: 8px; }
-  .about-hero-art { justify-self: start; width: min(100%, 240px); }
+  .about-info { grid-template-columns: 1fr; }
   .about-service-grid { grid-template-columns: 1fr; gap: 10px; }
   .about-service-card, .about-dispatch { padding: 18px; }
 }
