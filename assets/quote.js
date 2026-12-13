@@ -7,11 +7,11 @@
   const copy = document.getElementById('quote-copy');
   const status = document.getElementById('copy-status');
 
+  if (!form || !result || !name || !price || !note || !copy || !status) return;
   let summary = '';
   let revision = 0;
   form.addEventListener('change', () => {
     revision++;
-    if (!summary) return;
     name.textContent = '선택한 내용으로 다시 조회해 주세요.';
     price.hidden = true;
     note.hidden = true;
@@ -28,6 +28,12 @@
     const building = data.get('building');
 
     const request = ++revision;
+    summary = '';
+    copy.disabled = true;
+    status.textContent = '';
+    name.textContent = '안내 가격을 확인하고 있습니다.';
+    price.hidden = true;
+    note.hidden = true;
     const prices = await window.gpPrices;
     if (request !== revision) return;
     let estimate;
@@ -55,6 +61,7 @@
   });
 
   copy.addEventListener('click', async () => {
+    if (!summary) return;
     try {
       await navigator.clipboard.writeText(summary);
       status.textContent = '상담 내용이 복사되었습니다.';

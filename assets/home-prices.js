@@ -18,6 +18,9 @@
     amount.replaceChildren(...Array.from(card.querySelector('.home-price-amount').childNodes, node => node.cloneNode(true)));
     detail.textContent = card.dataset.priceDetail;
     dialog.showModal();
+    Promise.resolve(window.gpPrices).then(() => {
+      if (dialog.open && opener === card) amount.replaceChildren(...Array.from(card.querySelector('.home-price-amount').childNodes, node => node.cloneNode(true)));
+    });
   });
 
   dialog.addEventListener('close', () => opener?.focus());
