@@ -12,11 +12,11 @@
   trigger.setAttribute('aria-expanded', 'false');
   trigger.setAttribute('aria-controls', list.id);
   trigger.setAttribute('aria-label', '서비스 바로가기');
-  trigger.innerHTML = '<svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg><span>서비스</span>';
+  trigger.innerHTML = '<svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg><span>서비스 바로가기</span>';
   dock.prepend(trigger);
   dock.classList.add('service-quick');
 
-  const wide = matchMedia('(min-width: 1800px) and (min-height: 560px)');
+  const wide = matchMedia('(min-width: 1860px) and (min-height: 560px)');
   function setOpen(open) {
     dock.toggleAttribute('data-open', open);
     trigger.setAttribute('aria-expanded', String(open));

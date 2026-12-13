@@ -550,14 +550,14 @@ html:has(.service-quick) {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 44px;
-  padding: 8px 12px;
+  min-height: 48px;
+  padding: 9px 14px;
   border: 1px solid #d6e2f4;
   border-radius: 10px;
   background: #fff;
   color: var(--brand);
   box-shadow: 0 4px 16px #12295518;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -571,12 +571,12 @@ html:has(.service-quick) {
   display: none;
   flex-direction: column;
   align-items: stretch;
-  gap: 3px;
-  width: 156px;
+  gap: 4px;
+  width: 184px;
   min-height: 0;
-  max-height: min(380px, calc(100dvh - 222px));
+  max-height: min(408px, calc(100dvh - 222px));
   margin: 0;
-  padding: 6px;
+  padding: 8px;
   overflow: auto;
   border: 1px solid #dce6f4;
   border-radius: 12px;
@@ -591,16 +591,17 @@ html:has(.service-quick) {
 .site-header .service-quick .service-nav a {
   flex: 0 0 auto;
   justify-content: flex-start;
-  gap: 6px;
-  min-height: 40px;
-  padding: 4px 5px;
-  font-size: 13px;
+  gap: 9px;
+  min-height: 46px;
+  padding: 5px 8px;
+  font-size: 15px;
+  letter-spacing: -.015em;
 }
 
 .site-header .service-quick .service-nav svg {
-  width: 24px;
-  height: 24px;
-  padding: 4px;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
 }
 
 @media (max-width: 700px) {
@@ -609,7 +610,7 @@ html:has(.service-quick) {
   }
 }
 
-@media (min-width: 1800px) and (min-height: 560px) {
+@media (min-width: 1860px) and (min-height: 560px) {
   .site-header .service-quick {
     inset-inline-end: max(12px, env(safe-area-inset-right));
     top: 50%;
