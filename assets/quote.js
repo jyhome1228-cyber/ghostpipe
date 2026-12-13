@@ -7,18 +7,10 @@
   const copy = document.getElementById('quote-copy');
   const status = document.getElementById('copy-status');
 
-  const simplePrices = {
-    sink: ['싱크대 단순막힘', 50000],
-    toilet: ['변기 단순막힘', 50000],
-    drain: ['하수구 단순막힘', 50000]
-  };
-  const pipePrices = {
-    apartment: ['아파트 배관막힘', 150000],
-    house: ['빌라·단독주택 배관막힘', 200000]
-  };
-
   let summary = '';
+  let revision = 0;
   form.addEventListener('change', () => {
+    revision++;
     if (!summary) return;
     name.textContent = '선택한 내용으로 다시 조회해 주세요.';
     price.hidden = true;
@@ -28,22 +20,25 @@
     status.textContent = '';
   });
 
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
     const data = new FormData(form);
     const symptom = data.get('symptom');
     const condition = data.get('condition');
     const building = data.get('building');
 
+    const request = ++revision;
+    const prices = await window.gpPrices;
+    if (request !== revision) return;
     let estimate;
     if (symptom === 'pipe' && condition !== 'unknown') {
-      estimate = pipePrices[building];
-    } else if (condition === 'simple') {
-      estimate = simplePrices[symptom];
+      estimate = prices?.[building];
+    } else if (condition === 'simple' && ['sink','toilet','drain'].includes(symptom)) {
+      estimate = prices?.[symptom];
     }
 
-    name.textContent = estimate?.[0] ?? '현장 확인이 필요한 유형';
-    price.textContent = estimate ? estimate[1].toLocaleString('ko-KR') + '원' : '상담 후 안내';
+    name.textContent = estimate?.name ?? '현장 확인이 필요한 유형';
+    price.textContent = estimate ? estimate.amount.toLocaleString('ko-KR') + '원' : '상담 후 안내';
     note.textContent = estimate
       ? '안내 기준가입니다. 실제 비용은 현장 상태와 작업 범위에 따라 달라질 수 있습니다.'
       : '증상만으로 비용을 확정하기 어렵습니다. 전화로 현재 상황을 알려주세요.';

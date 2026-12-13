@@ -626,3 +626,6 @@ html:has(.service-quick) {
     display: none;
   }
 }
+
+/* SVC09 — quote hierarchy */
+.quote-layout .panel{border-radius:12px}.quote-option{border-radius:8px}.quote-option span{word-break:keep-all;overflow-wrap:break-word}.quote-option:has(input:checked){border-color:#1040ab;background:#edf3fc}.quote-result{border:1px solid #d7e4fa}.price-consult{margin-top:24px}.price-consult .btn{margin-top:14px}.price-ledger .price-card h3{word-break:keep-all;overflow-wrap:break-word}
