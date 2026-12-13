@@ -8,3 +8,5 @@ Original homepage, /service/, /area/, /case/, /tips/ could not be retrieved dire
 - 7 newly authored tips, not original article migration. Original guide inventory unknown.
 - Logo SVG exists; original brand master approval and asset rights remain to be confirmed.
 - No production cutover. Obtain WordPress export, media archive and full legacy route inventory; preserve old URL paths or verified server redirects. Do not invent missing articles, regions or photos.
+
+QA07 update: all 108 records now have local summary detail pages, with original URLs retained and representative images still remote. Full articles and photos remain pending.

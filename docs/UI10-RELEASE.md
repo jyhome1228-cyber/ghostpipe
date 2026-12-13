@@ -15,3 +15,5 @@ Before approval:
 - Submit the final sitemap in Google Search Console and Naver Search Advisor only after launch. Monitor indexation and errors.
 
 No DNS change, custom-domain attachment, or production deployment has been performed. Search visibility is not guaranteed.
+
+QA07 update: 108 case summary routes added to manifest with approval withheld. Original article and photo migration remains a release blocker; do not index summaries as complete articles.

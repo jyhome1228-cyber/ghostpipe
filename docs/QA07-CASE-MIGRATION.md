@@ -1,0 +1,3 @@
+# QA07 case migration
+
+108 unique existing case records converted to static summary pages at their recorded legacy slugs. Listing and homepage cards link to local summaries; original article links retained. All summaries have noindex,nofollow and manifest approval withheld. Existing metadata lists 771 photos, not downloaded or verified. Representative images still link to original host; failed image loads display a fallback. No original full articles or local case images acquired. Original website access failed. Obtain authorized WordPress export/media archive before cutover. Verify original text, image rights, all paths and actual browser rendering before release.

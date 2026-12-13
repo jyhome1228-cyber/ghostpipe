@@ -266,6 +266,546 @@
       "path": "/tips/toilet-overflow/",
       "status": "hold-editorial-approval-and-legacy-url-verification",
       "approved": false
+    },
+    {
+      "path": "/case/goyang-naeyu-laundry-main-line-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gimpo-gurae-toilet-clog/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/eunpyeong-toilet-gat-kimchi-removal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-sosabon-villa-sink-grease-cap/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/hanam-mangwol-bathroom-drain-frozen-thaw/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-sikdong-house-sink-grease-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-naju-old-building-restroom/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangju-toilet-removal-sewer-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangseo-deungchon-bathroom-ptrap-hair/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/hanam-misa-bathroom-drain-leak-ptrap/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-simgok-gositel-sewer-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-yeosu-restaurant-restroom-urinal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-suncheon-shop-restroom-urinal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seodaemun-hongje-kitchen-veranda-scaling/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-mokpo-alley-house-manhole/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangbuk-mia-shop-toilet-drain/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-damyang-farm-manhole-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-muan-house-manhole-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/junggu-sindang-toilet-brush-stuck/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-muan-bathroom-floor-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-madu-toilet-suction-3/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-gwangyang-bathroom-camera-check/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-jangseong-old-bathroom-floor-drain/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seongdong-seongsu-sink-hose-replace-2/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonnam-hwasun-sink-cabinet-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/suwon-ingye-piloti-main-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jeonbuk-namwon-toilet-suction/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jungnang-myeonmok-semi-basement-sludge/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-wadong-toilet-camera-check/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-soha-toilet-suction-sediment/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/dobong-chang-bathroom-sink-link/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gimpo-sau-bathroom-hair-scale/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/yangcheon-sinwol-kitchen-veranda-scaling/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangnam-yeoksam-kitchen-trench-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-wonjong-shop-drain-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-bupyeong-toilet-brush/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jongno-hyehwa-restaurant-restroom-backflow/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-cheolsan-sink-hose/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-beombak-toilet-cosmetic/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/jongno-pyeongchang-toilet-cigarette-removal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-gogang-semi-basement-23m/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-sinheung-piloti-main-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/guro-gaebong-toilet-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/hanam-deokpung-toilet-small-object/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangseo-ujangsan-bathroom-hair/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-toilet-suction-food/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/geumcheon-doksan-sink-hose-replace/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-cheongna-kitchen-trench-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-daehwa-sink-grease-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/yeongdeungpo-dangsan-toilet-angle-valve/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangseo-ujangsan-toilet-removal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-mokdong-bathroom-drain-spring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/yongsan-hannam-cafe-sink-dairy/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangjin-guui-sink-metal-ring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/guro-gaebong-toilet-plastic/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/guri-inchang-sink-hose-service/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-simgok-sink-hose-stuck/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-unjeong-sink-chain-scaling/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seongbuk-gireum-apt-sink-scale/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gimpo-janggi-villa-sink-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seocho-bangbae-laundry-backflow-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-yeokgok-toilet-toy-removal/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangbuk-suyu-sink-metal-ring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/dongdaemun-jangan-sink-bathroom-backflow/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangdong-gangil-sink-grease-hose/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-juyeop-sink-camera-check/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-sangok-apt-sink-scale/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seongbuk-jeongneung-villa-sink/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/guro-gaebong-toilet-wet-wipes/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-haan-kitchen-hydrojet-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/goyang-jugyo-apt-sink-cap/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-nonhyeon-apt-sink-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-nonhyeon-toilet-pipe-mold/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-unjeong-sink-dishwasher-taped/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/yangcheon-mokdong-sink-main-riser/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-songpo-sink-disposer/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-dongpae-toilet-sewer-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/seongnam-yatap-moving-in-sink-scale/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/nowon-sanggye-old-apt-bath-scale/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/region-gajwa-sink-hose-knife/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangdong-cheonho-villa-bathroom-sink-link/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gimpo-gurae-toilet-removal-object/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-sinheung-bathroom-backflow-scaling/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/mapo-mangwon-toilet-sewer-buildup/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-geumchon-toilet-mold-sludge/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/guro-oryu-sink-camera-spring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-jungdong-nursing-home-kitchen-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-soha-multi-house-backflow/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/hanam-mangwol-urinal-clog/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwanak-bongcheon-villa-main-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/ilsan-baekseok-cafe-sink-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwangmyeong-cheolsan-villa-sink-bathroom-merge/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/eunpyeong-bulgwang-sink-camera/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-yadang-restaurant-sump-spring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gimpo-unyang-toilet-suction/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangseo-hwagok-toilet-floor-drain/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-simgok-old-apt-main-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/bucheon-chunui-salad-shop-grease/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/yongsan-laundry-backflow-white-cement/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangbuk-ui-villa-main-roots/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/anyang-seoksu-restaurant-sump-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gangdong-godeok-old-apt-bathroom-trap/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/gwanak-toilet-spam/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/paju-unjeong-villa-sewer-main-hydrojet/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-guwol-toilet-sewer-pipe/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/incheon-juan-toilet-wet-wipes/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/restaurant-sump-grease-spring/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/toilet-tissue-camera-check/",
+      "status": "hold-original-article-and-photo-verification",
+      "approved": false
     }
   ],
   "previewOrigin": "https://jyhome1228-cyber.github.io/ghostpipe",
