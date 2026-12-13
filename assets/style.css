@@ -613,9 +613,6 @@ html:has(.service-quick) {
 @media (min-width: 1860px) and (min-height: 560px) {
   .site-header .service-quick {
     inset-inline-end: max(12px, env(safe-area-inset-right));
-    top: 50%;
-    bottom: auto;
-    transform: translateY(-50%);
   }
 
   .site-header .service-quick .service-nav {
