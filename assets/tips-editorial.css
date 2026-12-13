@@ -1,0 +1,130 @@
+.tips-pages .tips-hero {
+  display: grid;
+  align-items: center;
+  min-height: 360px;
+  padding-block: 46px 54px;
+}
+
+.tips-pages .tips-hero-index {
+  min-height: 380px;
+}
+
+.tips-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 30%);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+}
+
+.tips-hero-grid img {
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  justify-self: end;
+}
+
+.tips-hero p {
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+
+.tips-index-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.guide-layout article { min-width: 0; }
+
+.guide-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.guide-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 12px;
+  background: #f6f8fc;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.guide-jump a:hover { background: #eaf1ff; }
+
+.guide-section p {
+  max-width: 66ch;
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+.guide-section h3 {
+  margin: 18px 0 4px;
+  font-size: 16px;
+}
+
+.guide-section {
+  scroll-margin-top: 12px;
+}
+
+.guide-faq details {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f6f8fc;
+}
+
+.guide-faq summary {
+  font-weight: 650;
+  cursor: pointer;
+  word-break: keep-all;
+}
+
+.guide-faq details p { margin: 8px 0 0; }
+
+.guide-section .guide-reference { margin: 14px 0 0; }
+
+.guide-actions-end {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tips-pages .content-filters {
+  max-width: 760px;
+  padding: 14px 16px;
+}
+
+.tips-pages .guide-thumb {
+  height: 144px;
+  aspect-ratio: auto;
+}
+
+.tips-pages .case-card-body .textlink { align-self: flex-start; }
+
+@media (max-width: 700px) {
+  .tips-pages .tips-hero {
+    min-height: 0;
+    padding-block: 30px 36px;
+  }
+
+  .tips-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .tips-hero-grid img {
+    width: 156px;
+    justify-self: start;
+  }
+
+  .guide-jump { margin-bottom: 24px; }
+}
