@@ -42,3 +42,89 @@
     if (!wide.matches && list.contains(document.activeElement)) trigger.focus();
   });
 })();
+
+(() => {
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
+  let mascot;
+  let eyes;
+  let blink;
+  let frame = 0;
+  let x = 0;
+  let y = 0;
+  let targetX = 0;
+  let targetY = 0;
+
+  function createMascot() {
+    mascot = document.createElement('div');
+    mascot.className = 'pointer-mascot';
+    mascot.hidden = true;
+    mascot.setAttribute('aria-hidden', 'true');
+    mascot.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 4.5 21.3 19" focusable="false">
+      <g fill="#1f3fa5">
+        <path d="M8.57 13.87v-7.28c-.24-.03-.51-.03-.73.03-.52.12-.81.54-.81 1.07v5.26c0 .72.76 1.07 1.54.92Z"/>
+        <rect x="9.26" y="5.6" width="2.97" height="9.29" rx=".7"/>
+        <path d="M25.55 18.4v-4.49a7.2 7.2 0 0 0-2.24-5.51c-1.23-1.13-2.79-1.83-4.49-1.83H12.9v7.31l2.37.02c1.16.07 2.11.93 2.28 2.05v2.45Z"/>
+        <rect x="16.83" y="19.07" width="9.46" height="3.08" rx=".75"/>
+      </g>
+      <g class="pointer-mascot-eyes" fill="#fff">
+        <circle cx="18.08" cy="11.13" r=".91"/>
+        <circle cx="21.52" cy="11.13" r=".91"/>
+      </g>
+    </svg>`;
+    eyes = mascot.querySelector('.pointer-mascot-eyes');
+    document.body.append(mascot);
+  }
+
+  function updatePosition() {
+    frame = 0;
+    x += (targetX - x) * .27;
+    y += (targetY - y) * .27;
+    const moving = Math.hypot(targetX - x, targetY - y) > .4;
+    if (!moving) {
+      x = targetX;
+      y = targetY;
+    }
+    mascot.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+    if (moving) frame = requestAnimationFrame(updatePosition);
+  }
+
+  function hide() {
+    if (!mascot) return;
+    mascot.hidden = true;
+    cancelAnimationFrame(frame);
+    frame = 0;
+  }
+
+  document.addEventListener('pointermove', event => {
+    if (!enabled.matches || event.pointerType !== 'mouse') {
+      hide();
+      return;
+    }
+
+    if (!mascot) createMascot();
+    const edge = 48;
+    targetX = event.clientX + (event.clientX < innerWidth - edge ? 16 : -46);
+    targetY = event.clientY + (event.clientY < innerHeight - edge ? 16 : -46);
+    if (mascot.hidden) {
+      x = targetX;
+      y = targetY;
+      mascot.hidden = false;
+      updatePosition();
+    } else if (!frame) {
+      frame = requestAnimationFrame(updatePosition);
+    }
+  }, { passive: true });
+
+  document.addEventListener('pointerdown', event => {
+    if (!enabled.matches || event.pointerType !== 'mouse' || event.button !== 0 || !eyes || mascot.hidden) return;
+    blink?.cancel();
+    blink = eyes.animate(
+      [{ transform: 'scaleY(1)' }, { transform: 'scaleY(.13)', offset: .42 }, { transform: 'scaleY(1)' }],
+      { duration: 190, easing: 'ease-in-out' }
+    );
+  }, { capture: true, passive: true });
+
+  document.documentElement.addEventListener('pointerleave', hide);
+  window.addEventListener('blur', hide);
+  enabled.addEventListener('change', hide);
+})();
