@@ -8,12 +8,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/goyang-naeyu-laundry-main-line-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/12/goyang-naeyu-laundry-main-line-grease-01-640x480.jpg",
+      "image": "assets/case-photos/goyang-naeyu-laundry-main-line-grease/01-thumb.webp",
       "location": "경기도 고양시 덕양구 내유동",
       "serviceLabel": "하수구막힘 · 메인배관 기름 슬러지 제거",
       "building": "세탁실 바닥 배수구",
       "photoCount": 7,
-      "detailPath": "case/goyang-naeyu-laundry-main-line-grease/"
+      "detailPath": "case/goyang-naeyu-laundry-main-line-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/12/goyang-naeyu-laundry-main-line-grease-01-640x480.jpg"
     },
     {
       "id": "gimpo-gurae-toilet-clog",
@@ -23,12 +24,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gimpo-gurae-toilet-clog/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/12/gimpo-gurae-toilet-clog-01-640x480.jpg",
+      "image": "assets/case-photos/gimpo-gurae-toilet-clog/01-thumb.webp",
       "location": "경기도 김포시 구래동",
       "serviceLabel": "변기막힘 · 오수 흡입 작업",
       "building": "가정집 화장실",
       "photoCount": 2,
-      "detailPath": "case/gimpo-gurae-toilet-clog/"
+      "detailPath": "case/gimpo-gurae-toilet-clog/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/12/gimpo-gurae-toilet-clog-01-640x480.jpg"
     },
     {
       "id": "eunpyeong-toilet-gat-kimchi-removal",
@@ -38,12 +40,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/eunpyeong-toilet-gat-kimchi-removal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/eunpyeong-toilet-gat-kimchi-removal-01-640x480.jpg",
+      "image": "assets/case-photos/eunpyeong-toilet-gat-kimchi-removal/01-thumb.webp",
       "location": "서울시 은평구",
       "serviceLabel": "변기막힘 · 변기 탈거",
       "building": "화장실 변기",
       "photoCount": 4,
-      "detailPath": "case/eunpyeong-toilet-gat-kimchi-removal/"
+      "detailPath": "case/eunpyeong-toilet-gat-kimchi-removal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/eunpyeong-toilet-gat-kimchi-removal-01-640x480.jpg"
     },
     {
       "id": "bucheon-sosabon-villa-sink-grease-cap",
@@ -53,12 +56,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-sosabon-villa-sink-grease-cap/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/bucheon-sosabon-villa-sink-grease-cap-01-640x480.jpg",
+      "image": "assets/case-photos/bucheon-sosabon-villa-sink-grease-cap/01-thumb.webp",
       "location": "부천시 소사구 소사본동",
       "serviceLabel": "싱크대막힘 · 기름때 제거",
       "building": "빌라",
       "photoCount": 8,
-      "detailPath": "case/bucheon-sosabon-villa-sink-grease-cap/"
+      "detailPath": "case/bucheon-sosabon-villa-sink-grease-cap/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/bucheon-sosabon-villa-sink-grease-cap-01-640x480.jpg"
     },
     {
       "id": "hanam-mangwol-bathroom-drain-frozen-thaw",
@@ -68,12 +72,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/hanam-mangwol-bathroom-drain-frozen-thaw/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/hanam-mangwol-bathroom-drain-frozen-thaw-01-640x480.jpg",
+      "image": "assets/case-photos/hanam-mangwol-bathroom-drain-frozen-thaw/01-thumb.webp",
       "location": "하남시 망월동",
       "serviceLabel": "하수구막힘 · 동파 해빙",
       "building": "화장실 배수 배관",
       "photoCount": 5,
-      "detailPath": "case/hanam-mangwol-bathroom-drain-frozen-thaw/"
+      "detailPath": "case/hanam-mangwol-bathroom-drain-frozen-thaw/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/hanam-mangwol-bathroom-drain-frozen-thaw-01-640x480.jpg"
     },
     {
       "id": "ilsan-sikdong-house-sink-grease-camera",
@@ -83,12 +88,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-sikdong-house-sink-grease-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/ilsan-sikdong-house-sink-grease-camera-01-640x480.jpg",
+      "image": "assets/case-photos/ilsan-sikdong-house-sink-grease-camera/01-thumb.webp",
       "location": "고양시 일산동구 식사동",
       "serviceLabel": "싱크대막힘 · 배관 내시경",
       "building": "가정집",
       "photoCount": 9,
-      "detailPath": "case/ilsan-sikdong-house-sink-grease-camera/"
+      "detailPath": "case/ilsan-sikdong-house-sink-grease-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/ilsan-sikdong-house-sink-grease-camera-01-640x480.jpg"
     },
     {
       "id": "jeonnam-naju-old-building-restroom",
@@ -98,12 +104,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-naju-old-building-restroom/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-naju-old-building-restroom-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-naju-old-building-restroom/01-thumb.webp",
       "location": "전남 나주시",
       "serviceLabel": "하수구막힘 · 공용 화장실 장비 작업",
       "building": "오래된 건물 화장실",
       "photoCount": 6,
-      "detailPath": "case/jeonnam-naju-old-building-restroom/"
+      "detailPath": "case/jeonnam-naju-old-building-restroom/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-naju-old-building-restroom-01-640x480.jpg"
     },
     {
       "id": "gwangju-toilet-removal-sewer-pipe",
@@ -113,12 +120,13 @@
       "service": "toilet",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/gwangju-toilet-removal-sewer-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gwangju-toilet-removal-sewer-pipe-01-640x480.jpg",
+      "image": "assets/case-photos/gwangju-toilet-removal-sewer-pipe/01-thumb.webp",
       "location": "광주광역시",
       "serviceLabel": "변기막힘 · 변기 탈거 오수관 청소",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/gwangju-toilet-removal-sewer-pipe/"
+      "detailPath": "case/gwangju-toilet-removal-sewer-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gwangju-toilet-removal-sewer-pipe-01-640x480.jpg"
     },
     {
       "id": "gangseo-deungchon-bathroom-ptrap-hair",
@@ -128,12 +136,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangseo-deungchon-bathroom-ptrap-hair/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gangseo-deungchon-bathroom-ptrap-hair-01-640x480.jpg",
+      "image": "assets/case-photos/gangseo-deungchon-bathroom-ptrap-hair/01-thumb.webp",
       "location": "서울 강서구 등촌동",
       "serviceLabel": "하수구막힘 · 욕실 배수구",
       "building": "주택",
       "photoCount": 6,
-      "detailPath": "case/gangseo-deungchon-bathroom-ptrap-hair/"
+      "detailPath": "case/gangseo-deungchon-bathroom-ptrap-hair/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gangseo-deungchon-bathroom-ptrap-hair-01-640x480.jpg"
     },
     {
       "id": "hanam-misa-bathroom-drain-leak-ptrap",
@@ -143,12 +152,13 @@
       "service": "leak",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/hanam-misa-bathroom-drain-leak-ptrap/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/hanam-misa-bathroom-drain-leak-ptrap-01-640x480.jpg",
+      "image": "assets/case-photos/hanam-misa-bathroom-drain-leak-ptrap/01-thumb.webp",
       "location": "하남시 미사동",
       "serviceLabel": "화장실 물샘 · 배관 교체",
       "building": "아파트·주택 화장실",
       "photoCount": 16,
-      "detailPath": "case/hanam-misa-bathroom-drain-leak-ptrap/"
+      "detailPath": "case/hanam-misa-bathroom-drain-leak-ptrap/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/hanam-misa-bathroom-drain-leak-ptrap-01-640x480.jpg"
     },
     {
       "id": "bucheon-simgok-gositel-sewer-pipe",
@@ -158,12 +168,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-simgok-gositel-sewer-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/bucheon-simgok-gositel-sewer-pipe-01-640x480.jpg",
+      "image": "assets/case-photos/bucheon-simgok-gositel-sewer-pipe/01-thumb.webp",
       "location": "부천시 심곡동",
       "serviceLabel": "변기막힘 · 오수관 청소",
       "building": "고시텔",
       "photoCount": 7,
-      "detailPath": "case/bucheon-simgok-gositel-sewer-pipe/"
+      "detailPath": "case/bucheon-simgok-gositel-sewer-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/bucheon-simgok-gositel-sewer-pipe-01-640x480.jpg"
     },
     {
       "id": "jeonnam-yeosu-restaurant-restroom-urinal",
@@ -173,12 +184,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-yeosu-restaurant-restroom-urinal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-yeosu-restaurant-restroom-urinal-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-yeosu-restaurant-restroom-urinal/01-thumb.webp",
       "location": "전남 여수시",
       "serviceLabel": "하수구막힘 · 화장실 장비 작업",
       "building": "음식점 화장실",
       "photoCount": 5,
-      "detailPath": "case/jeonnam-yeosu-restaurant-restroom-urinal/"
+      "detailPath": "case/jeonnam-yeosu-restaurant-restroom-urinal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-yeosu-restaurant-restroom-urinal-01-640x480.jpg"
     },
     {
       "id": "jeonnam-suncheon-shop-restroom-urinal",
@@ -188,12 +200,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-suncheon-shop-restroom-urinal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-suncheon-shop-restroom-urinal-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-suncheon-shop-restroom-urinal/01-thumb.webp",
       "location": "전남 순천시",
       "serviceLabel": "하수구막힘 · 상가 화장실 카메라",
       "building": "상가 화장실",
       "photoCount": 7,
-      "detailPath": "case/jeonnam-suncheon-shop-restroom-urinal/"
+      "detailPath": "case/jeonnam-suncheon-shop-restroom-urinal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-suncheon-shop-restroom-urinal-01-640x480.jpg"
     },
     {
       "id": "seodaemun-hongje-kitchen-veranda-scaling",
@@ -203,12 +216,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/seodaemun-hongje-kitchen-veranda-scaling/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/seodaemun-hongje-kitchen-veranda-scaling-01-1-640x480.jpg",
+      "image": "assets/case-photos/seodaemun-hongje-kitchen-veranda-scaling/01-thumb.webp",
       "location": "서울 서대문구 홍제동",
       "serviceLabel": "싱크대막힘 · 베란다 배수 스케일링",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/seodaemun-hongje-kitchen-veranda-scaling/"
+      "detailPath": "case/seodaemun-hongje-kitchen-veranda-scaling/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/seodaemun-hongje-kitchen-veranda-scaling-01-1-640x480.jpg"
     },
     {
       "id": "jeonnam-mokpo-alley-house-manhole",
@@ -218,12 +232,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-mokpo-alley-house-manhole/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-mokpo-alley-house-manhole-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-mokpo-alley-house-manhole/01-thumb.webp",
       "location": "전남 목포시",
       "serviceLabel": "하수구막힘 · 화장실·맨홀 카메라",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/jeonnam-mokpo-alley-house-manhole/"
+      "detailPath": "case/jeonnam-mokpo-alley-house-manhole/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-mokpo-alley-house-manhole-01-640x480.jpg"
     },
     {
       "id": "gangbuk-mia-shop-toilet-drain",
@@ -233,12 +248,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangbuk-mia-shop-toilet-drain/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gangbuk-mia-shop-toilet-drain-01-1-640x480.jpg",
+      "image": "assets/case-photos/gangbuk-mia-shop-toilet-drain/01-thumb.webp",
       "location": "서울 강북구 미아동",
       "serviceLabel": "하수구막힘 · 화장실 배수 역류",
       "building": "상가",
       "photoCount": 5,
-      "detailPath": "case/gangbuk-mia-shop-toilet-drain/"
+      "detailPath": "case/gangbuk-mia-shop-toilet-drain/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gangbuk-mia-shop-toilet-drain-01-1-640x480.jpg"
     },
     {
       "id": "jeonnam-damyang-farm-manhole-camera",
@@ -248,12 +264,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-damyang-farm-manhole-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-damyang-farm-manhole-camera-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-damyang-farm-manhole-camera/01-thumb.webp",
       "location": "전남 담양군",
       "serviceLabel": "하수구막힘 · 맨홀 카메라 점검",
       "building": "농촌 주택",
       "photoCount": 5,
-      "detailPath": "case/jeonnam-damyang-farm-manhole-camera/"
+      "detailPath": "case/jeonnam-damyang-farm-manhole-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-damyang-farm-manhole-camera-01-640x480.jpg"
     },
     {
       "id": "jeonnam-muan-house-manhole-camera",
@@ -263,12 +280,13 @@
       "service": "drain",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-muan-house-manhole-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-muan-house-manhole-camera-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-muan-house-manhole-camera/01-thumb.webp",
       "location": "전남 무안군",
       "serviceLabel": "하수구막힘 · 맨홀 카메라 스프링",
       "building": "단독주택",
       "photoCount": 8,
-      "detailPath": "case/jeonnam-muan-house-manhole-camera/"
+      "detailPath": "case/jeonnam-muan-house-manhole-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-muan-house-manhole-camera-01-640x480.jpg"
     },
     {
       "id": "junggu-sindang-toilet-brush-stuck",
@@ -278,12 +296,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/junggu-sindang-toilet-brush-stuck/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/junggu-sindang-toilet-brush-stuck-01-1-640x480.jpg",
+      "image": "assets/case-photos/junggu-sindang-toilet-brush-stuck/01-thumb.webp",
       "location": "서울 중구 신당동",
       "serviceLabel": "변기막힘 · 이물질 제거",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/junggu-sindang-toilet-brush-stuck/"
+      "detailPath": "case/junggu-sindang-toilet-brush-stuck/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/junggu-sindang-toilet-brush-stuck-01-1-640x480.jpg"
     },
     {
       "id": "jeonnam-muan-bathroom-floor-camera",
@@ -293,12 +312,13 @@
       "service": "bathroom",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-muan-bathroom-floor-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-muan-bathroom-floor-camera-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-muan-bathroom-floor-camera/01-thumb.webp",
       "location": "전남 무안군",
       "serviceLabel": "욕실막힘 · 바닥 배수 카메라 작업",
       "building": "주택 욕실",
       "photoCount": 2,
-      "detailPath": "case/jeonnam-muan-bathroom-floor-camera/"
+      "detailPath": "case/jeonnam-muan-bathroom-floor-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-muan-bathroom-floor-camera-01-640x480.jpg"
     },
     {
       "id": "ilsan-madu-toilet-suction-3",
@@ -308,12 +328,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-madu-toilet-suction-3/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/ilsan-madu-toilet-suction-3-01-1-640x480.jpg",
+      "image": "assets/case-photos/ilsan-madu-toilet-suction-3/01-thumb.webp",
       "location": "고양시 일산동구 마두동",
       "serviceLabel": "변기막힘 · 석션",
       "building": "주택",
       "photoCount": 3,
-      "detailPath": "case/ilsan-madu-toilet-suction-3/"
+      "detailPath": "case/ilsan-madu-toilet-suction-3/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/ilsan-madu-toilet-suction-3-01-1-640x480.jpg"
     },
     {
       "id": "jeonnam-gwangyang-bathroom-camera-check",
@@ -323,12 +344,13 @@
       "service": "bathroom",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-gwangyang-bathroom-camera-check/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-gwangyang-bathroom-camera-check-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-gwangyang-bathroom-camera-check/01-thumb.webp",
       "location": "전남 광양시",
       "serviceLabel": "욕실막힘 · 카메라 점검",
       "building": "주택 화장실",
       "photoCount": 2,
-      "detailPath": "case/jeonnam-gwangyang-bathroom-camera-check/"
+      "detailPath": "case/jeonnam-gwangyang-bathroom-camera-check/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-gwangyang-bathroom-camera-check-01-640x480.jpg"
     },
     {
       "id": "jeonnam-jangseong-old-bathroom-floor-drain",
@@ -338,12 +360,13 @@
       "service": "bathroom",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-jangseong-old-bathroom-floor-drain/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-jangseong-old-bathroom-floor-drain-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-jangseong-old-bathroom-floor-drain/01-thumb.webp",
       "location": "전남 장성군",
       "serviceLabel": "욕실막힘 · 바닥 배수구 장비 작업",
       "building": "주택 화장실",
       "photoCount": 3,
-      "detailPath": "case/jeonnam-jangseong-old-bathroom-floor-drain/"
+      "detailPath": "case/jeonnam-jangseong-old-bathroom-floor-drain/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-jangseong-old-bathroom-floor-drain-01-640x480.jpg"
     },
     {
       "id": "seongdong-seongsu-sink-hose-replace-2",
@@ -353,12 +376,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/seongdong-seongsu-sink-hose-replace-2/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/seongdong-seongsu-sink-hose-replace-2-01-1-640x480.jpg",
+      "image": "assets/case-photos/seongdong-seongsu-sink-hose-replace-2/01-thumb.webp",
       "location": "서울 성동구 성수동1가",
       "serviceLabel": "싱크대막힘 · 주름관 서비스",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/seongdong-seongsu-sink-hose-replace-2/"
+      "detailPath": "case/seongdong-seongsu-sink-hose-replace-2/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/seongdong-seongsu-sink-hose-replace-2-01-1-640x480.jpg"
     },
     {
       "id": "jeonnam-hwasun-sink-cabinet-pipe",
@@ -368,12 +392,13 @@
       "service": "sink",
       "area": "전남광주통합특별시",
       "url": "https://ghostpipe.co.kr/case/jeonnam-hwasun-sink-cabinet-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-hwasun-sink-cabinet-pipe-01-640x480.jpg",
+      "image": "assets/case-photos/jeonnam-hwasun-sink-cabinet-pipe/01-thumb.webp",
       "location": "전남 화순군",
       "serviceLabel": "싱크대막힘 · 하부 배관 작업",
       "building": "주택 주방",
       "photoCount": 3,
-      "detailPath": "case/jeonnam-hwasun-sink-cabinet-pipe/"
+      "detailPath": "case/jeonnam-hwasun-sink-cabinet-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonnam-hwasun-sink-cabinet-pipe-01-640x480.jpg"
     },
     {
       "id": "suwon-ingye-piloti-main-hydrojet",
@@ -383,12 +408,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/suwon-ingye-piloti-main-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/suwon-ingye-piloti-main-hydrojet-01-1-640x480.jpg",
+      "image": "assets/case-photos/suwon-ingye-piloti-main-hydrojet/01-thumb.webp",
       "location": "수원시 인계동",
       "serviceLabel": "하수구막힘 · 메인배관 고압세척",
       "building": "상가주택",
       "photoCount": 8,
-      "detailPath": "case/suwon-ingye-piloti-main-hydrojet/"
+      "detailPath": "case/suwon-ingye-piloti-main-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/suwon-ingye-piloti-main-hydrojet-01-1-640x480.jpg"
     },
     {
       "id": "jeonbuk-namwon-toilet-suction",
@@ -398,12 +424,13 @@
       "service": "toilet",
       "area": "전북",
       "url": "https://ghostpipe.co.kr/case/jeonbuk-namwon-toilet-suction/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonbuk-namwon-toilet-suction-01-640x480.jpg",
+      "image": "assets/case-photos/jeonbuk-namwon-toilet-suction/01-thumb.webp",
       "location": "전북 남원시",
       "serviceLabel": "변기막힘 · 석션 작업",
       "building": "주택 화장실",
       "photoCount": 3,
-      "detailPath": "case/jeonbuk-namwon-toilet-suction/"
+      "detailPath": "case/jeonbuk-namwon-toilet-suction/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jeonbuk-namwon-toilet-suction-01-640x480.jpg"
     },
     {
       "id": "jungnang-myeonmok-semi-basement-sludge",
@@ -413,12 +440,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/jungnang-myeonmok-semi-basement-sludge/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jungnang-myeonmok-semi-basement-sludge-01-1-640x480.jpg",
+      "image": "assets/case-photos/jungnang-myeonmok-semi-basement-sludge/01-thumb.webp",
       "location": "서울 중랑구 면목동",
       "serviceLabel": "하수구막힘 · 단독배관 청소",
       "building": "반지하 주택",
       "photoCount": 8,
-      "detailPath": "case/jungnang-myeonmok-semi-basement-sludge/"
+      "detailPath": "case/jungnang-myeonmok-semi-basement-sludge/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/jungnang-myeonmok-semi-basement-sludge-01-1-640x480.jpg"
     },
     {
       "id": "paju-wadong-toilet-camera-check",
@@ -428,12 +456,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-wadong-toilet-camera-check/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/paju-wadong-toilet-camera-check-01-1-640x480.jpg",
+      "image": "assets/case-photos/paju-wadong-toilet-camera-check/01-thumb.webp",
       "location": "파주시 와동동",
       "serviceLabel": "변기막힘 · 카메라 확인",
       "building": "주택",
       "photoCount": 7,
-      "detailPath": "case/paju-wadong-toilet-camera-check/"
+      "detailPath": "case/paju-wadong-toilet-camera-check/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/paju-wadong-toilet-camera-check-01-1-640x480.jpg"
     },
     {
       "id": "gwangmyeong-soha-toilet-suction-sediment",
@@ -443,12 +472,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-soha-toilet-suction-sediment/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gwangmyeong-soha-toilet-suction-sediment-01-1-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-soha-toilet-suction-sediment/01-thumb.webp",
       "location": "광명시 소하동",
       "serviceLabel": "변기막힘 · 석션",
       "building": "주택",
       "photoCount": 2,
-      "detailPath": "case/gwangmyeong-soha-toilet-suction-sediment/"
+      "detailPath": "case/gwangmyeong-soha-toilet-suction-sediment/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/11/gwangmyeong-soha-toilet-suction-sediment-01-1-640x480.jpg"
     },
     {
       "id": "dobong-chang-bathroom-sink-link",
@@ -458,12 +488,13 @@
       "service": "bathroom",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/dobong-chang-bathroom-sink-link/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/dobong-chang-bathroom-sink-link-01-2-640x480.jpg",
+      "image": "assets/case-photos/dobong-chang-bathroom-sink-link/01-thumb.webp",
       "location": "서울 도봉구 창동",
       "serviceLabel": "욕실막힘 · 배관 청소",
       "building": "아파트",
       "photoCount": 6,
-      "detailPath": "case/dobong-chang-bathroom-sink-link/"
+      "detailPath": "case/dobong-chang-bathroom-sink-link/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/dobong-chang-bathroom-sink-link-01-2-640x480.jpg"
     },
     {
       "id": "gimpo-sau-bathroom-hair-scale",
@@ -473,12 +504,13 @@
       "service": "bathroom",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gimpo-sau-bathroom-hair-scale/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gimpo-sau-bathroom-hair-scale-01-2-640x480.jpg",
+      "image": "assets/case-photos/gimpo-sau-bathroom-hair-scale/01-thumb.webp",
       "location": "김포시 사우동",
       "serviceLabel": "욕실막힘 · 머리카락 제거",
       "building": "상가주택",
       "photoCount": 8,
-      "detailPath": "case/gimpo-sau-bathroom-hair-scale/"
+      "detailPath": "case/gimpo-sau-bathroom-hair-scale/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gimpo-sau-bathroom-hair-scale-01-2-640x480.jpg"
     },
     {
       "id": "yangcheon-sinwol-kitchen-veranda-scaling",
@@ -488,11 +520,12 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/yangcheon-sinwol-kitchen-veranda-scaling/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yangcheon-sinwol-kitchen-veranda-scaling-02-640x480.jpg",
+      "image": "assets/case-photos/yangcheon-sinwol-kitchen-veranda-scaling/02-thumb.webp",
       "location": "서울 양천구 신월동",
       "serviceLabel": "주방 하수구 · 배관 스케일링",
       "photoCount": 9,
-      "detailPath": "case/yangcheon-sinwol-kitchen-veranda-scaling/"
+      "detailPath": "case/yangcheon-sinwol-kitchen-veranda-scaling/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yangcheon-sinwol-kitchen-veranda-scaling-02-640x480.jpg"
     },
     {
       "id": "gangnam-yeoksam-kitchen-trench-grease",
@@ -502,12 +535,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangnam-yeoksam-kitchen-trench-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangnam-yeoksam-kitchen-trench-grease-01-2-640x480.jpg",
+      "image": "assets/case-photos/gangnam-yeoksam-kitchen-trench-grease/01-thumb.webp",
       "location": "서울 강남구 역삼동",
       "serviceLabel": "하수구막힘 · 주방 배수로 청소",
       "building": "음식점 주방",
       "photoCount": 8,
-      "detailPath": "case/gangnam-yeoksam-kitchen-trench-grease/"
+      "detailPath": "case/gangnam-yeoksam-kitchen-trench-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangnam-yeoksam-kitchen-trench-grease-01-2-640x480.jpg"
     },
     {
       "id": "bucheon-wonjong-shop-drain-camera",
@@ -517,12 +551,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-wonjong-shop-drain-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-wonjong-shop-drain-camera-01-2-640x480.jpg",
+      "image": "assets/case-photos/bucheon-wonjong-shop-drain-camera/01-thumb.webp",
       "location": "부천시 원종동",
       "serviceLabel": "하수구막힘 · 배관 카메라",
       "building": "상가",
       "photoCount": 8,
-      "detailPath": "case/bucheon-wonjong-shop-drain-camera/"
+      "detailPath": "case/bucheon-wonjong-shop-drain-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-wonjong-shop-drain-camera-01-2-640x480.jpg"
     },
     {
       "id": "incheon-bupyeong-toilet-brush",
@@ -532,11 +567,12 @@
       "service": "toilet",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-bupyeong-toilet-brush/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-bupyeong-toilet-brush-05-640x480.jpg",
+      "image": "assets/case-photos/incheon-bupyeong-toilet-brush/05-thumb.webp",
       "location": "인천 부평구 부평동",
       "serviceLabel": "변기막힘 · 압축 장비",
       "photoCount": 5,
-      "detailPath": "case/incheon-bupyeong-toilet-brush/"
+      "detailPath": "case/incheon-bupyeong-toilet-brush/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-bupyeong-toilet-brush-05-640x480.jpg"
     },
     {
       "id": "jongno-hyehwa-restaurant-restroom-backflow",
@@ -546,12 +582,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/jongno-hyehwa-restaurant-restroom-backflow/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/jongno-hyehwa-restaurant-restroom-backflow-01-640x480.jpg",
+      "image": "assets/case-photos/jongno-hyehwa-restaurant-restroom-backflow/01-thumb.webp",
       "location": "서울 종로구 혜화동",
       "serviceLabel": "하수구막힘 · 샤프트 · 스프링",
       "building": "식당",
       "photoCount": 5,
-      "detailPath": "case/jongno-hyehwa-restaurant-restroom-backflow/"
+      "detailPath": "case/jongno-hyehwa-restaurant-restroom-backflow/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/jongno-hyehwa-restaurant-restroom-backflow-01-640x480.jpg"
     },
     {
       "id": "gwangmyeong-cheolsan-sink-hose",
@@ -561,11 +598,12 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-cheolsan-sink-hose/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-cheolsan-sink-hose-03-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-cheolsan-sink-hose/03-thumb.webp",
       "location": "경기 광명시 철산동",
       "serviceLabel": "싱크대막힘 · 스프링 · 주름관 교체",
       "photoCount": 10,
-      "detailPath": "case/gwangmyeong-cheolsan-sink-hose/"
+      "detailPath": "case/gwangmyeong-cheolsan-sink-hose/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-cheolsan-sink-hose-03-640x480.jpg"
     },
     {
       "id": "bucheon-beombak-toilet-cosmetic",
@@ -575,11 +613,12 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-beombak-toilet-cosmetic/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-beombak-toilet-cosmetic-03-640x480.jpg",
+      "image": "assets/case-photos/bucheon-beombak-toilet-cosmetic/03-thumb.webp",
       "location": "경기 부천시 범박동",
       "serviceLabel": "변기막힘 · 석션",
       "photoCount": 3,
-      "detailPath": "case/bucheon-beombak-toilet-cosmetic/"
+      "detailPath": "case/bucheon-beombak-toilet-cosmetic/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-beombak-toilet-cosmetic-03-640x480.jpg"
     },
     {
       "id": "jongno-pyeongchang-toilet-cigarette-removal",
@@ -589,12 +628,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/jongno-pyeongchang-toilet-cigarette-removal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/jongno-pyeongchang-toilet-cigarette-removal-01-2-640x480.jpg",
+      "image": "assets/case-photos/jongno-pyeongchang-toilet-cigarette-removal/01-thumb.webp",
       "location": "서울 종로구 평창동",
       "serviceLabel": "변기막힘 · 변기 탈거",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/jongno-pyeongchang-toilet-cigarette-removal/"
+      "detailPath": "case/jongno-pyeongchang-toilet-cigarette-removal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/jongno-pyeongchang-toilet-cigarette-removal-01-2-640x480.jpg"
     },
     {
       "id": "bucheon-gogang-semi-basement-23m",
@@ -604,12 +644,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-gogang-semi-basement-23m/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-gogang-semi-basement-23m-02-640x480.jpg",
+      "image": "assets/case-photos/bucheon-gogang-semi-basement-23m/02-thumb.webp",
       "location": "경기 부천시 고강동",
       "serviceLabel": "하수구막힘 · 샤프트 · 스프링",
       "building": "반지하 세대",
       "photoCount": 11,
-      "detailPath": "case/bucheon-gogang-semi-basement-23m/"
+      "detailPath": "case/bucheon-gogang-semi-basement-23m/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-gogang-semi-basement-23m-02-640x480.jpg"
     },
     {
       "id": "bucheon-sinheung-piloti-main-hydrojet",
@@ -619,12 +660,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-sinheung-piloti-main-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-sinheung-piloti-main-hydrojet-11-640x480.jpg",
+      "image": "assets/case-photos/bucheon-sinheung-piloti-main-hydrojet/09-thumb.webp",
       "location": "경기 부천시 신흥동",
       "serviceLabel": "싱크 메인배관 · 고압세척",
       "building": "필로티 빌라",
       "photoCount": 16,
-      "detailPath": "case/bucheon-sinheung-piloti-main-hydrojet/"
+      "detailPath": "case/bucheon-sinheung-piloti-main-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-sinheung-piloti-main-hydrojet-11-640x480.jpg"
     },
     {
       "id": "guro-gaebong-toilet-camera",
@@ -634,11 +676,12 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/guro-gaebong-toilet-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-camera-06-640x480.jpg",
+      "image": "assets/case-photos/guro-gaebong-toilet-camera/06-thumb.webp",
       "location": "서울 구로구 개봉동",
       "serviceLabel": "변기막힘 · 내시경 · 석션",
       "photoCount": 7,
-      "detailPath": "case/guro-gaebong-toilet-camera/"
+      "detailPath": "case/guro-gaebong-toilet-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-camera-06-640x480.jpg"
     },
     {
       "id": "hanam-deokpung-toilet-small-object",
@@ -648,12 +691,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/hanam-deokpung-toilet-small-object/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/hanam-deokpung-toilet-small-object-01-2-640x480.jpg",
+      "image": "assets/case-photos/hanam-deokpung-toilet-small-object/01-thumb.webp",
       "location": "하남시 덕풍동",
       "serviceLabel": "변기막힘 · 이물질 제거",
       "building": "주택",
       "photoCount": 2,
-      "detailPath": "case/hanam-deokpung-toilet-small-object/"
+      "detailPath": "case/hanam-deokpung-toilet-small-object/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/hanam-deokpung-toilet-small-object-01-2-640x480.jpg"
     },
     {
       "id": "gangseo-ujangsan-bathroom-hair",
@@ -663,12 +707,13 @@
       "service": "bathroom",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangseo-ujangsan-bathroom-hair/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangseo-ujangsan-bathroom-hair-05-640x480.jpg",
+      "image": "assets/case-photos/gangseo-ujangsan-bathroom-hair/05-thumb.webp",
       "location": "서울 강서구 우장산동",
       "serviceLabel": "욕실 하수구막힘 · 스프링",
       "building": "상가주택",
       "photoCount": 10,
-      "detailPath": "case/gangseo-ujangsan-bathroom-hair/"
+      "detailPath": "case/gangseo-ujangsan-bathroom-hair/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangseo-ujangsan-bathroom-hair-05-640x480.jpg"
     },
     {
       "id": "gwangmyeong-toilet-suction-food",
@@ -678,11 +723,12 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-toilet-suction-food/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-toilet-suction-food-02-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-toilet-suction-food/02-thumb.webp",
       "location": "경기 광명시 광명동",
       "serviceLabel": "변기막힘 · 석션",
       "photoCount": 2,
-      "detailPath": "case/gwangmyeong-toilet-suction-food/"
+      "detailPath": "case/gwangmyeong-toilet-suction-food/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-toilet-suction-food-02-640x480.jpg"
     },
     {
       "id": "geumcheon-doksan-sink-hose-replace",
@@ -692,12 +738,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/geumcheon-doksan-sink-hose-replace/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/geumcheon-doksan-sink-hose-replace-01-2-640x480.jpg",
+      "image": "assets/case-photos/geumcheon-doksan-sink-hose-replace/01-thumb.webp",
       "location": "서울 금천구 독산동",
       "serviceLabel": "싱크대막힘 · 주름관 교체",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/geumcheon-doksan-sink-hose-replace/"
+      "detailPath": "case/geumcheon-doksan-sink-hose-replace/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/geumcheon-doksan-sink-hose-replace-01-2-640x480.jpg"
     },
     {
       "id": "incheon-cheongna-kitchen-trench-grease",
@@ -707,11 +754,12 @@
       "service": "drain",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-cheongna-kitchen-trench-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-cheongna-kitchen-trench-grease-10-640x480.jpg",
+      "image": "assets/case-photos/incheon-cheongna-kitchen-trench-grease/06-thumb.webp",
       "location": "인천 서구 청라",
       "serviceLabel": "주방 하수구막힘 · 스프링",
       "photoCount": 14,
-      "detailPath": "case/incheon-cheongna-kitchen-trench-grease/"
+      "detailPath": "case/incheon-cheongna-kitchen-trench-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-cheongna-kitchen-trench-grease-10-640x480.jpg"
     },
     {
       "id": "ilsan-daehwa-sink-grease-camera",
@@ -721,12 +769,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-daehwa-sink-grease-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/ilsan-daehwa-sink-grease-camera-01-2-640x480.jpg",
+      "image": "assets/case-photos/ilsan-daehwa-sink-grease-camera/01-thumb.webp",
       "location": "고양시 일산서구 대화동",
       "serviceLabel": "싱크대막힘 · 기름 제거",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/ilsan-daehwa-sink-grease-camera/"
+      "detailPath": "case/ilsan-daehwa-sink-grease-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/ilsan-daehwa-sink-grease-camera-01-2-640x480.jpg"
     },
     {
       "id": "yeongdeungpo-dangsan-toilet-angle-valve",
@@ -736,12 +785,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/yeongdeungpo-dangsan-toilet-angle-valve/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yeongdeungpo-dangsan-toilet-angle-valve-01-2-640x480.jpg",
+      "image": "assets/case-photos/yeongdeungpo-dangsan-toilet-angle-valve/01-thumb.webp",
       "location": "서울 영등포구 당산동",
       "serviceLabel": "변기 앵글밸브 점검",
       "building": "주택",
       "photoCount": 3,
-      "detailPath": "case/yeongdeungpo-dangsan-toilet-angle-valve/"
+      "detailPath": "case/yeongdeungpo-dangsan-toilet-angle-valve/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yeongdeungpo-dangsan-toilet-angle-valve-01-2-640x480.jpg"
     },
     {
       "id": "gangseo-ujangsan-toilet-removal",
@@ -751,11 +801,12 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangseo-ujangsan-toilet-removal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangseo-ujangsan-toilet-removal-05-640x480.jpg",
+      "image": "assets/case-photos/gangseo-ujangsan-toilet-removal/05-thumb.webp",
       "location": "서울 강서구 우장산동",
       "serviceLabel": "변기막힘 · 변기 탈거",
       "photoCount": 5,
-      "detailPath": "case/gangseo-ujangsan-toilet-removal/"
+      "detailPath": "case/gangseo-ujangsan-toilet-removal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangseo-ujangsan-toilet-removal-05-640x480.jpg"
     },
     {
       "id": "paju-mokdong-bathroom-drain-spring",
@@ -765,12 +816,13 @@
       "service": "bathroom",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-mokdong-bathroom-drain-spring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-mokdong-bathroom-drain-spring-01-2-640x480.jpg",
+      "image": "assets/case-photos/paju-mokdong-bathroom-drain-spring/01-thumb.webp",
       "location": "파주시 목동동",
       "serviceLabel": "욕실막힘 · 바닥 배수구 스프링",
       "building": "주택",
       "photoCount": 3,
-      "detailPath": "case/paju-mokdong-bathroom-drain-spring/"
+      "detailPath": "case/paju-mokdong-bathroom-drain-spring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-mokdong-bathroom-drain-spring-01-2-640x480.jpg"
     },
     {
       "id": "yongsan-hannam-cafe-sink-dairy",
@@ -780,12 +832,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/yongsan-hannam-cafe-sink-dairy/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yongsan-hannam-cafe-sink-dairy-04-640x480.jpg",
+      "image": "assets/case-photos/yongsan-hannam-cafe-sink-dairy/04-thumb.webp",
       "location": "서울 용산구 한남동",
       "serviceLabel": "싱크대막힘 · 스프링 · 내시경",
       "building": "카페",
       "photoCount": 9,
-      "detailPath": "case/yongsan-hannam-cafe-sink-dairy/"
+      "detailPath": "case/yongsan-hannam-cafe-sink-dairy/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/yongsan-hannam-cafe-sink-dairy-04-640x480.jpg"
     },
     {
       "id": "gwangjin-guui-sink-metal-ring",
@@ -795,12 +848,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gwangjin-guui-sink-metal-ring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangjin-guui-sink-metal-ring-01-2-640x480.jpg",
+      "image": "assets/case-photos/gwangjin-guui-sink-metal-ring/01-thumb.webp",
       "location": "서울 광진구 구의동",
       "serviceLabel": "싱크대막힘 · 이물질 제거",
       "building": "주택",
       "photoCount": 7,
-      "detailPath": "case/gwangjin-guui-sink-metal-ring/"
+      "detailPath": "case/gwangjin-guui-sink-metal-ring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangjin-guui-sink-metal-ring-01-2-640x480.jpg"
     },
     {
       "id": "guro-gaebong-toilet-plastic",
@@ -810,11 +864,12 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/guro-gaebong-toilet-plastic/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-plastic-02-640x480.jpg",
+      "image": "assets/case-photos/guro-gaebong-toilet-plastic/02-thumb.webp",
       "location": "서울 구로구 개봉동",
       "serviceLabel": "변기막힘 · 석션",
       "photoCount": 2,
-      "detailPath": "case/guro-gaebong-toilet-plastic/"
+      "detailPath": "case/guro-gaebong-toilet-plastic/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-plastic-02-640x480.jpg"
     },
     {
       "id": "guri-inchang-sink-hose-service",
@@ -824,12 +879,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/guri-inchang-sink-hose-service/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guri-inchang-sink-hose-service-01-2-640x480.jpg",
+      "image": "assets/case-photos/guri-inchang-sink-hose-service/01-thumb.webp",
       "location": "구리시 인창동",
       "serviceLabel": "싱크대막힘 · 주름관 서비스",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/guri-inchang-sink-hose-service/"
+      "detailPath": "case/guri-inchang-sink-hose-service/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guri-inchang-sink-hose-service-01-2-640x480.jpg"
     },
     {
       "id": "bucheon-simgok-sink-hose-stuck",
@@ -839,11 +895,12 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-simgok-sink-hose-stuck/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-simgok-sink-hose-stuck-06-640x480.jpg",
+      "image": "assets/case-photos/bucheon-simgok-sink-hose-stuck/06-thumb.webp",
       "location": "경기 부천시 심곡동",
       "serviceLabel": "싱크대막힘 · 주름관 교체",
       "photoCount": 9,
-      "detailPath": "case/bucheon-simgok-sink-hose-stuck/"
+      "detailPath": "case/bucheon-simgok-sink-hose-stuck/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-simgok-sink-hose-stuck-06-640x480.jpg"
     },
     {
       "id": "paju-unjeong-sink-chain-scaling",
@@ -853,11 +910,12 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-unjeong-sink-chain-scaling/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-unjeong-sink-chain-scaling-09-640x480.jpg",
+      "image": "assets/case-photos/paju-unjeong-sink-chain-scaling/09-thumb.webp",
       "location": "경기 파주시 운정",
       "serviceLabel": "싱크대막힘 · 체인 스케일링",
       "photoCount": 15,
-      "detailPath": "case/paju-unjeong-sink-chain-scaling/"
+      "detailPath": "case/paju-unjeong-sink-chain-scaling/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-unjeong-sink-chain-scaling-09-640x480.jpg"
     },
     {
       "id": "seongbuk-gireum-apt-sink-scale",
@@ -867,12 +925,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/seongbuk-gireum-apt-sink-scale/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seongbuk-gireum-apt-sink-scale-01-2-640x480.jpg",
+      "image": "assets/case-photos/seongbuk-gireum-apt-sink-scale/01-thumb.webp",
       "location": "서울 성북구 길음동",
       "serviceLabel": "싱크대막힘 · 배관 청소",
       "building": "아파트",
       "photoCount": 8,
-      "detailPath": "case/seongbuk-gireum-apt-sink-scale/"
+      "detailPath": "case/seongbuk-gireum-apt-sink-scale/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seongbuk-gireum-apt-sink-scale-01-2-640x480.jpg"
     },
     {
       "id": "gimpo-janggi-villa-sink-camera",
@@ -882,12 +941,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gimpo-janggi-villa-sink-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gimpo-janggi-villa-sink-camera-01-2-640x480.jpg",
+      "image": "assets/case-photos/gimpo-janggi-villa-sink-camera/01-thumb.webp",
       "location": "김포시 장기동",
       "serviceLabel": "싱크대막힘 · 배관 청소",
       "building": "빌라",
       "photoCount": 8,
-      "detailPath": "case/gimpo-janggi-villa-sink-camera/"
+      "detailPath": "case/gimpo-janggi-villa-sink-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gimpo-janggi-villa-sink-camera-01-2-640x480.jpg"
     },
     {
       "id": "seocho-bangbae-laundry-backflow-hydrojet",
@@ -897,12 +957,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/seocho-bangbae-laundry-backflow-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seocho-bangbae-laundry-backflow-hydrojet-01-2-640x480.jpg",
+      "image": "assets/case-photos/seocho-bangbae-laundry-backflow-hydrojet/01-thumb.webp",
       "location": "서울 서초구 방배동",
       "serviceLabel": "하수구막힘 · 고압세척",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/seocho-bangbae-laundry-backflow-hydrojet/"
+      "detailPath": "case/seocho-bangbae-laundry-backflow-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seocho-bangbae-laundry-backflow-hydrojet-01-2-640x480.jpg"
     },
     {
       "id": "bucheon-yeokgok-toilet-toy-removal",
@@ -912,12 +973,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-yeokgok-toilet-toy-removal/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-yeokgok-toilet-toy-removal-01-2-640x480.jpg",
+      "image": "assets/case-photos/bucheon-yeokgok-toilet-toy-removal/01-thumb.webp",
       "location": "부천시 역곡동",
       "serviceLabel": "변기막힘 · 이물질 탈거",
       "building": "주택",
       "photoCount": 7,
-      "detailPath": "case/bucheon-yeokgok-toilet-toy-removal/"
+      "detailPath": "case/bucheon-yeokgok-toilet-toy-removal/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/bucheon-yeokgok-toilet-toy-removal-01-2-640x480.jpg"
     },
     {
       "id": "gangbuk-suyu-sink-metal-ring",
@@ -927,11 +989,12 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangbuk-suyu-sink-metal-ring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangbuk-suyu-sink-metal-ring-05-640x480.jpg",
+      "image": "assets/case-photos/gangbuk-suyu-sink-metal-ring/05-thumb.webp",
       "location": "서울 강북구 수유동",
       "serviceLabel": "싱크대막힘 · 이물질 회수",
       "photoCount": 7,
-      "detailPath": "case/gangbuk-suyu-sink-metal-ring/"
+      "detailPath": "case/gangbuk-suyu-sink-metal-ring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangbuk-suyu-sink-metal-ring-05-640x480.jpg"
     },
     {
       "id": "dongdaemun-jangan-sink-bathroom-backflow",
@@ -941,12 +1004,13 @@
       "service": "bathroom",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/dongdaemun-jangan-sink-bathroom-backflow/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/dongdaemun-jangan-sink-bathroom-backflow-01-1-640x480.jpg",
+      "image": "assets/case-photos/dongdaemun-jangan-sink-bathroom-backflow/01-thumb.webp",
       "location": "서울 동대문구 장안동",
       "serviceLabel": "욕실막힘 · 싱크 연결 역류",
       "building": "주택",
       "photoCount": 7,
-      "detailPath": "case/dongdaemun-jangan-sink-bathroom-backflow/"
+      "detailPath": "case/dongdaemun-jangan-sink-bathroom-backflow/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/dongdaemun-jangan-sink-bathroom-backflow-01-1-640x480.jpg"
     },
     {
       "id": "gangdong-gangil-sink-grease-hose",
@@ -956,11 +1020,12 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangdong-gangil-sink-grease-hose/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangdong-gangil-sink-grease-hose-04-640x480.jpg",
+      "image": "assets/case-photos/gangdong-gangil-sink-grease-hose/04-thumb.webp",
       "location": "서울 강동구 강일동",
       "serviceLabel": "싱크대막힘 · 스프링 · 주름관 교체",
       "photoCount": 10,
-      "detailPath": "case/gangdong-gangil-sink-grease-hose/"
+      "detailPath": "case/gangdong-gangil-sink-grease-hose/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gangdong-gangil-sink-grease-hose-04-640x480.jpg"
     },
     {
       "id": "ilsan-juyeop-sink-camera-check",
@@ -970,12 +1035,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-juyeop-sink-camera-check/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/ilsan-juyeop-sink-camera-check-01-1-640x480.jpg",
+      "image": "assets/case-photos/ilsan-juyeop-sink-camera-check/01-thumb.webp",
       "location": "고양시 일산서구 주엽동",
       "serviceLabel": "싱크대막힘 · 카메라 확인",
       "building": "아파트",
       "photoCount": 8,
-      "detailPath": "case/ilsan-juyeop-sink-camera-check/"
+      "detailPath": "case/ilsan-juyeop-sink-camera-check/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/ilsan-juyeop-sink-camera-check-01-1-640x480.jpg"
     },
     {
       "id": "incheon-sangok-apt-sink-scale",
@@ -985,12 +1051,13 @@
       "service": "sink",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-sangok-apt-sink-scale/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-sangok-apt-sink-scale-04-640x480.jpg",
+      "image": "assets/case-photos/incheon-sangok-apt-sink-scale/04-thumb.webp",
       "location": "인천 부평구 산곡동",
       "serviceLabel": "싱크대막힘 · 내시경 · 스프링",
       "building": "아파트",
       "photoCount": 8,
-      "detailPath": "case/incheon-sangok-apt-sink-scale/"
+      "detailPath": "case/incheon-sangok-apt-sink-scale/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-sangok-apt-sink-scale-04-640x480.jpg"
     },
     {
       "id": "seongbuk-jeongneung-villa-sink",
@@ -1000,12 +1067,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/seongbuk-jeongneung-villa-sink/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seongbuk-jeongneung-villa-sink-03-640x480.jpg",
+      "image": "assets/case-photos/seongbuk-jeongneung-villa-sink/03-thumb.webp",
       "location": "서울 성북구 정릉동",
       "serviceLabel": "싱크대막힘 · 스프링 · 내시경",
       "building": "빌라",
       "photoCount": 9,
-      "detailPath": "case/seongbuk-jeongneung-villa-sink/"
+      "detailPath": "case/seongbuk-jeongneung-villa-sink/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/seongbuk-jeongneung-villa-sink-03-640x480.jpg"
     },
     {
       "id": "guro-gaebong-toilet-wet-wipes",
@@ -1015,12 +1083,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/guro-gaebong-toilet-wet-wipes/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-wet-wipes-01-1-640x480.jpg",
+      "image": "assets/case-photos/guro-gaebong-toilet-wet-wipes/01-thumb.webp",
       "location": "서울 구로구 개봉동",
       "serviceLabel": "변기막힘 · 물티슈 제거",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/guro-gaebong-toilet-wet-wipes/"
+      "detailPath": "case/guro-gaebong-toilet-wet-wipes/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/guro-gaebong-toilet-wet-wipes-01-1-640x480.jpg"
     },
     {
       "id": "gwangmyeong-haan-kitchen-hydrojet-camera",
@@ -1030,12 +1099,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-haan-kitchen-hydrojet-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-haan-kitchen-hydrojet-camera-01-1-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-haan-kitchen-hydrojet-camera/01-thumb.webp",
       "location": "광명시 하안동",
       "serviceLabel": "하수구막힘 · 고압세척 · 카메라",
       "building": "주방",
       "photoCount": 8,
-      "detailPath": "case/gwangmyeong-haan-kitchen-hydrojet-camera/"
+      "detailPath": "case/gwangmyeong-haan-kitchen-hydrojet-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/gwangmyeong-haan-kitchen-hydrojet-camera-01-1-640x480.jpg"
     },
     {
       "id": "goyang-jugyo-apt-sink-cap",
@@ -1045,12 +1115,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/goyang-jugyo-apt-sink-cap/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/goyang-jugyo-apt-sink-cap-05-640x480.jpg",
+      "image": "assets/case-photos/goyang-jugyo-apt-sink-cap/05-thumb.webp",
       "location": "경기 고양시 덕양구 주교동",
       "serviceLabel": "싱크대막힘 · 스프링 · 주름관",
       "building": "아파트",
       "photoCount": 8,
-      "detailPath": "case/goyang-jugyo-apt-sink-cap/"
+      "detailPath": "case/goyang-jugyo-apt-sink-cap/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/goyang-jugyo-apt-sink-cap-05-640x480.jpg"
     },
     {
       "id": "incheon-nonhyeon-apt-sink-grease",
@@ -1060,12 +1131,13 @@
       "service": "sink",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-nonhyeon-apt-sink-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-nonhyeon-apt-sink-grease-04-640x480.jpg",
+      "image": "assets/case-photos/incheon-nonhyeon-apt-sink-grease/04-thumb.webp",
       "location": "인천 남동구 논현동",
       "serviceLabel": "싱크대막힘 · 스프링 · 내시경",
       "building": "아파트",
       "photoCount": 13,
-      "detailPath": "case/incheon-nonhyeon-apt-sink-grease/"
+      "detailPath": "case/incheon-nonhyeon-apt-sink-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-nonhyeon-apt-sink-grease-04-640x480.jpg"
     },
     {
       "id": "incheon-nonhyeon-toilet-pipe-mold",
@@ -1075,11 +1147,12 @@
       "service": "toilet",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-nonhyeon-toilet-pipe-mold/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-nonhyeon-toilet-pipe-mold-04-640x480.jpg",
+      "image": "assets/case-photos/incheon-nonhyeon-toilet-pipe-mold/04-thumb.webp",
       "location": "인천 남동구 논현동",
       "serviceLabel": "변기막힘 · 변기 탈거 · 스프링",
       "photoCount": 13,
-      "detailPath": "case/incheon-nonhyeon-toilet-pipe-mold/"
+      "detailPath": "case/incheon-nonhyeon-toilet-pipe-mold/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/incheon-nonhyeon-toilet-pipe-mold-04-640x480.jpg"
     },
     {
       "id": "paju-unjeong-sink-dishwasher-taped",
@@ -1089,11 +1162,12 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-unjeong-sink-dishwasher-taped/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-unjeong-sink-dishwasher-taped-03-640x480.jpg",
+      "image": "assets/case-photos/paju-unjeong-sink-dishwasher-taped/03-thumb.webp",
       "location": "경기 파주시 운정",
       "serviceLabel": "싱크대막힘 · 식기세척기 배수 · 스프링",
       "photoCount": 8,
-      "detailPath": "case/paju-unjeong-sink-dishwasher-taped/"
+      "detailPath": "case/paju-unjeong-sink-dishwasher-taped/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/10/paju-unjeong-sink-dishwasher-taped-03-640x480.jpg"
     },
     {
       "id": "yangcheon-mokdong-sink-main-riser",
@@ -1103,12 +1177,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/yangcheon-mokdong-sink-main-riser/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/yangcheon-mokdong-sink-main-riser-01-1-640x480.jpg",
+      "image": "assets/case-photos/yangcheon-mokdong-sink-main-riser/01-thumb.webp",
       "location": "서울 양천구 목동",
       "serviceLabel": "싱크대막힘 · 메인 입상관 청소",
       "building": "아파트",
       "photoCount": 4,
-      "detailPath": "case/yangcheon-mokdong-sink-main-riser/"
+      "detailPath": "case/yangcheon-mokdong-sink-main-riser/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/yangcheon-mokdong-sink-main-riser-01-1-640x480.jpg"
     },
     {
       "id": "ilsan-songpo-sink-disposer",
@@ -1118,12 +1193,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-songpo-sink-disposer/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/ilsan-songpo-sink-disposer-04-640x480.jpg",
+      "image": "assets/case-photos/ilsan-songpo-sink-disposer/04-thumb.webp",
       "location": "경기 고양시 일산서구 송포동",
       "serviceLabel": "싱크대막힘 · 석션 · 내시경",
       "building": "아파트",
       "photoCount": 8,
-      "detailPath": "case/ilsan-songpo-sink-disposer/"
+      "detailPath": "case/ilsan-songpo-sink-disposer/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/ilsan-songpo-sink-disposer-04-640x480.jpg"
     },
     {
       "id": "paju-dongpae-toilet-sewer-pipe",
@@ -1133,12 +1209,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-dongpae-toilet-sewer-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-dongpae-toilet-sewer-pipe-01-1-640x480.jpg",
+      "image": "assets/case-photos/paju-dongpae-toilet-sewer-pipe/01-thumb.webp",
       "location": "파주시 동패동",
       "serviceLabel": "변기막힘 · 오수관 청소",
       "building": "주택",
       "photoCount": 6,
-      "detailPath": "case/paju-dongpae-toilet-sewer-pipe/"
+      "detailPath": "case/paju-dongpae-toilet-sewer-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-dongpae-toilet-sewer-pipe-01-1-640x480.jpg"
     },
     {
       "id": "seongnam-yatap-moving-in-sink-scale",
@@ -1148,12 +1225,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/seongnam-yatap-moving-in-sink-scale/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/seongnam-yatap-moving-in-sink-scale-01-1-640x480.jpg",
+      "image": "assets/case-photos/seongnam-yatap-moving-in-sink-scale/01-thumb.webp",
       "location": "성남시 분당구 야탑동",
       "serviceLabel": "싱크대막힘 · 스케일링",
       "building": "주택",
       "photoCount": 7,
-      "detailPath": "case/seongnam-yatap-moving-in-sink-scale/"
+      "detailPath": "case/seongnam-yatap-moving-in-sink-scale/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/seongnam-yatap-moving-in-sink-scale-01-1-640x480.jpg"
     },
     {
       "id": "nowon-sanggye-old-apt-bath-scale",
@@ -1163,12 +1241,13 @@
       "service": "bathroom",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/nowon-sanggye-old-apt-bath-scale/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/nowon-sanggye-old-apt-bath-scale-01-1-640x480.jpg",
+      "image": "assets/case-photos/nowon-sanggye-old-apt-bath-scale/01-thumb.webp",
       "location": "서울 노원구 상계동",
       "serviceLabel": "욕실막힘 · 배관 석회 제거",
       "building": "오래된 아파트",
       "photoCount": 8,
-      "detailPath": "case/nowon-sanggye-old-apt-bath-scale/"
+      "detailPath": "case/nowon-sanggye-old-apt-bath-scale/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/nowon-sanggye-old-apt-bath-scale-01-1-640x480.jpg"
     },
     {
       "id": "region-gajwa-sink-hose-knife",
@@ -1178,12 +1257,13 @@
       "service": "sink",
       "area": "경남",
       "url": "https://ghostpipe.co.kr/case/region-gajwa-sink-hose-knife/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/region-gajwa-sink-hose-knife-01-1-640x480.jpg",
+      "image": "assets/case-photos/region-gajwa-sink-hose-knife/01-thumb.webp",
       "location": "진주시 가좌동",
       "serviceLabel": "싱크대막힘 · 주름관 교체",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/region-gajwa-sink-hose-knife/"
+      "detailPath": "case/region-gajwa-sink-hose-knife/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/region-gajwa-sink-hose-knife-01-1-640x480.jpg"
     },
     {
       "id": "gangdong-cheonho-villa-bathroom-sink-link",
@@ -1193,12 +1273,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangdong-cheonho-villa-bathroom-sink-link/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gangdong-cheonho-villa-bathroom-sink-link-01-1-640x480.jpg",
+      "image": "assets/case-photos/gangdong-cheonho-villa-bathroom-sink-link/01-thumb.webp",
       "location": "서울 강동구 천호동",
       "serviceLabel": "하수구막힘 · 화장실·싱크 연결 배관",
       "building": "빌라",
       "photoCount": 8,
-      "detailPath": "case/gangdong-cheonho-villa-bathroom-sink-link/"
+      "detailPath": "case/gangdong-cheonho-villa-bathroom-sink-link/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gangdong-cheonho-villa-bathroom-sink-link-01-1-640x480.jpg"
     },
     {
       "id": "gimpo-gurae-toilet-removal-object",
@@ -1208,12 +1289,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gimpo-gurae-toilet-removal-object/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gimpo-gurae-toilet-removal-object-01-1-640x480.jpg",
+      "image": "assets/case-photos/gimpo-gurae-toilet-removal-object/01-thumb.webp",
       "location": "김포시 구래동",
       "serviceLabel": "변기막힘 · 변기 탈거",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/gimpo-gurae-toilet-removal-object/"
+      "detailPath": "case/gimpo-gurae-toilet-removal-object/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gimpo-gurae-toilet-removal-object-01-1-640x480.jpg"
     },
     {
       "id": "bucheon-sinheung-bathroom-backflow-scaling",
@@ -1223,11 +1305,12 @@
       "service": "bathroom",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-sinheung-bathroom-backflow-scaling/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-sinheung-bathroom-backflow-scaling-01-640x480.jpg",
+      "image": "assets/case-photos/bucheon-sinheung-bathroom-backflow-scaling/01-thumb.webp",
       "location": "경기 부천시 신흥동",
       "serviceLabel": "화장실 하수구 역류 · 배관 스케일링",
       "photoCount": 7,
-      "detailPath": "case/bucheon-sinheung-bathroom-backflow-scaling/"
+      "detailPath": "case/bucheon-sinheung-bathroom-backflow-scaling/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-sinheung-bathroom-backflow-scaling-01-640x480.jpg"
     },
     {
       "id": "mapo-mangwon-toilet-sewer-buildup",
@@ -1237,12 +1320,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/mapo-mangwon-toilet-sewer-buildup/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/mapo-mangwon-toilet-sewer-buildup-01-1-640x480.jpg",
+      "image": "assets/case-photos/mapo-mangwon-toilet-sewer-buildup/01-thumb.webp",
       "location": "서울 마포구 망원동",
       "serviceLabel": "변기막힘 · 오수관 청소",
       "building": "주택",
       "photoCount": 4,
-      "detailPath": "case/mapo-mangwon-toilet-sewer-buildup/"
+      "detailPath": "case/mapo-mangwon-toilet-sewer-buildup/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/mapo-mangwon-toilet-sewer-buildup-01-1-640x480.jpg"
     },
     {
       "id": "paju-geumchon-toilet-mold-sludge",
@@ -1252,11 +1336,12 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-geumchon-toilet-mold-sludge/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-geumchon-toilet-mold-sludge-08-640x480.jpg",
+      "image": "assets/case-photos/paju-geumchon-toilet-mold-sludge/08-thumb.webp",
       "location": "경기 파주시 금촌동",
       "serviceLabel": "변기막힘 · 변기 탈거 · 오수관",
       "photoCount": 9,
-      "detailPath": "case/paju-geumchon-toilet-mold-sludge/"
+      "detailPath": "case/paju-geumchon-toilet-mold-sludge/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-geumchon-toilet-mold-sludge-08-640x480.jpg"
     },
     {
       "id": "guro-oryu-sink-camera-spring",
@@ -1266,11 +1351,12 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/guro-oryu-sink-camera-spring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/guro-oryu-sink-camera-spring-04-640x480.jpg",
+      "image": "assets/case-photos/guro-oryu-sink-camera-spring/04-thumb.webp",
       "location": "서울 구로구 오류동",
       "serviceLabel": "싱크대막힘 · 내시경 · 스프링",
       "photoCount": 11,
-      "detailPath": "case/guro-oryu-sink-camera-spring/"
+      "detailPath": "case/guro-oryu-sink-camera-spring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/guro-oryu-sink-camera-spring-04-640x480.jpg"
     },
     {
       "id": "bucheon-jungdong-nursing-home-kitchen-camera",
@@ -1280,12 +1366,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-jungdong-nursing-home-kitchen-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-jungdong-nursing-home-kitchen-camera-01-1-640x480.jpg",
+      "image": "assets/case-photos/bucheon-jungdong-nursing-home-kitchen-camera/01-thumb.webp",
       "location": "부천시 중동",
       "serviceLabel": "하수구막힘 · 배관 내시경",
       "building": "요양시설 주방",
       "photoCount": 6,
-      "detailPath": "case/bucheon-jungdong-nursing-home-kitchen-camera/"
+      "detailPath": "case/bucheon-jungdong-nursing-home-kitchen-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-jungdong-nursing-home-kitchen-camera-01-1-640x480.jpg"
     },
     {
       "id": "gwangmyeong-soha-multi-house-backflow",
@@ -1295,12 +1382,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-soha-multi-house-backflow/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwangmyeong-soha-multi-house-backflow-07-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-soha-multi-house-backflow/06-thumb.webp",
       "location": "경기 광명시 소하동",
       "serviceLabel": "하수구 역류 · 천장 배관 청소",
       "building": "다세대주택",
       "photoCount": 12,
-      "detailPath": "case/gwangmyeong-soha-multi-house-backflow/"
+      "detailPath": "case/gwangmyeong-soha-multi-house-backflow/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwangmyeong-soha-multi-house-backflow-07-640x480.jpg"
     },
     {
       "id": "hanam-mangwol-urinal-clog",
@@ -1310,12 +1398,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/hanam-mangwol-urinal-clog/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/hanam-mangwol-urinal-clog-01-1-640x480.jpg",
+      "image": "assets/case-photos/hanam-mangwol-urinal-clog/01-thumb.webp",
       "location": "하남시 망월동",
       "serviceLabel": "소변기막힘 · 스프링",
       "building": "상가 화장실",
       "photoCount": 6,
-      "detailPath": "case/hanam-mangwol-urinal-clog/"
+      "detailPath": "case/hanam-mangwol-urinal-clog/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/hanam-mangwol-urinal-clog-01-1-640x480.jpg"
     },
     {
       "id": "gwanak-bongcheon-villa-main-hydrojet",
@@ -1325,12 +1414,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gwanak-bongcheon-villa-main-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwanak-bongcheon-villa-main-hydrojet-01-1-640x480.jpg",
+      "image": "assets/case-photos/gwanak-bongcheon-villa-main-hydrojet/01-thumb.webp",
       "location": "서울 관악구 봉천동",
       "serviceLabel": "하수구막힘 · 고압세척",
       "building": "빌라",
       "photoCount": 8,
-      "detailPath": "case/gwanak-bongcheon-villa-main-hydrojet/"
+      "detailPath": "case/gwanak-bongcheon-villa-main-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwanak-bongcheon-villa-main-hydrojet-01-1-640x480.jpg"
     },
     {
       "id": "ilsan-baekseok-cafe-sink-grease",
@@ -1340,12 +1430,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/ilsan-baekseok-cafe-sink-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/ilsan-baekseok-cafe-sink-grease-01-1-640x480.jpg",
+      "image": "assets/case-photos/ilsan-baekseok-cafe-sink-grease/01-thumb.webp",
       "location": "고양시 일산서구 백석동",
       "serviceLabel": "싱크대막힘 · 배관 스케일링",
       "building": "카페",
       "photoCount": 8,
-      "detailPath": "case/ilsan-baekseok-cafe-sink-grease/"
+      "detailPath": "case/ilsan-baekseok-cafe-sink-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/ilsan-baekseok-cafe-sink-grease-01-1-640x480.jpg"
     },
     {
       "id": "gwangmyeong-cheolsan-villa-sink-bathroom-merge",
@@ -1355,12 +1446,13 @@
       "service": "sink",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gwangmyeong-cheolsan-villa-sink-bathroom-merge/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwangmyeong-cheolsan-villa-sink-bathroom-merge-01-1-640x480.jpg",
+      "image": "assets/case-photos/gwangmyeong-cheolsan-villa-sink-bathroom-merge/01-thumb.webp",
       "location": "광명시 철산동",
       "serviceLabel": "싱크대막힘 · 화장실 합류 배관",
       "building": "빌라",
       "photoCount": 8,
-      "detailPath": "case/gwangmyeong-cheolsan-villa-sink-bathroom-merge/"
+      "detailPath": "case/gwangmyeong-cheolsan-villa-sink-bathroom-merge/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gwangmyeong-cheolsan-villa-sink-bathroom-merge-01-1-640x480.jpg"
     },
     {
       "id": "eunpyeong-bulgwang-sink-camera",
@@ -1370,12 +1462,13 @@
       "service": "sink",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/eunpyeong-bulgwang-sink-camera/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/eunpyeong-bulgwang-sink-camera-01-1-640x480.jpg",
+      "image": "assets/case-photos/eunpyeong-bulgwang-sink-camera/01-thumb.webp",
       "location": "서울 은평구 불광동",
       "serviceLabel": "싱크대막힘 · 배관 카메라",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/eunpyeong-bulgwang-sink-camera/"
+      "detailPath": "case/eunpyeong-bulgwang-sink-camera/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/eunpyeong-bulgwang-sink-camera-01-1-640x480.jpg"
     },
     {
       "id": "paju-yadang-restaurant-sump-spring",
@@ -1385,12 +1478,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-yadang-restaurant-sump-spring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-yadang-restaurant-sump-spring-01-1-640x480.jpg",
+      "image": "assets/case-photos/paju-yadang-restaurant-sump-spring/01-thumb.webp",
       "location": "파주시 야당동",
       "serviceLabel": "하수구막힘 · 집수정 스프링",
       "building": "음식점",
       "photoCount": 8,
-      "detailPath": "case/paju-yadang-restaurant-sump-spring/"
+      "detailPath": "case/paju-yadang-restaurant-sump-spring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/paju-yadang-restaurant-sump-spring-01-1-640x480.jpg"
     },
     {
       "id": "gimpo-unyang-toilet-suction",
@@ -1400,12 +1494,13 @@
       "service": "toilet",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/gimpo-unyang-toilet-suction/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gimpo-unyang-toilet-suction-01-1-640x480.jpg",
+      "image": "assets/case-photos/gimpo-unyang-toilet-suction/01-thumb.webp",
       "location": "김포시 운양동",
       "serviceLabel": "변기막힘 · 석션 작업",
       "building": "주택",
       "photoCount": 5,
-      "detailPath": "case/gimpo-unyang-toilet-suction/"
+      "detailPath": "case/gimpo-unyang-toilet-suction/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gimpo-unyang-toilet-suction-01-1-640x480.jpg"
     },
     {
       "id": "gangseo-hwagok-toilet-floor-drain",
@@ -1415,12 +1510,13 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangseo-hwagok-toilet-floor-drain/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gangseo-hwagok-toilet-floor-drain-01-1-640x480.jpg",
+      "image": "assets/case-photos/gangseo-hwagok-toilet-floor-drain/01-thumb.webp",
       "location": "서울 강서구 화곡동",
       "serviceLabel": "변기막힘 · 바닥 배수구 막힘",
       "building": "주택",
       "photoCount": 8,
-      "detailPath": "case/gangseo-hwagok-toilet-floor-drain/"
+      "detailPath": "case/gangseo-hwagok-toilet-floor-drain/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/gangseo-hwagok-toilet-floor-drain-01-1-640x480.jpg"
     },
     {
       "id": "bucheon-simgok-old-apt-main-pipe",
@@ -1430,12 +1526,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-simgok-old-apt-main-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-simgok-old-apt-main-pipe-01-1-640x480.jpg",
+      "image": "assets/case-photos/bucheon-simgok-old-apt-main-pipe/01-thumb.webp",
       "location": "부천시 심곡동",
       "serviceLabel": "하수구막힘 · 메인 횡주관 스프링",
       "building": "오래된 아파트",
       "photoCount": 7,
-      "detailPath": "case/bucheon-simgok-old-apt-main-pipe/"
+      "detailPath": "case/bucheon-simgok-old-apt-main-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-simgok-old-apt-main-pipe-01-1-640x480.jpg"
     },
     {
       "id": "bucheon-chunui-salad-shop-grease",
@@ -1445,12 +1542,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/bucheon-chunui-salad-shop-grease/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-chunui-salad-shop-grease-02-640x480.jpg",
+      "image": "assets/case-photos/bucheon-chunui-salad-shop-grease/02-thumb.webp",
       "location": "경기 부천시 춘의동",
       "serviceLabel": "하수구막힘 · 스프링 · 석션",
       "building": "샐러드 가게",
       "photoCount": 6,
-      "detailPath": "case/bucheon-chunui-salad-shop-grease/"
+      "detailPath": "case/bucheon-chunui-salad-shop-grease/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/09/bucheon-chunui-salad-shop-grease-02-640x480.jpg"
     },
     {
       "id": "yongsan-laundry-backflow-white-cement",
@@ -1460,11 +1558,12 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/yongsan-laundry-backflow-white-cement/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/08/yongsan-laundry-backflow-white-cement-05-640x480.jpg",
+      "image": "assets/case-photos/yongsan-laundry-backflow-white-cement/05-thumb.webp",
       "location": "서울 용산구 용산2가동",
       "serviceLabel": "하수구 역류 · 이물질 제거",
       "photoCount": 9,
-      "detailPath": "case/yongsan-laundry-backflow-white-cement/"
+      "detailPath": "case/yongsan-laundry-backflow-white-cement/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/08/yongsan-laundry-backflow-white-cement-05-640x480.jpg"
     },
     {
       "id": "gangbuk-ui-villa-main-roots",
@@ -1474,12 +1573,13 @@
       "service": "drain",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangbuk-ui-villa-main-roots/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/08/gangbuk-ui-villa-main-roots-03-640x480.jpg",
+      "image": "assets/case-photos/gangbuk-ui-villa-main-roots/03-thumb.webp",
       "location": "서울 강북구 우이동",
       "serviceLabel": "빌라 메인 하수구 · 스프링 · 고압세척",
       "building": "빌라",
       "photoCount": 10,
-      "detailPath": "case/gangbuk-ui-villa-main-roots/"
+      "detailPath": "case/gangbuk-ui-villa-main-roots/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/08/gangbuk-ui-villa-main-roots-03-640x480.jpg"
     },
     {
       "id": "anyang-seoksu-restaurant-sump-hydrojet",
@@ -1489,12 +1589,13 @@
       "service": "jetting",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/anyang-seoksu-restaurant-sump-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/07/anyang-seoksu-restaurant-sump-hydrojet-06-640x480.jpg",
+      "image": "assets/case-photos/anyang-seoksu-restaurant-sump-hydrojet/06-thumb.webp",
       "location": "경기 안양시 만안구 석수동",
       "serviceLabel": "집수정 역류 · 고압세척",
       "building": "식당 건물",
       "photoCount": 8,
-      "detailPath": "case/anyang-seoksu-restaurant-sump-hydrojet/"
+      "detailPath": "case/anyang-seoksu-restaurant-sump-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/07/anyang-seoksu-restaurant-sump-hydrojet-06-640x480.jpg"
     },
     {
       "id": "gangdong-godeok-old-apt-bathroom-trap",
@@ -1504,12 +1605,13 @@
       "service": "bathroom",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gangdong-godeok-old-apt-bathroom-trap/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/07/gangdong-godeok-old-apt-bathroom-trap-11-640x480.jpg",
+      "image": "assets/case-photos/gangdong-godeok-old-apt-bathroom-trap/06-thumb.webp",
       "location": "서울 강동구 고덕동",
       "serviceLabel": "욕실 하수구막힘 · 트랩 제거 · 방수",
       "building": "구축 아파트",
       "photoCount": 16,
-      "detailPath": "case/gangdong-godeok-old-apt-bathroom-trap/"
+      "detailPath": "case/gangdong-godeok-old-apt-bathroom-trap/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/07/gangdong-godeok-old-apt-bathroom-trap-11-640x480.jpg"
     },
     {
       "id": "gwanak-toilet-spam",
@@ -1519,11 +1621,12 @@
       "service": "toilet",
       "area": "서울",
       "url": "https://ghostpipe.co.kr/case/gwanak-toilet-spam/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/06/gwanak-toilet-spam-04-640x480.jpg",
+      "image": "assets/case-photos/gwanak-toilet-spam/03-thumb.webp",
       "location": "서울 관악구 조원동",
       "serviceLabel": "변기막힘 · 석션",
       "photoCount": 4,
-      "detailPath": "case/gwanak-toilet-spam/"
+      "detailPath": "case/gwanak-toilet-spam/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/06/gwanak-toilet-spam-04-640x480.jpg"
     },
     {
       "id": "paju-unjeong-villa-sewer-main-hydrojet",
@@ -1533,12 +1636,13 @@
       "service": "drain",
       "area": "경기",
       "url": "https://ghostpipe.co.kr/case/paju-unjeong-villa-sewer-main-hydrojet/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2026/01/paju-unjeong-villa-sewer-main-hydrojet-08-640x480.jpg",
+      "image": "assets/case-photos/paju-unjeong-villa-sewer-main-hydrojet/07-thumb.webp",
       "location": "경기 파주시 운정",
       "serviceLabel": "빌라 메인 하수구 · 고압세척",
       "building": "빌라",
       "photoCount": 11,
-      "detailPath": "case/paju-unjeong-villa-sewer-main-hydrojet/"
+      "detailPath": "case/paju-unjeong-villa-sewer-main-hydrojet/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2026/01/paju-unjeong-villa-sewer-main-hydrojet-08-640x480.jpg"
     },
     {
       "id": "incheon-guwol-toilet-sewer-pipe",
@@ -1548,11 +1652,12 @@
       "service": "toilet",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-guwol-toilet-sewer-pipe/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/incheon-guwol-toilet-sewer-pipe-04-640x480.jpg",
+      "image": "assets/case-photos/incheon-guwol-toilet-sewer-pipe/04-thumb.webp",
       "location": "인천 남동구 구월동",
       "serviceLabel": "변기막힘 · 오수관 · 스프링",
       "photoCount": 6,
-      "detailPath": "case/incheon-guwol-toilet-sewer-pipe/"
+      "detailPath": "case/incheon-guwol-toilet-sewer-pipe/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/incheon-guwol-toilet-sewer-pipe-04-640x480.jpg"
     },
     {
       "id": "incheon-juan-toilet-wet-wipes",
@@ -1562,11 +1667,12 @@
       "service": "toilet",
       "area": "인천",
       "url": "https://ghostpipe.co.kr/case/incheon-juan-toilet-wet-wipes/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/incheon-juan-toilet-wet-wipes-04-640x480.jpg",
+      "image": "assets/case-photos/incheon-juan-toilet-wet-wipes/04-thumb.webp",
       "location": "인천 미추홀구 주안동",
       "serviceLabel": "변기막힘 · 변기 탈거 · 스프링",
       "photoCount": 5,
-      "detailPath": "case/incheon-juan-toilet-wet-wipes/"
+      "detailPath": "case/incheon-juan-toilet-wet-wipes/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/incheon-juan-toilet-wet-wipes-04-640x480.jpg"
     },
     {
       "id": "restaurant-sump-grease-spring",
@@ -1576,11 +1682,12 @@
       "service": "cleaning",
       "area": "",
       "url": "https://ghostpipe.co.kr/case/restaurant-sump-grease-spring/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/restaurant-sump-grease-spring-02-640x480.jpg",
+      "image": "assets/case-photos/restaurant-sump-grease-spring/02-thumb.webp",
       "serviceLabel": "식당 집수정 배관 · 스프링",
       "building": "식당",
       "photoCount": 8,
-      "detailPath": "case/restaurant-sump-grease-spring/"
+      "detailPath": "case/restaurant-sump-grease-spring/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2025/12/restaurant-sump-grease-spring-02-640x480.jpg"
     },
     {
       "id": "toilet-tissue-camera-check",
@@ -1590,10 +1697,11 @@
       "service": "toilet",
       "area": "",
       "url": "https://ghostpipe.co.kr/case/toilet-tissue-camera-check/",
-      "image": "https://ghostpipe.co.kr/wp-content/uploads/2025/09/toilet-tissue-camera-check-05-640x480.jpg",
+      "image": "assets/case-photos/toilet-tissue-camera-check/05-thumb.webp",
       "serviceLabel": "변기막힘 · 석션 · 내시경",
       "photoCount": 6,
-      "detailPath": "case/toilet-tissue-camera-check/"
+      "detailPath": "case/toilet-tissue-camera-check/",
+      "sourceImage": "https://ghostpipe.co.kr/wp-content/uploads/2025/09/toilet-tissue-camera-check-05-640x480.jpg"
     }
   ],
   "tips": [
