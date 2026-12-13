@@ -3,172 +3,274 @@
   "publishApproved": false,
   "routes": [
     {
-      "path": "/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/drain/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/sink/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/toilet/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/bathroom/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/cleaning/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/service/jetting/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/area/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/price/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/case/",
-      "status": "hold-empty-content"
-    },
-    {
-      "path": "/tips/",
-      "status": "hold-empty-content"
-    },
-    {
-      "path": "/faq/",
-      "status": "hold-source-verification"
-    },
-    {
-      "path": "/area/seoul/gangseo/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/seoul/guro/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/seoul/gangdong/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/seoul/gangbuk/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/seoul/gwanak/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/seoul/seongbuk/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/bucheon/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/paju/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/ilsan/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/gwangmyeong/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/gimpo/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeonggi/hanam/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/incheon/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/ganghwa/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/geomdan/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/gyeyang/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/namdong/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/incheon/michuhol/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/geoje/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/namhae/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/sacheon/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/jinju/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/masanhappo/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gyeongnam/masanhoewon/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gwangju-jeonnam/gwangsan/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gwangju-jeonnam/gwangyang/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gwangju-jeonnam/naju/",
-      "status": "hold-local-content-and-legacy-url-verification"
-    },
-    {
-      "path": "/area/gwangju-jeonnam/namgu/",
-      "status": "hold-local-content-and-legacy-url-verification"
+      "path": "/about/",
+      "status": "hold-source-verification",
+      "approved": false
     },
     {
       "path": "/area/gwangju-jeonnam/damyang/",
-      "status": "hold-local-content-and-legacy-url-verification"
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
     },
     {
       "path": "/area/gwangju-jeonnam/donggu/",
-      "status": "hold-local-content-and-legacy-url-verification"
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gwangju-jeonnam/gwangsan/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gwangju-jeonnam/gwangyang/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gwangju-jeonnam/naju/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gwangju-jeonnam/namgu/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/bucheon/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/gimpo/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/gwangmyeong/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/hanam/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/ilsan/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeonggi/paju/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/geoje/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/jinju/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/masanhappo/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/masanhoewon/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/namhae/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/gyeongnam/sacheon/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/ganghwa/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/geomdan/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/gyeyang/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/incheon/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/michuhol/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/incheon/namdong/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/gangbuk/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/gangdong/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/gangseo/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/guro/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/gwanak/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/area/seoul/seongbuk/",
+      "status": "hold-local-content-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/case/",
+      "status": "hold-empty-content",
+      "approved": false
+    },
+    {
+      "path": "/contact/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/faq/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/price/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/bathroom/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/cleaning/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/drain/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/jetting/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/leak/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/sink/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/service/toilet/",
+      "status": "hold-source-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/bathroom-care/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/jetting-guide/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/leak-signs/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/repeated-clog/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/sink-care/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/slow-drain/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
+    },
+    {
+      "path": "/tips/toilet-overflow/",
+      "status": "hold-editorial-approval-and-legacy-url-verification",
+      "approved": false
     }
+  ],
+  "previewOrigin": "https://jyhome1228-cyber.github.io/ghostpipe",
+  "excluded": [
+    "/admin/",
+    "/404.html"
   ]
 }
