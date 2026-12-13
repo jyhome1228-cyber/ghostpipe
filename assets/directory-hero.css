@@ -27,3 +27,67 @@
     margin-bottom: 16px;
   }
 }
+
+.directory-hero[data-hero-art] {
+  position: relative;
+  isolation: isolate;
+}
+
+.directory-hero[data-hero-art]::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: max(0px, calc((100% - 1520px) / 2));
+  width: min(58%, 850px);
+  pointer-events: none;
+  z-index: -1;
+  background: var(--directory-photo) center var(--directory-photo-focus, 55%) / cover no-repeat;
+  filter: grayscale(1);
+  opacity: .21;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 55%, #000 82%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 55%, #000 82%, transparent);
+}
+
+.directory-hero[data-hero-art="service"] {
+  --directory-photo: url("service-photos/cleaning.webp");
+  --directory-photo-focus: 52%;
+}
+
+.directory-hero[data-hero-art="area"] {
+  --directory-photo: url("service-photos/jetting.webp");
+  --directory-photo-focus: 56%;
+}
+
+.directory-hero[data-hero-art="case"] {
+  --directory-photo: url("service-photos/drain.webp");
+  --directory-photo-focus: 66%;
+}
+
+.directory-hero[data-hero-art="tips"] {
+  --directory-photo: url("service-photos/sink.webp");
+  --directory-photo-focus: 60%;
+}
+
+.directory-hero[data-hero-art="price"] {
+  --directory-photo: url("service-photos/toilet.webp");
+  --directory-photo-focus: 48%;
+}
+
+.directory-hero[data-hero-art="faq"] {
+  --directory-photo: url("service-photos/bathroom.webp");
+  --directory-photo-focus: 68%;
+}
+
+.directory-hero[data-hero-art="contact"] {
+  --directory-photo: url("service-photos/leak.webp");
+  --directory-photo-focus: 56%;
+}
+
+@media (max-width: 700px) {
+  .directory-hero[data-hero-art]::before {
+    width: 72%;
+    opacity: .11;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 72%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 72%, transparent);
+  }
+}
