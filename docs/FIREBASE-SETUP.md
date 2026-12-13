@@ -4,5 +4,11 @@ Use a dedicated Firebase project for Ghostpipe. Do not overwrite rules of an exi
 2. Enable Email/Password in Authentication. Create an administrator account manually. Add jyhome1228-cyber.github.io to authorized domains if necessary.
 3. Create Firestore. In the console create admins/{administrator UID} with enabled: true (boolean). Deploy firestore.rules after reviewing and testing using the emulator or Rules Playground.
 4. Test signed-out access, ordinary user denial, admin-only own draft read/write, and denial for other users' drafts.
-5. Open /admin/, log in, save a draft and reload. Public pages do not read private drafts. Export reviewed JSON and commit separately to publish. Static prices, FAQ and service HTML still need synchronization.
+5. Open /admin/, log in, save a draft and reload. Public pages do not read private drafts. Export reviewed JSON and commit separately to publish. Linked prices read migration.json after publication; HTML fallback prices, static FAQ and service copy still need synchronization.
 Image upload, customer inquiry database, storage rules, automatic publishing and server-side administration are not implemented. Do not enter customer personal data into this public-site editor. SDK version is pinned; actual network initialization and security rule tests are pending.
+
+## UI09 editor
+- Local drafts are stored only on the current browser when explicitly saved; they are not authenticated storage. Do not enter personal or confidential data.
+- The five existing price IDs, names and currency are locked; edit the positive integer amount in KRW. Adding/deleting those fixed price records is disabled to preserve public bindings.
+- Review/export content.json or migration.json and publish separately. New article URLs and images must exist separately. Region editor updates migration inventory, not the live areas.json directory.
+- Firebase config remains null, cloud draft storage is not active, and authentication/rules tests are pending. No production publishing or customer inquiry database enabled.
