@@ -105,3 +105,24 @@
 
 .case-hub .content-thumb { position: relative; }
 .case-hub .case-card-body .textlink { align-self: flex-start; border-top: 0; }
+
+.case-hub .content-thumb {
+  aspect-ratio: 4 / 3;
+}
+
+.case-hub .content-thumb .case-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.case-image-unavailable {
+  padding: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+  word-break: keep-all;
+}
