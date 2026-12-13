@@ -403,3 +403,6 @@ h2{font-weight:720;letter-spacing:-.035em}
 
 /* SVC03 — two-column kitchen service panels */
 .svc-method-grid.sink-targets{grid-template-columns:repeat(2,minmax(0,1fr))}.sink-targets article{min-width:0}.service-caution p+p{margin-top:10px}.svc-method-grid p,.svc-process span{word-break:keep-all;overflow-wrap:break-word}@media(max-width:700px){.svc-method-grid.sink-targets{grid-template-columns:1fr}}
+
+/* Korean editorial line breaks: preferred semantic boundaries, responsive fallback */
+.meaning-line{display:block;word-break:keep-all;overflow-wrap:break-word}.detail-block p,.overview-copy p,.tile-copy p{text-wrap:pretty;word-break:keep-all;overflow-wrap:break-word}.detail-block h2,.overview-copy h2{text-wrap:balance}@media(max-width:700px){.meaning-line{display:inline}}
