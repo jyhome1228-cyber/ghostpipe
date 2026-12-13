@@ -1,0 +1,85 @@
+.detail-hero.about-hero {
+  display: grid;
+  align-items: center;
+  min-height: 440px;
+  padding-block: 52px;
+}
+
+.about-hero-grid,
+.about-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+}
+
+.about-hero .eyebrow { margin: 0 0 10px; }
+.about-hero-copy p:not(.eyebrow), .about-dispatch p { max-width: 51ch; }
+
+.about-hero-art {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  justify-self: center;
+}
+
+.about-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.about-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.about-service-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.about-service-card h3 { margin: 0 0 8px; font-size: 19px; }
+.about-service-card p { margin: 0 0 14px; color: var(--muted); }
+.about-service-card ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.about-service-card a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: #edf3fc;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 650;
+}
+.about-service-card a:hover { background: #e0ebfc; }
+
+.about-info {
+  align-items: start;
+  padding-top: 0;
+}
+
+.about-dispatch {
+  padding: 26px;
+  border-radius: 12px;
+  background: #f4f7fc;
+}
+
+.about-info .company-profile dl > div {
+  grid-template-columns: minmax(110px, 1fr) minmax(0, 1.6fr);
+  padding-inline: 0;
+}
+
+@media (max-width: 800px) {
+  .about-hero-grid, .about-info { grid-template-columns: 1fr; }
+  .detail-hero.about-hero { min-height: 0; padding-block: 34px 42px; }
+  .about-hero-grid { gap: 8px; }
+  .about-hero-art { justify-self: start; width: min(100%, 240px); }
+  .about-service-grid { grid-template-columns: 1fr; gap: 10px; }
+  .about-service-card, .about-dispatch { padding: 18px; }
+}

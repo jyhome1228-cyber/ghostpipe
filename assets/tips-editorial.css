@@ -128,3 +128,16 @@
 
   .guide-jump { margin-bottom: 24px; }
 }
+
+.tips-pages .content-grid .guide-thumb,
+.tips-pages .content-grid .guide-thumb img {
+  background: #fff;
+}
+
+.tips-pages .content-grid .guide-thumb {
+  border-bottom: 1px solid #edf0f4;
+}
+
+.tips-pages .case-card-body .textlink {
+  border-top: 0;
+}
