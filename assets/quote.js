@@ -8,6 +8,11 @@
   const status = document.getElementById('copy-status');
 
   if (!form || !result || !name || !price || !note || !copy || !status) return;
+  const requestedSymptom = new URLSearchParams(location.search).get('symptom');
+  const symptomOption = Array.from(form.querySelectorAll('input[name="symptom"]'))
+    .find(input => input.value === requestedSymptom);
+  if (symptomOption) symptomOption.checked = true;
+
   let summary = '';
   let revision = 0;
   form.addEventListener('change', () => {

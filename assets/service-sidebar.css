@@ -58,3 +58,30 @@
 
 /* QA03 — same rhythm inside the dedicated service stylesheet */
 .service-polished .detail-block{padding-block:var(--detail-space,28px)}.service-polished .detail-block:first-child{padding-top:0}.service-polished .detail-block h2{margin-bottom:var(--heading-gap,14px)}.service-polished .detail-block>p{margin-bottom:var(--copy-gap,12px)}.service-polished .detail-block>p:last-child{margin-bottom:0}.service-polished .detail-block .service-disclaimer{font-size:14px;line-height:1.65}.service-polished .svc-method-grid .meaning-line{display:inline}@container (min-width:380px){.service-polished .svc-method-grid .meaning-line{display:block}}@media(max-width:700px){.service-polished .detail-block .service-disclaimer{font-size:13px}}
+
+.service-hero-summary {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+}
+
+.service-hero-summary > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+}
+
+.service-hero-summary dt {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.service-hero-summary dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
