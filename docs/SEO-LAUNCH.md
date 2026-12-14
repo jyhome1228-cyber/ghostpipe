@@ -1,8 +1,9 @@
-# SEO / AEO / GEO launch checklist
+# 배관고스트 검색 공개 준비
 
-Preview remains noindex,nofollow. Do not submit preview URLs. Production ghostpipe.co.kr is untouched.
+공식 주소는 https://pipeghost.co.kr/이다. 기존 사이트 https://ghostpipe.co.kr/의 접속과 링크는 별도로 관리한다.
 
-- 10 pages have unique titles, descriptions, OG metadata and JSON-LD (Organization, WebSite, WebPage, Service, BreadcrumbList, ItemList as applicable).
-- 7 service pages retain 27 visible FAQ entries. FAQPage markup intentionally omitted: commercial plumbing sites are not eligible for Google FAQ rich results under current known policy; visible Q&A remains useful. Avoid stale price duplication in schema.
-- Service related guides link to corresponding existing guide directories.
-- Before launch: confirm production route mapping, region naming, actual business facts, approved domain and price/aftercare terms. Rewrite preview URLs in JSON-LD/OG to production, add production self-canonicals, generate sitemap from verified public routes, review robots.txt at domain root, remove noindex only on approved public pages, retain admin noindex and authentication, submit sitemap to Google Search Console and Naver Search Advisor. Test redirects, mobile rendering, structured data and crawlability. No ranking or AI citation guarantees.
+- 공개 페이지 161개에 공식 도메인의 canonical, 카카오톡 공유 제목·설명·로고 이미지 URL을 지정했다. 기존 JSON-LD의 사이트·브랜드·서비스·페이지 식별자도 공식 주소로 맞췄다.
+- 서비스 상세의 FAQ는 상담에 바로 쓸 수 있도록 화면에 보이는 문답으로 제공한다. 출동 가능 지역, 비용 기준, 작업 방법은 실제 운영 조건 및 시공사례와 대조한다.
+- 검색 공개 전 기존 주소의 유입 경로와 새 페이지의 대응 관계, 시공사례 본문·사진 출처, 출동지역과 비용을 확인한다. 기존 도메인의 관리자 권한과 페이지별 대응이 확보되면 해당 주소에서 301 리디렉션을 준비한다.
+- 확인을 마친 경로를 `data/seo-routes.json`에서 승인한다. `scripts/build-production.py`로 공식 도메인의 sitemap.xml과 robots.txt를 생성하고 승인된 페이지의 noindex를 해제한다. 배포 후 Google Search Console과 네이버 서치어드바이저에 공식 주소를 등록하고 사이트맵을 제출한다.
+- 공개 후 대표 서비스의 색인, 구조화 데이터, 실제 검색 유입을 확인한다.

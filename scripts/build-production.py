@@ -14,7 +14,7 @@ if m.get("publishApproved") is not True or pending:
     parser.error("Release blocked: approval and release checks required. Pending: "+", ".join(pending))
 origin=m["productionOrigin"].rstrip("/")
 preview=m["previewOrigin"].rstrip("/")
-if origin!="https://ghostpipe.co.kr":
+if origin!="https://pipeghost.co.kr":
     parser.error("Unexpected production origin.")
 routes=m["routes"]
 actual={"/"+p.relative_to(root).as_posix().removesuffix("index.html") for p in root.rglob("index.html") if not any(part.startswith(".") for part in p.relative_to(root).parts) and p.relative_to(root).parts[0]!="admin"}
