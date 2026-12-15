@@ -10,15 +10,39 @@ async function init(){
  const controls=['cloud-load','cloud-save','cloud-logout'];
  const current=()=>authorizedUid&&auth.currentUser?.uid===authorizedUid?authorizedUid:null;
  function lock(v){busy=v;for(const id of controls)$(id).disabled=v}
- const workspace=$('admin-workspace'), report=$('traffic-report'), period=$('traffic-period');
- let requestId=0;
+ const workspace=$('admin-workspace'), report=$('traffic-report'), metric=$('traffic-metric');
+ let requestId=0, chartDays=new Map();
+ const periods=[...document.querySelectorAll('input[name="traffic-period"]')];
+ const overview=['traffic-today','traffic-week','traffic-month'];
+ const fmt=new Intl.NumberFormat('ko-KR');
+ const dateLabel=day=>new Date(day*86400000).toISOString().slice(0,10);
+
+ function renderChart(){
+  const chart=$('traffic-chart');
+  chart.replaceChildren();
+  chart.hidden=!chartDays.size;
+  const key=metric.value;
+  const max=Math.max(1,...[...chartDays.values()].map(day=>day[key]));
+  for(const [day,daily] of chartDays){
+   const count=daily[key], column=document.createElement('div');
+   column.className='traffic-column';
+   column.title=dateLabel(day)+' · '+fmt.format(count);
+   const track=document.createElement('div'), bar=document.createElement('div');
+   const value=document.createElement('strong'), date=document.createElement('span');
+   track.className='traffic-track';bar.className='traffic-bar';
+   bar.style.height=count/max*100+'%';
+   value.textContent=fmt.format(count);
+   date.textContent=dateLabel(day).slice(5).replace('-','.');
+   track.append(bar,value);column.append(track,date);chart.append(column);
+  }
+ }
  const numbers=['traffic-visitors','traffic-views','traffic-calls','traffic-repeat','traffic-callers','traffic-call-rate'];
  function show(login,actions){
   $('admin-login').hidden=actions;
   workspace.hidden=!actions;
   $('cloud-login').hidden=!login;
   $('cloud-actions').hidden=!actions;
-  if(!actions){requestId++;report.hidden=true;for(const id of numbers)$(id).textContent='';}
+  if(!actions){requestId++;report.hidden=true;chartDays.clear();renderChart();for(const id of [...numbers,...overview])$(id).textContent='';}
  }
  function showView(){
   const content=location.hash==='#dashboard' || location.hash==='#cloud-panel';
@@ -33,29 +57,37 @@ async function init(){
   const label=$('visitor-status'), refresh=$('traffic-refresh');
   report.hidden=false;refresh.disabled=true;
   label.textContent='방문자 통계를 불러오는 중입니다.';
-  for(const key of numbers)$(key).textContent='—';
+  for(const key of [...numbers,...overview])$(key).textContent='—';
+  chartDays.clear();renderChart();$('traffic-detail').hidden=true;
   const today=Math.floor((Date.now()+32400000)/86400000);
-  const firstMode = period.value;
-  const endDate = new Date(today * 86400000);
-  const start = firstMode === 'week' ? today - (endDate.getUTCDay()+6)%7
-    : firstMode === 'month' ? today - endDate.getUTCDate()+1 : today;
-  const dateLabel = day => new Date(day*86400000).toISOString().slice(0,10);
-  const dailyRows = $('traffic-days');
+  const mode=periods.find(input=>input.checked)?.value??'week';
+  const endDate=new Date(today*86400000);
+  const weekStart=today-(endDate.getUTCDay()+6)%7;
+  const monthStart=today-endDate.getUTCDate()+1;
+  const start={day:today,week:weekStart,month:monthStart}[mode];
+  const dailyRows=$('traffic-days');
   dailyRows.replaceChildren();
-  const fmt = new Intl.NumberFormat('ko-KR');
   try{
-   const rows=await getDocsFromServer(query(collection(db,'trafficDaily'),where('day','>=',start),where('day','<=',today)));
+   const rows=await getDocsFromServer(query(collection(db,'trafficDaily'),where('day','>=',Math.min(weekStart,monthStart)),where('day','<=',today)));
    if(id!==requestId||current()!==uid)return;
    const browsers=new Map(), days=new Map();
    for(let day=start;day<=today;day++)days.set(day,{visitors:0,views:0,calls:0});
+   const todayIds=new Set(), weekIds=new Set(), monthIds=new Set();
    let views=0,calls=0;
    rows.forEach(row=>{
-    const d=row.data(), daily=days.get(d.day);
+    const d=row.data();
+    if(d.day===today)todayIds.add(d.uid);
+    if(d.day>=weekStart)weekIds.add(d.uid);
+    if(d.day>=monthStart)monthIds.add(d.uid);
+    const daily=days.get(d.day);
+    if(!daily)return;
     const total=browsers.get(d.uid)??{views:0,calls:0};
     total.views+=d.views;total.calls+=d.calls;browsers.set(d.uid,total);
     daily.visitors++;daily.views+=d.views;daily.calls+=d.calls;
     views+=d.views;calls+=d.calls;
    });
+   [todayIds,weekIds,monthIds].forEach((ids,index)=>{$(overview[index]).textContent=fmt.format(ids.size)});
+   chartDays=days;renderChart();$('traffic-detail').hidden=false;
    const totals=[...browsers.values()];
    const repeat=totals.filter(d=>d.views>=2).length;
    const callers=totals.filter(d=>d.calls>0).length;
@@ -69,14 +101,15 @@ async function init(){
     dailyRows.append(row);
    }
    const range=start===today?dateLabel(today):dateLabel(start)+' ~ '+dateLabel(today);
-   label.textContent=range+' · 한국 시간'+(rows.empty?' · 집계된 방문 없음':'');
+   label.textContent=range+' · 한국 시간'+(!browsers.size?' · 집계된 방문 없음':'');
   }catch{
    if(id===requestId&&current()===uid)label.textContent='통계를 불러오지 못했습니다. 새로고침으로 다시 시도할 수 있습니다.';
   }finally{if(id===requestId&&current()===uid)refresh.disabled=false;}
  }
  addEventListener('hashchange',()=>{showView();if(!workspace.classList.contains('show-content')&&report.hidden)loadTraffic();});
  showView();
- period.addEventListener('change',loadTraffic);
+ for(const input of periods)input.addEventListener('change',loadTraffic);
+ metric.addEventListener('change',renderChart);
  $('traffic-refresh').addEventListener('click',loadTraffic);
  onAuthStateChanged(auth,async user=>{
   const token=++epoch;authorizedUid=null;show(!user,false);

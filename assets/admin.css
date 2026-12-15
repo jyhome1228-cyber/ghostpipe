@@ -60,3 +60,36 @@
   .admin-primary-nav { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .admin-editor .admin-stat { padding:10px 12px; }
 }
+
+.admin-page { background: #f5f7fc; }
+.admin-page .admin-header { background: #fff; }
+.admin-main { min-width: 0; }
+.traffic-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+.traffic-heading :is(h2,h3), .traffic-detail h3 { margin:0; }
+.traffic-overview { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:16px 0; }
+.traffic-overview > div { min-width:0; background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+.traffic-overview dt { font-size:14px; }
+.traffic-overview dd { margin:4px 0 0; font-size:clamp(22px,3vw,32px); font-weight:750; color:#151d32; font-variant-numeric:tabular-nums; }
+.admin-traffic .panel { background:#fff; }
+.traffic-trend .admin-stat, .traffic-detail .admin-stat { background:#f5f7fc; }
+.traffic-period { display:flex; gap:4px; padding:0; margin:0; border:0; min-width:0; }
+.traffic-period legend { margin-bottom:4px; font-size:13px; }
+.traffic-period label { display:flex; align-items:center; gap:4px; margin:0; padding:4px 8px; min-height:40px; border-radius:6px; cursor:pointer; }
+.traffic-period label:has(:checked) { background:#edf3ff; color:#183d99; font-weight:700; }
+.traffic-period input { width:auto; min-height:0; margin:0; accent-color:#2e53ba; }
+.traffic-metric-control { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.traffic-metric-control select { width:auto; min-height:40px; }
+.traffic-chart { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(46px,1fr); gap:6px; overflow-x:auto; margin-top:12px; padding:22px 0 6px; }
+.traffic-column { min-width:0; text-align:center; font-size:12px; font-variant-numeric:tabular-nums; }
+.traffic-track { height:144px; display:flex; flex-direction:column-reverse; align-items:center; border-bottom:1px solid var(--line); }
+.traffic-bar { flex-shrink:0; width:70%; max-width:54px; border-radius:4px 4px 0 0; background:#3156bb; }
+.traffic-column strong { line-height:20px; }
+.traffic-column span { display:block; margin-top:6px; }
+.traffic-detail summary { cursor:pointer; width:fit-content; font-weight:650; }
+.traffic-detail .traffic-table { margin-top:8px; }
+@media(max-width:520px) {
+ .traffic-overview { gap:6px; }
+ .traffic-overview > div { padding:10px 8px; }
+ .traffic-overview dt { font-size:12px; }
+ .traffic-track { height:112px; }
+}
