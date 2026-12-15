@@ -1,16 +1,55 @@
 import {firebaseConfig} from './firebase-config.js';
 const $=id=>document.getElementById(id);
-const status=t=>{$('cloud-status').textContent=t};
+const status=t=>{$($('admin-workspace').hidden?'login-status':'cloud-status').textContent=t};
 async function init(){
  if(!firebaseConfig?.apiKey||!firebaseConfig?.projectId||!firebaseConfig?.appId){status('서버 저장 미연결 · 브라우저 편집 및 JSON 내보내기를 이용할 수 있습니다.');return}
  const version='11.6.1',base='https://www.gstatic.com/firebasejs/'+version+'/';
- const [{initializeApp},{getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut},{getFirestore,doc,getDocFromServer,setDoc,serverTimestamp}]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
+ const [{initializeApp},{getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut},{getFirestore,doc,getDocFromServer,setDoc,serverTimestamp,collection,query,where,getDocsFromServer}]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
  const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
  let authorizedUid=null,busy=false,epoch=0;
  const controls=['cloud-load','cloud-save','cloud-logout'];
  const current=()=>authorizedUid&&auth.currentUser?.uid===authorizedUid?authorizedUid:null;
  function lock(v){busy=v;for(const id of controls)$(id).disabled=v}
- function show(login,actions){$('cloud-login').hidden=!login;$('cloud-actions').hidden=!actions}
+ const workspace=$('admin-workspace'), report=$('traffic-report'), period=$('traffic-period');
+ let requestId=0;
+ const numbers=['traffic-visitors','traffic-views','traffic-calls'];
+ function show(login,actions){
+  $('admin-login').hidden=actions;
+  workspace.hidden=!actions;
+  $('cloud-login').hidden=!login;
+  $('cloud-actions').hidden=!actions;
+  if(!actions){requestId++;report.hidden=true;for(const id of numbers)$(id).textContent='';}
+ }
+ function showView(){
+  const content=location.hash==='#dashboard' || location.hash==='#cloud-panel';
+  workspace.classList.toggle('show-content',content);
+  workspace.querySelector('.admin-content-jump').toggleAttribute('aria-current',content);
+  workspace.querySelector('.admin-traffic-jump').toggleAttribute('aria-current',!content);
+  workspace.querySelector('[aria-current]').setAttribute('aria-current','page');
+ }
+ async function loadTraffic(){
+  const uid=current();if(!uid)return;
+  const id=++requestId;
+  const label=$('visitor-status'), refresh=$('traffic-refresh');
+  report.hidden=false;refresh.disabled=true;
+  label.textContent='방문자 통계를 불러오는 중입니다.';
+  for(const key of numbers)$(key).textContent='—';
+  const today=Math.floor((Date.now()+32400000)/86400000);
+  try{
+   const rows=await getDocsFromServer(query(collection(db,'trafficDaily'),where('day','>=',today-Number(period.value)+1),where('day','<=',today)));
+   if(id!==requestId||current()!==uid)return;
+   const visitors=new Set();let views=0,calls=0;
+   rows.forEach(row=>{const d=row.data();visitors.add(d.uid);views+=d.views;calls+=d.calls});
+   [visitors.size,views,calls].forEach((value,index)=>{$(numbers[index]).textContent=value.toLocaleString('ko-KR')});
+   label.textContent=rows.empty?'선택한 기간에 집계된 방문이 없습니다.':'한국 시간 기준 · 방문 브라우저 중복 제외';
+  }catch{
+   if(id===requestId&&current()===uid)label.textContent='통계를 불러오지 못했습니다. 새로고침으로 다시 시도할 수 있습니다.';
+  }finally{if(id===requestId&&current()===uid)refresh.disabled=false;}
+ }
+ addEventListener('hashchange',()=>{showView();if(!workspace.classList.contains('show-content')&&report.hidden)loadTraffic();});
+ showView();
+ period.addEventListener('change',loadTraffic);
+ $('traffic-refresh').addEventListener('click',loadTraffic);
  onAuthStateChanged(auth,async user=>{
   const token=++epoch;authorizedUid=null;show(!user,false);
   if(!user){status('관리자 로그인 필요');return}
@@ -19,12 +58,12 @@ async function init(){
    const snap=await getDocFromServer(doc(db,'admins',user.uid));
    if(token!==epoch||auth.currentUser?.uid!==user.uid)return;
    if(!snap.exists()||snap.data().enabled!==true){await signOut(auth);status('관리자 권한이 없습니다.');return}
-   authorizedUid=user.uid;show(false,true);status('관리자 인증 완료 · 비공개 초안 저장 가능');
+   authorizedUid=user.uid;show(false,true);status('관리자 인증 완료 · 비공개 초안 저장 가능');if(!workspace.classList.contains('show-content'))loadTraffic();
   }catch{if(token!==epoch||auth.currentUser?.uid!==user.uid)return;await signOut(auth).catch(()=>{});show(!auth.currentUser,false);status('관리자 권한 확인 실패 · 연결과 권한을 확인해 주세요.')}
  });
  $('cloud-login').addEventListener('submit',async e=>{
   e.preventDefault();const form=e.currentTarget,button=form.querySelector('button');if(button.disabled)return;button.disabled=true;
-  try{const data=new FormData(form);await signInWithEmailAndPassword(auth,String(data.get('email')),String(data.get('password')));form.reset()}
+  try{const data=new FormData(form);history.replaceState(null,'',location.pathname+location.search+'#visitor-stats');showView();await signInWithEmailAndPassword(auth,String(data.get('email')),String(data.get('password')));form.reset()}
   catch{status('로그인 실패 · 계정과 설정을 확인하세요.')}finally{button.disabled=false}
  });
  $('cloud-logout').onclick=async()=>{if(busy)return;try{await signOut(auth)}catch{status('로그아웃 실패')}};
