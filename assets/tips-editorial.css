@@ -92,6 +92,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  padding-top: 20px;
 }
 
 .tips-pages .content-filters {

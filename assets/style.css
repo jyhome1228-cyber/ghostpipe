@@ -974,3 +974,22 @@ body:has(.site-footer:hover) > .pointer-mascot {
     gap: 16px;
   }
 }
+
+.case-card-body .case-meta {
+  line-height: 1.55;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.case-card-body .case-date {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+body:has(.editorial-content-card:hover) > .pointer-mascot {
+  visibility: hidden;
+}
