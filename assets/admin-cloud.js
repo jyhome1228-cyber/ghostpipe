@@ -12,7 +12,7 @@ async function init(){
  function lock(v){busy=v;for(const id of controls)$(id).disabled=v}
  const workspace=$('admin-workspace'), report=$('traffic-report'), period=$('traffic-period');
  let requestId=0;
- const numbers=['traffic-visitors','traffic-views','traffic-calls'];
+ const numbers=['traffic-visitors','traffic-views','traffic-calls','traffic-repeat','traffic-callers','traffic-call-rate'];
  function show(login,actions){
   $('admin-login').hidden=actions;
   workspace.hidden=!actions;
@@ -35,13 +35,41 @@ async function init(){
   label.textContent='방문자 통계를 불러오는 중입니다.';
   for(const key of numbers)$(key).textContent='—';
   const today=Math.floor((Date.now()+32400000)/86400000);
+  const firstMode = period.value;
+  const endDate = new Date(today * 86400000);
+  const start = firstMode === 'week' ? today - (endDate.getUTCDay()+6)%7
+    : firstMode === 'month' ? today - endDate.getUTCDate()+1 : today;
+  const dateLabel = day => new Date(day*86400000).toISOString().slice(0,10);
+  const dailyRows = $('traffic-days');
+  dailyRows.replaceChildren();
+  const fmt = new Intl.NumberFormat('ko-KR');
   try{
-   const rows=await getDocsFromServer(query(collection(db,'trafficDaily'),where('day','>=',today-Number(period.value)+1),where('day','<=',today)));
+   const rows=await getDocsFromServer(query(collection(db,'trafficDaily'),where('day','>=',start),where('day','<=',today)));
    if(id!==requestId||current()!==uid)return;
-   const visitors=new Set();let views=0,calls=0;
-   rows.forEach(row=>{const d=row.data();visitors.add(d.uid);views+=d.views;calls+=d.calls});
-   [visitors.size,views,calls].forEach((value,index)=>{$(numbers[index]).textContent=value.toLocaleString('ko-KR')});
-   label.textContent=rows.empty?'선택한 기간에 집계된 방문이 없습니다.':'한국 시간 기준 · 방문 브라우저 중복 제외';
+   const browsers=new Map(), days=new Map();
+   for(let day=start;day<=today;day++)days.set(day,{visitors:0,views:0,calls:0});
+   let views=0,calls=0;
+   rows.forEach(row=>{
+    const d=row.data(), daily=days.get(d.day);
+    const total=browsers.get(d.uid)??{views:0,calls:0};
+    total.views+=d.views;total.calls+=d.calls;browsers.set(d.uid,total);
+    daily.visitors++;daily.views+=d.views;daily.calls+=d.calls;
+    views+=d.views;calls+=d.calls;
+   });
+   const totals=[...browsers.values()];
+   const repeat=totals.filter(d=>d.views>=2).length;
+   const callers=totals.filter(d=>d.calls>0).length;
+   [browsers.size,views,calls,repeat,callers].forEach((value,index)=>{$(numbers[index]).textContent=fmt.format(value)});
+   $(numbers[5]).textContent=browsers.size ? (callers/browsers.size*100).toFixed(1)+'%' : '—';
+   for(const [day,daily] of [...days].reverse()){
+    const row=document.createElement('tr');
+    for(const value of [dateLabel(day),fmt.format(daily.visitors),fmt.format(daily.views),fmt.format(daily.calls)]){
+     const cell=document.createElement('td');cell.textContent=value;row.append(cell);
+    }
+    dailyRows.append(row);
+   }
+   const range=start===today?dateLabel(today):dateLabel(start)+' ~ '+dateLabel(today);
+   label.textContent=range+' · 한국 시간'+(rows.empty?' · 집계된 방문 없음':'');
   }catch{
    if(id===requestId&&current()===uid)label.textContent='통계를 불러오지 못했습니다. 새로고침으로 다시 시도할 수 있습니다.';
   }finally{if(id===requestId&&current()===uid)refresh.disabled=false;}
