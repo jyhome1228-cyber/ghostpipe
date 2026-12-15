@@ -18,6 +18,24 @@ service cloud.firestore {
     && request.resource.data.updatedAt == request.time;
    allow list, delete: if false;
   }
+  match /trafficDaily/{id} {
+   function validTraffic() {
+    let d = request.resource.data;
+    return request.auth != null && request.auth.token.firebase.sign_in_provider == 'anonymous'
+     && d.keys().hasOnly(['uid', 'day', 'views', 'calls'])
+     && d.uid == request.auth.uid && d.day is int
+     && d.day == int((request.time.toMillis() + 32400000) / 86400000)
+     && id == d.uid + '_' + string(d.day)
+     && d.views is int && d.calls is int
+     && d.views >= 0 && d.views <= 300 && d.calls >= 0 && d.calls <= 100;
+   }
+   allow read: if isAdmin();
+   allow create: if validTraffic() && request.resource.data.views + request.resource.data.calls == 1;
+   allow update: if validTraffic()
+    && request.resource.data.views >= resource.data.views
+    && request.resource.data.calls >= resource.data.calls
+    && request.resource.data.views + request.resource.data.calls == resource.data.views + resource.data.calls + 1;
+  }
   match /{document=**} { allow read, write: if false; }
  }
 }
