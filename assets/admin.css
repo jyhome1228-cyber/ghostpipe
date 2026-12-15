@@ -22,3 +22,17 @@
   .admin-record { flex-wrap: wrap; }
   .admin-record span { min-width: 0; }
 }
+
+.admin-content-jump { display: none; }
+.admin-traffic { display: none; }
+.admin-page:has(#visitor-stats:target, #cloud-panel:target) .admin-traffic,
+.admin-page:has(#visitor-stats:target, #cloud-panel:target) .admin-content-jump { display: block; }
+.admin-page:has(#visitor-stats:target, #cloud-panel:target) .admin-editor,
+.admin-page:has(#visitor-stats:target, #cloud-panel:target) #admin-tabs,
+.admin-traffic:has(#traffic-report:not([hidden])) #traffic-login { display: none; }
+.admin-page:has(#visitor-stats:target, #cloud-panel:target) .admin-traffic-jump {
+  background: #edf3ff;
+  border-radius: 8px;
+}
+.admin-content-jump { padding: 12px; }
+#visitor-stats, #cloud-panel { scroll-margin-top: 24px; }
