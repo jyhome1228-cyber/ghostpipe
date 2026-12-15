@@ -42,3 +42,21 @@
 .traffic-table table { width: 100%; border-collapse: collapse; white-space: nowrap; }
 .traffic-table :is(th,td) { border-bottom: 1px solid var(--line); padding: 10px; text-align: right; }
 .traffic-table :is(th,td):first-child { text-align: left; }
+
+.admin-primary-nav { display:grid; gap:4px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+.admin-primary-nav a { display:flex; align-items:center; min-height:44px; margin:0; padding:8px 12px; }
+.admin-sidebar #admin-tabs { padding-top:12px; }
+.admin-sidebar #admin-tabs button { padding-inline-start:16px; }
+.admin-editor .admin-notice { background:#f7f9fc; padding:14px 16px; }
+.admin-editor .admin-stat { background:#fff; padding:12px 16px; }
+.admin-editor .admin-stat strong { font-size:21px; }
+.admin-list-tools { display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding-block:14px; }
+.admin-list-tools label { margin:0; }
+.admin-list-tools input { flex:1; min-width:0; width:auto; padding-inline:10px; }
+.admin-list-tools span { font-variant-numeric:tabular-nums; }
+.admin-list-pages { display:flex; justify-content:center; align-items:center; gap:12px; margin-top:16px; }
+.admin-record > span { min-width:0; overflow-wrap:anywhere; }
+@media(max-width:700px) {
+  .admin-primary-nav { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .admin-editor .admin-stat { padding:10px 12px; }
+}
