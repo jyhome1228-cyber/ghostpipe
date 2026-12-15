@@ -13,3 +13,12 @@
 .admin-traffic-breakdown ol { padding-inline-start: 1.5rem; }
 .admin-traffic-breakdown li { padding-block: 6px; overflow-wrap: anywhere; }
 .admin-traffic-breakdown li strong { margin-inline-start: .5em; }
+
+.admin-traffic-jump { display: inline-flex; align-items: center; min-height: 44px; margin-top: 5px; padding: 0 12px; color: var(--brand); font-weight: 650; }
+.admin-traffic p { margin: 8px 0 0; word-break: keep-all; overflow-wrap: anywhere; }
+.admin-notice, .admin-stat { overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .admin-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-record { flex-wrap: wrap; }
+  .admin-record span { min-width: 0; }
+}
