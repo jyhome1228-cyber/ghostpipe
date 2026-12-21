@@ -32,6 +32,9 @@ async function ready(){
   const area=await request(origin+'area/');
   assert.equal(area.status,200);
   assert.ok(expectedArea && (await area.text()).includes('<title>'+expectedArea+'</title>'),'Regional hub update not deployed');
+  const districts=urls.filter(url=>/^https:\/\/pipeghost\.co\.kr\/area\/[^/]+\/[^/]+\/$/.test(url));
+  for(let i=0;i<districts.length;i+=5){await Promise.all(districts.slice(i,i+5).map(async url=>{const r=await request(url);assert.equal(r.status,200);const h=await r.text();assert.ok(/<meta name="robots" content="index,follow">/.test(h),'District is not indexable: '+url);assert.ok(h.includes('<link rel="canonical" href="'+url+'">'),'District canonical mismatch: '+url);}));}
+  console.log('Verified live regional hub and '+districts.length+' indexable district URLs');
 }
 for(let i=1;;i++){
   try{await ready();break;}catch(e){

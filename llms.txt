@@ -8,7 +8,28 @@
 - 출처: [회사소개](https://pipeghost.co.kr/about/), [문의](https://pipeghost.co.kr/contact/), [FAQ](https://pipeghost.co.kr/faq/).
 
 ## 지역별 안내
-- [대표 30개 상담지역 및 지역별 과거 시공사례](https://pipeghost.co.kr/area/): 서울(강서구, 구로구, 강동구, 강북구, 관악구, 성북구) · 경기(부천, 파주, 일산, 광명, 김포, 하남) · 인천(인천, 강화군, 검단구, 계양구, 남동구, 미추홀구) · 경남(거제, 남해군, 사천, 진주, 창원 마산합포구, 창원 마산회원구) · 전남·광주(광산구, 광양, 나주, 남구, 담양군, 동구). 지역 목록은 상담 안내이며 실제 출동 가능 여부는 전화 확인이 필요합니다.
+- [대표 30개 상담지역 및 지역별 과거 시공사례](https://pipeghost.co.kr/area/): 서울(강서구, 구로구, 강동구, 강북구, 관악구, 성북구) · 경기(부천, 파주, 일산, 광명, 김포, 하남) · 인천(인천, 강화군, 검단구, 계양구, 남동구, 미추홀구) · 경남(거제, 남해군, 사천, 진주, 창원 마산합포구, 창원 마산회원구) · 전남·광주(광산구, 광양, 나주, 남구, 담양군, 동구). 30개 지역 모두 출동 상담을 받으며, 구체적인 세부 주소의 출동 가능 여부는 전화로 확인해야 합니다.
+
+## 지역별 시공사례가 있는 상담 페이지
+- [서울 강서구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/gangseo/)
+- [서울 구로구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/guro/)
+- [서울 강동구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/gangdong/)
+- [서울 강북구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/gangbuk/)
+- [서울 관악구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/gwanak/)
+- [서울 성북구 배관 상담 및 사례](https://pipeghost.co.kr/area/seoul/seongbuk/)
+- [경기 부천 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/bucheon/)
+- [경기 파주 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/paju/)
+- [경기 일산 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/ilsan/)
+- [경기 광명 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/gwangmyeong/)
+- [경기 김포 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/gimpo/)
+- [경기 하남 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeonggi/hanam/)
+- [인천 인천 배관 상담 및 사례](https://pipeghost.co.kr/area/incheon/incheon/)
+- [인천 남동구 배관 상담 및 사례](https://pipeghost.co.kr/area/incheon/namdong/)
+- [인천 미추홀구 배관 상담 및 사례](https://pipeghost.co.kr/area/incheon/michuhol/)
+- [경남 진주 배관 상담 및 사례](https://pipeghost.co.kr/area/gyeongnam/jinju/)
+- [전남·광주 광양 배관 상담 및 사례](https://pipeghost.co.kr/area/gwangju-jeonnam/gwangyang/)
+- [전남·광주 나주 배관 상담 및 사례](https://pipeghost.co.kr/area/gwangju-jeonnam/naju/)
+- [전남·광주 담양군 배관 상담 및 사례](https://pipeghost.co.kr/area/gwangju-jeonnam/damyang/)
 
 ## 공식 서비스 및 배관정보
 - [욕실 배수구막힘·세면대·세탁기 역류 상담](https://pipeghost.co.kr/service/bathroom/): 욕실 바닥 배수구, 세면대, 샤워부스, 세탁기 배수 불량의 원인과 트랩 청소 및 연결 배관 점검을 안내합니다.

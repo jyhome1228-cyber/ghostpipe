@@ -8,211 +8,334 @@
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/seoul/gangseo/",
-      "neighborhoods": ["가양동", "개화동", "공항동", "과해동", "내발산동", "등촌동", "마곡동", "방화동", "염창동", "오곡동", "오쇠동", "외발산동", "화곡동"],
-      "neighborhoodAliases": ["등촌1동", "등촌2동", "등촌3동", "화곡본동", "화곡1동", "화곡2동", "화곡3동", "화곡4동", "화곡6동", "화곡8동", "우장산동", "가양1동", "가양2동", "가양3동", "발산1동", "방화1동", "방화2동", "방화3동"]
+      "neighborhoods": [
+        "가양동",
+        "개화동",
+        "공항동",
+        "과해동",
+        "내발산동",
+        "등촌동",
+        "마곡동",
+        "방화동",
+        "염창동",
+        "오곡동",
+        "오쇠동",
+        "외발산동",
+        "화곡동"
+      ],
+      "neighborhoodAliases": [
+        "등촌1동",
+        "등촌2동",
+        "등촌3동",
+        "화곡본동",
+        "화곡1동",
+        "화곡2동",
+        "화곡3동",
+        "화곡4동",
+        "화곡6동",
+        "화곡8동",
+        "우장산동",
+        "가양1동",
+        "가양2동",
+        "가양3동",
+        "발산1동",
+        "방화1동",
+        "방화2동",
+        "방화3동"
+      ],
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 4
     },
     {
       "region": "서울",
       "name": "구로구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/guro/"
+      "path": "area/seoul/guro/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 4
     },
     {
       "region": "서울",
       "name": "강동구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/gangdong/"
+      "path": "area/seoul/gangdong/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 3
     },
     {
       "region": "서울",
       "name": "강북구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/gangbuk/"
+      "path": "area/seoul/gangbuk/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 3
     },
     {
       "region": "서울",
       "name": "관악구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/gwanak/"
+      "path": "area/seoul/gwanak/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 2
     },
     {
       "region": "서울",
       "name": "성북구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/seoul/seongbuk/"
+      "path": "area/seoul/seongbuk/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 2
     },
     {
       "region": "경기",
       "name": "부천",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/bucheon/"
+      "path": "area/gyeonggi/bucheon/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 12
     },
     {
       "region": "경기",
       "name": "파주",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/paju/"
+      "path": "area/gyeonggi/paju/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 8
     },
     {
       "region": "경기",
       "name": "일산",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/ilsan/"
+      "path": "area/gyeonggi/ilsan/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 6
     },
     {
       "region": "경기",
       "name": "광명",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/gwangmyeong/"
+      "path": "area/gyeonggi/gwangmyeong/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 6
     },
     {
       "region": "경기",
       "name": "김포",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/gimpo/"
+      "path": "area/gyeonggi/gimpo/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 5
     },
     {
       "region": "경기",
       "name": "하남",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeonggi/hanam/"
+      "path": "area/gyeonggi/hanam/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 4
     },
     {
       "region": "인천",
       "name": "인천",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/incheon/"
+      "path": "area/incheon/incheon/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 7
     },
     {
       "region": "인천",
       "name": "강화군",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/ganghwa/"
+      "path": "area/incheon/ganghwa/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "인천",
       "name": "검단구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/geomdan/"
+      "path": "area/incheon/geomdan/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "인천",
       "name": "계양구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/gyeyang/"
+      "path": "area/incheon/gyeyang/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "인천",
       "name": "남동구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/namdong/"
+      "path": "area/incheon/namdong/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 3
     },
     {
       "region": "인천",
       "name": "미추홀구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/incheon/michuhol/"
+      "path": "area/incheon/michuhol/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 1
     },
     {
       "region": "경남",
       "name": "거제",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/geoje/"
+      "path": "area/gyeongnam/geoje/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "경남",
       "name": "남해군",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/namhae/"
+      "path": "area/gyeongnam/namhae/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "경남",
       "name": "사천",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/sacheon/"
+      "path": "area/gyeongnam/sacheon/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "경남",
       "name": "진주",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/jinju/"
+      "path": "area/gyeongnam/jinju/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 1
     },
     {
       "region": "경남",
       "name": "창원 마산합포구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/masanhappo/"
+      "path": "area/gyeongnam/masanhappo/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "경남",
       "name": "창원 마산회원구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gyeongnam/masanhoewon/"
+      "path": "area/gyeongnam/masanhoewon/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "전남광주통합특별시",
       "name": "광산구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/gwangsan/"
+      "path": "area/gwangju-jeonnam/gwangsan/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "전남광주통합특별시",
       "name": "광양",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/gwangyang/"
+      "path": "area/gwangju-jeonnam/gwangyang/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 1
     },
     {
       "region": "전남광주통합특별시",
       "name": "나주",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/naju/"
+      "path": "area/gwangju-jeonnam/naju/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 1
     },
     {
       "region": "전남광주통합특별시",
       "name": "남구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/namgu/"
+      "path": "area/gwangju-jeonnam/namgu/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     },
     {
       "region": "전남광주통합특별시",
       "name": "담양군",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/damyang/"
+      "path": "area/gwangju-jeonnam/damyang/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "index-enabled-case-backed",
+      "archivedCaseCount": 1
     },
     {
       "region": "전남광주통합특별시",
       "name": "동구",
       "status": "verified",
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
-      "path": "area/gwangju-jeonnam/donggu/"
+      "path": "area/gwangju-jeonnam/donggu/",
+      "consultationConfirmed": true,
+      "searchIndexStatus": "hold-no-local-case",
+      "archivedCaseCount": 0
     }
   ],
   "reportedTotals": [
@@ -236,5 +359,10 @@
       "region": "전남광주통합특별시",
       "total": 14
     }
-  ]
+  ],
+  "coverageConfirmation": {
+    "date": "2026-12-21",
+    "source": "operator confirmation in project conversation",
+    "scope": "All 30 existing representative areas accept dispatch consultations; exact arrival and dispatch availability still confirmed by address."
+  }
 }

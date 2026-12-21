@@ -9,123 +9,136 @@
     },
     {
       "path": "/area/gwangju-jeonnam/damyang/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gwangju-jeonnam/donggu/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gwangju-jeonnam/gwangsan/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gwangju-jeonnam/gwangyang/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gwangju-jeonnam/naju/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gwangju-jeonnam/namgu/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gyeonggi/bucheon/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeonggi/gimpo/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeonggi/gwangmyeong/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeonggi/hanam/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeonggi/ilsan/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeonggi/paju/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeongnam/geoje/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gyeongnam/jinju/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/gyeongnam/masanhappo/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gyeongnam/masanhoewon/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gyeongnam/namhae/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/gyeongnam/sacheon/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/incheon/ganghwa/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/incheon/geomdan/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/incheon/gyeyang/",
-      "status": "hold-local-content-and-legacy-url-verification",
+      "status": "hold-local-case-evidence",
       "approved": false
     },
     {
       "path": "/area/incheon/incheon/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/incheon/michuhol/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/incheon/namdong/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/",
@@ -134,33 +147,39 @@
     },
     {
       "path": "/area/seoul/gangbuk/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/seoul/gangdong/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/seoul/gangseo/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/seoul/guro/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/seoul/gwanak/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/area/seoul/seongbuk/",
-      "status": "hold-local-content-and-legacy-url-verification",
-      "approved": false
+      "status": "approved",
+      "approved": true,
+      "approvalNote": "Operator confirmed consultation coverage 2026-12-21; archived local case summaries and existing current URL validated. Legacy URL mapping remains pending; no redirects inferred."
     },
     {
       "path": "/case/",
