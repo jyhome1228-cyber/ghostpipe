@@ -28,6 +28,10 @@ async function ready(){
   const s=await request(origin+'sitemap.xml');
   assert.equal(s.status,200);
   assert.deepEqual(readUrls(await s.text()).sort(),[...urls].sort());
+  const expectedArea=fs.readFileSync('area/index.html','utf8').match(/<title>([^<]+)<\/title>/)?.[1];
+  const area=await request(origin+'area/');
+  assert.equal(area.status,200);
+  assert.ok(expectedArea && (await area.text()).includes('<title>'+expectedArea+'</title>'),'Regional hub update not deployed');
 }
 for(let i=1;;i++){
   try{await ready();break;}catch(e){

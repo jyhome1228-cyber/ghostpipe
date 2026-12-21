@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'sitemap.xml'
+      - 'area/index.html'
       - 'caa6732ce02bf34ebb9b3874775d1a76.txt'
       - 'scripts/indexnow.mjs'
       - '.github/workflows/indexnow.yml'
