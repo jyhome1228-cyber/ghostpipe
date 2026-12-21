@@ -1,0 +1,26 @@
+name: Pipe Ghost IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - 'caa6732ce02bf34ebb9b3874775d1a76.txt'
+      - 'scripts/indexnow.mjs'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pipeghost-indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/indexnow.mjs --test
+      - run: node scripts/indexnow.mjs

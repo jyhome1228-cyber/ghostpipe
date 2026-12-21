@@ -1,0 +1,46 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const origin='https://pipeghost.co.kr/';
+const key='caa6732ce02bf34ebb9b3874775d1a76';
+function readUrls(xml){
+  const urls=[...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1].replace(/&amp;/g,'&'));
+  assert.ok(urls.length && urls.length<=10000,'Invalid sitemap URL count');
+  assert.equal(new Set(urls).size,urls.length,'Duplicate sitemap URLs');
+  for(const url of urls){
+    const u=new URL(url);
+    assert.equal(u.origin,new URL(origin).origin);
+    assert.ok(!/^\/(admin|backend)(\/|$)/.test(u.pathname),'Private URL: '+url);
+  }
+  return urls;
+}
+const urls=readUrls(fs.readFileSync('sitemap.xml','utf8'));
+assert.match(key,/^[a-f0-9]{32}$/);
+assert.equal(fs.readFileSync(key+'.txt','utf8').trim(),key);
+if(process.argv.includes('--test')){
+  console.log('Validated '+urls.length+' unique public sitemap URLs and key');
+  process.exit(0);
+}
+const request=url=>fetch(url,{signal:AbortSignal.timeout(15000),cache:'no-store',redirect:'error'});
+async function ready(){
+  const k=await request(origin+key+'.txt');
+  assert.equal(k.status,200);
+  assert.equal((await k.text()).trim(),key);
+  const s=await request(origin+'sitemap.xml');
+  assert.equal(s.status,200);
+  assert.deepEqual(readUrls(await s.text()).sort(),[...urls].sort());
+}
+for(let i=1;;i++){
+  try{await ready();break;}catch(e){
+    if(i===12)throw e;
+    console.log('Waiting for live key and sitemap: '+i+'/12');
+    await new Promise(r=>setTimeout(r,30000));
+  }
+}
+const result=await fetch('https://api.indexnow.org/indexnow',{
+  method:'POST',headers:{'Content-Type':'application/json; charset=utf-8'},
+  body:JSON.stringify({host:new URL(origin).hostname,key,keyLocation:origin+key+'.txt',urlList:urls}),
+  signal:AbortSignal.timeout(30000)
+});
+console.log('IndexNow HTTP '+result.status+' for '+urls.length+' public URLs');
+if(![200,202].includes(result.status))throw Error('IndexNow rejected submission: '+result.status+' '+(await result.text()).slice(0,300));
+if(result.status===202)console.log('Key validation pending; not proof of indexing.');
