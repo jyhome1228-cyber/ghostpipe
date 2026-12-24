@@ -4,6 +4,15 @@ on:
     branches: [main]
     paths:
       - 'sitemap.xml'
+      - 'robots.txt'
+      - 'llms.txt'
+      - 'index.html'
+      - 'faq/index.html'
+      - 'about/index.html'
+      - 'contact/index.html'
+      - 'price/index.html'
+      - 'service/**'
+      - 'tips/**'
       - 'area/index.html'
       - 'caa6732ce02bf34ebb9b3874775d1a76.txt'
       - 'scripts/indexnow.mjs'
