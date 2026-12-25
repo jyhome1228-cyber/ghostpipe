@@ -13,7 +13,10 @@ on:
       - 'price/index.html'
       - 'service/**'
       - 'tips/**'
-      - 'area/index.html'
+      - 'area/**'
+      - 'case/**'
+      - 'data/areas.json'
+      - 'assets/area.js'
       - 'caa6732ce02bf34ebb9b3874775d1a76.txt'
       - 'scripts/indexnow.mjs'
       - '.github/workflows/indexnow.yml'
@@ -33,4 +36,7 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/indexnow.mjs --test
-      - run: node scripts/indexnow.mjs
+      - id: submit
+        run: node scripts/indexnow.mjs
+      - name: IndexNow HTTP ${{ steps.submit.outputs.status }} for ${{ steps.submit.outputs.count }} URLs
+        run: echo "Submission accepted"

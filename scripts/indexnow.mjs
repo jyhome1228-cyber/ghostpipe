@@ -51,3 +51,6 @@ const result=await fetch('https://api.indexnow.org/indexnow',{
 console.log('IndexNow HTTP '+result.status+' for '+urls.length+' public URLs');
 if(![200,202].includes(result.status))throw Error('IndexNow rejected submission: '+result.status+' '+(await result.text()).slice(0,300));
 if(result.status===202)console.log('Key validation pending; not proof of indexing.');
+
+if(process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'status='+result.status+'\ncount='+urls.length+'\n');
+if(process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, 'IndexNow HTTP '+result.status+' · '+urls.length+' URLs · '+new Date().toISOString()+'\n');

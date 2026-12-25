@@ -21,7 +21,8 @@
         "오곡동",
         "오쇠동",
         "외발산동",
-        "화곡동"
+        "화곡동",
+        "우장산동"
       ],
       "neighborhoodAliases": [
         "등촌1동",
@@ -45,7 +46,12 @@
       ],
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 4
+      "archivedCaseCount": 4,
+      "caseNeighborhoods": [
+        "등촌동",
+        "우장산동",
+        "화곡동"
+      ]
     },
     {
       "region": "서울",
@@ -55,7 +61,24 @@
       "path": "area/seoul/guro/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 4
+      "archivedCaseCount": 4,
+      "neighborhoods": [
+        "가리봉동",
+        "개봉동",
+        "고척동",
+        "구로동",
+        "궁동",
+        "신도림동",
+        "오류동",
+        "온수동",
+        "천왕동",
+        "항동",
+        "수궁동"
+      ],
+      "caseNeighborhoods": [
+        "개봉동",
+        "오류동"
+      ]
     },
     {
       "region": "서울",
@@ -65,7 +88,23 @@
       "path": "area/seoul/gangdong/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 3
+      "archivedCaseCount": 3,
+      "neighborhoods": [
+        "강일동",
+        "고덕동",
+        "길동",
+        "둔촌동",
+        "명일동",
+        "상일동",
+        "성내동",
+        "암사동",
+        "천호동"
+      ],
+      "caseNeighborhoods": [
+        "강일동",
+        "천호동",
+        "고덕동"
+      ]
     },
     {
       "region": "서울",
@@ -75,7 +114,23 @@
       "path": "area/seoul/gangbuk/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 3
+      "archivedCaseCount": 3,
+      "neighborhoods": [
+        "미아동",
+        "번동",
+        "수유동",
+        "우이동",
+        "삼양동",
+        "송중동",
+        "송천동",
+        "삼각산동",
+        "인수동"
+      ],
+      "caseNeighborhoods": [
+        "미아동",
+        "수유동",
+        "우이동"
+      ]
     },
     {
       "region": "서울",
@@ -85,7 +140,35 @@
       "path": "area/seoul/gwanak/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 2
+      "archivedCaseCount": 2,
+      "neighborhoods": [
+        "남현동",
+        "봉천동",
+        "신림동",
+        "보라매동",
+        "청림동",
+        "성현동",
+        "행운동",
+        "낙성대동",
+        "청룡동",
+        "은천동",
+        "중앙동",
+        "인헌동",
+        "서원동",
+        "신원동",
+        "서림동",
+        "신사동",
+        "난향동",
+        "조원동",
+        "대학동",
+        "삼성동",
+        "미성동",
+        "난곡동"
+      ],
+      "caseNeighborhoods": [
+        "봉천동",
+        "조원동"
+      ]
     },
     {
       "region": "서울",
@@ -95,7 +178,27 @@
       "path": "area/seoul/seongbuk/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 2
+      "archivedCaseCount": 2,
+      "neighborhoods": [
+        "성북동",
+        "삼선동",
+        "동선동",
+        "돈암동",
+        "안암동",
+        "보문동",
+        "정릉동",
+        "길음동",
+        "종암동",
+        "월곡동",
+        "상월곡동",
+        "하월곡동",
+        "장위동",
+        "석관동"
+      ],
+      "caseNeighborhoods": [
+        "길음동",
+        "정릉동"
+      ]
     },
     {
       "region": "경기",
@@ -105,7 +208,45 @@
       "path": "area/gyeonggi/bucheon/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 12
+      "archivedCaseCount": 12,
+      "neighborhoods": [
+        "심곡동",
+        "원미동",
+        "소사동",
+        "역곡동",
+        "춘의동",
+        "도당동",
+        "약대동",
+        "중동",
+        "상동",
+        "소사본동",
+        "심곡본동",
+        "범박동",
+        "괴안동",
+        "송내동",
+        "옥길동",
+        "계수동",
+        "오정동",
+        "원종동",
+        "삼정동",
+        "내동",
+        "여월동",
+        "작동",
+        "고강동",
+        "대장동",
+        "신흥동"
+      ],
+      "caseNeighborhoods": [
+        "소사본동",
+        "심곡동",
+        "원종동",
+        "범박동",
+        "고강동",
+        "신흥동",
+        "역곡동",
+        "중동",
+        "춘의동"
+      ]
     },
     {
       "region": "경기",
@@ -115,7 +256,52 @@
       "path": "area/gyeonggi/paju/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 8
+      "archivedCaseCount": 8,
+      "neighborhoods": [
+        "문산읍",
+        "파주읍",
+        "법원읍",
+        "조리읍",
+        "월롱면",
+        "탄현면",
+        "광탄면",
+        "파평면",
+        "적성면",
+        "군내면",
+        "장단면",
+        "진동면",
+        "진서면",
+        "금촌동",
+        "아동동",
+        "야동동",
+        "검산동",
+        "맥금동",
+        "교하동",
+        "야당동",
+        "다율동",
+        "오도동",
+        "상지석동",
+        "산남동",
+        "동패동",
+        "당하동",
+        "문발동",
+        "송촌동",
+        "목동동",
+        "하지석동",
+        "서패동",
+        "와동동",
+        "연다산동",
+        "신촌동",
+        "운정"
+      ],
+      "caseNeighborhoods": [
+        "와동동",
+        "목동동",
+        "운정",
+        "동패동",
+        "금촌동",
+        "야당동"
+      ]
     },
     {
       "region": "경기",
@@ -125,7 +311,40 @@
       "path": "area/gyeonggi/ilsan/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 6
+      "archivedCaseCount": 6,
+      "neighborhoods": [
+        "식사동",
+        "중산동",
+        "정발산동",
+        "풍동",
+        "산황동",
+        "백석동",
+        "마두동",
+        "장항동",
+        "설문동",
+        "지영동",
+        "문봉동",
+        "성석동",
+        "사리현동",
+        "일산동",
+        "탄현동",
+        "주엽동",
+        "대화동",
+        "덕이동",
+        "가좌동",
+        "법곳동",
+        "구산동",
+        "송포동",
+        "송산동"
+      ],
+      "caseNeighborhoods": [
+        "식사동",
+        "마두동",
+        "대화동",
+        "주엽동",
+        "송포동",
+        "백석동"
+      ]
     },
     {
       "region": "경기",
@@ -135,7 +354,24 @@
       "path": "area/gyeonggi/gwangmyeong/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 6
+      "archivedCaseCount": 6,
+      "neighborhoods": [
+        "광명동",
+        "철산동",
+        "하안동",
+        "소하동",
+        "일직동",
+        "노온사동",
+        "가학동",
+        "옥길동",
+        "학온동"
+      ],
+      "caseNeighborhoods": [
+        "소하동",
+        "철산동",
+        "광명동",
+        "하안동"
+      ]
     },
     {
       "region": "경기",
@@ -145,7 +381,30 @@
       "path": "area/gyeonggi/gimpo/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 5
+      "archivedCaseCount": 5,
+      "neighborhoods": [
+        "통진읍",
+        "고촌읍",
+        "양촌읍",
+        "대곶면",
+        "월곶면",
+        "하성면",
+        "북변동",
+        "걸포동",
+        "감정동",
+        "사우동",
+        "풍무동",
+        "장기동",
+        "운양동",
+        "구래동",
+        "마산동"
+      ],
+      "caseNeighborhoods": [
+        "구래동",
+        "사우동",
+        "장기동",
+        "운양동"
+      ]
     },
     {
       "region": "경기",
@@ -155,7 +414,39 @@
       "path": "area/gyeonggi/hanam/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 4
+      "archivedCaseCount": 4,
+      "neighborhoods": [
+        "천현동",
+        "하산곡동",
+        "상산곡동",
+        "배알미동",
+        "창우동",
+        "신장동",
+        "당정동",
+        "덕풍동",
+        "망월동",
+        "풍산동",
+        "미사동",
+        "선동",
+        "감북동",
+        "감일동",
+        "감이동",
+        "학암동",
+        "교산동",
+        "춘궁동",
+        "하사창동",
+        "상사창동",
+        "항동",
+        "초일동",
+        "초이동",
+        "광암동",
+        "위례동"
+      ],
+      "caseNeighborhoods": [
+        "망월동",
+        "미사동",
+        "덕풍동"
+      ]
     },
     {
       "region": "인천",
@@ -165,7 +456,39 @@
       "path": "area/incheon/incheon/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 7
+      "archivedCaseCount": 3,
+      "neighborhoods": [
+        "부평동",
+        "산곡동",
+        "청천동",
+        "갈산동",
+        "부개동",
+        "일신동",
+        "십정동",
+        "삼산동",
+        "청라동",
+        "가정동",
+        "가좌동",
+        "연희동",
+        "석남동",
+        "검암동",
+        "송도동",
+        "연수동",
+        "동춘동",
+        "옥련동",
+        "선학동",
+        "청학동",
+        "운서동",
+        "중산동",
+        "운남동",
+        "송림동",
+        "동인천동"
+      ],
+      "caseNeighborhoods": [
+        "부평동",
+        "청라동",
+        "산곡동"
+      ]
     },
     {
       "region": "인천",
@@ -174,8 +497,24 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/incheon/ganghwa/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "강화읍",
+        "선원면",
+        "불은면",
+        "길상면",
+        "화도면",
+        "양도면",
+        "내가면",
+        "하점면",
+        "양사면",
+        "송해면",
+        "교동면",
+        "삼산면",
+        "서도면"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "인천",
@@ -184,8 +523,22 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/incheon/geomdan/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "검단동",
+        "왕길동",
+        "마전동",
+        "금곡동",
+        "오류동",
+        "대곡동",
+        "불로동",
+        "당하동",
+        "원당동",
+        "백석동",
+        "아라동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "인천",
@@ -194,8 +547,35 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/incheon/gyeyang/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "계산동",
+        "작전동",
+        "효성동",
+        "서운동",
+        "임학동",
+        "용종동",
+        "병방동",
+        "방축동",
+        "박촌동",
+        "동양동",
+        "귤현동",
+        "상야동",
+        "하야동",
+        "평동",
+        "노오지동",
+        "선주지동",
+        "이화동",
+        "오류동",
+        "갈현동",
+        "둑실동",
+        "목상동",
+        "다남동",
+        "장기동",
+        "계양동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "인천",
@@ -205,7 +585,24 @@
       "path": "area/incheon/namdong/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 3
+      "archivedCaseCount": 3,
+      "neighborhoods": [
+        "구월동",
+        "간석동",
+        "만수동",
+        "장수동",
+        "서창동",
+        "운연동",
+        "남촌동",
+        "수산동",
+        "도림동",
+        "논현동",
+        "고잔동"
+      ],
+      "caseNeighborhoods": [
+        "논현동",
+        "구월동"
+      ]
     },
     {
       "region": "인천",
@@ -215,7 +612,19 @@
       "path": "area/incheon/michuhol/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 1
+      "archivedCaseCount": 1,
+      "neighborhoods": [
+        "숭의동",
+        "용현동",
+        "학익동",
+        "도화동",
+        "주안동",
+        "관교동",
+        "문학동"
+      ],
+      "caseNeighborhoods": [
+        "주안동"
+      ]
     },
     {
       "region": "경남",
@@ -224,8 +633,33 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gyeongnam/geoje/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "일운면",
+        "동부면",
+        "남부면",
+        "거제면",
+        "둔덕면",
+        "사등면",
+        "연초면",
+        "하청면",
+        "장목면",
+        "장승포동",
+        "능포동",
+        "아주동",
+        "옥포동",
+        "장평동",
+        "고현동",
+        "상문동",
+        "수양동",
+        "상동동",
+        "문동동",
+        "양정동",
+        "수월동",
+        "덕포동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "경남",
@@ -234,8 +668,21 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gyeongnam/namhae/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "남해읍",
+        "이동면",
+        "상주면",
+        "삼동면",
+        "미조면",
+        "남면",
+        "서면",
+        "고현면",
+        "설천면",
+        "창선면"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "경남",
@@ -244,8 +691,28 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gyeongnam/sacheon/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "사천읍",
+        "정동면",
+        "사남면",
+        "용현면",
+        "축동면",
+        "곤양면",
+        "곤명면",
+        "서포면",
+        "동서동",
+        "선구동",
+        "동서금동",
+        "벌용동",
+        "향촌동",
+        "남양동",
+        "벌리동",
+        "동금동",
+        "용강동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "경남",
@@ -255,7 +722,46 @@
       "path": "area/gyeongnam/jinju/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 1
+      "archivedCaseCount": 1,
+      "neighborhoods": [
+        "문산읍",
+        "내동면",
+        "정촌면",
+        "금곡면",
+        "진성면",
+        "일반성면",
+        "이반성면",
+        "사봉면",
+        "지수면",
+        "대곡면",
+        "금산면",
+        "집현면",
+        "미천면",
+        "명석면",
+        "대평면",
+        "수곡면",
+        "천전동",
+        "성북동",
+        "중앙동",
+        "상봉동",
+        "상대동",
+        "하대동",
+        "상평동",
+        "초장동",
+        "평거동",
+        "신안동",
+        "이현동",
+        "판문동",
+        "가호동",
+        "충무공동",
+        "가좌동",
+        "호탄동",
+        "칠암동",
+        "주약동"
+      ],
+      "caseNeighborhoods": [
+        "가좌동"
+      ]
     },
     {
       "region": "경남",
@@ -264,8 +770,28 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gyeongnam/masanhappo/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "구산면",
+        "진동면",
+        "진북면",
+        "진전면",
+        "현동",
+        "가포동",
+        "월영동",
+        "문화동",
+        "반월중앙동",
+        "완월동",
+        "자산동",
+        "교방동",
+        "오동동",
+        "합포동",
+        "산호동",
+        "해운동",
+        "월남동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "경남",
@@ -274,8 +800,19 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gyeongnam/masanhoewon/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "내서읍",
+        "회원동",
+        "석전동",
+        "회성동",
+        "양덕동",
+        "합성동",
+        "구암동",
+        "봉암동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -284,8 +821,35 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gwangju-jeonnam/gwangsan/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "송정동",
+        "도산동",
+        "신흥동",
+        "어룡동",
+        "우산동",
+        "월곡동",
+        "비아동",
+        "첨단동",
+        "신가동",
+        "운남동",
+        "수완동",
+        "하남동",
+        "임곡동",
+        "동곡동",
+        "평동",
+        "삼도동",
+        "본량동",
+        "신창동",
+        "장덕동",
+        "쌍암동",
+        "월계동",
+        "산월동",
+        "소촌동",
+        "선암동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -295,7 +859,24 @@
       "path": "area/gwangju-jeonnam/gwangyang/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 1
+      "archivedCaseCount": 1,
+      "neighborhoods": [
+        "광양읍",
+        "봉강면",
+        "옥룡면",
+        "옥곡면",
+        "진상면",
+        "진월면",
+        "다압면",
+        "골약동",
+        "중마동",
+        "광영동",
+        "태인동",
+        "금호동",
+        "중동",
+        "마동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -305,7 +886,30 @@
       "path": "area/gwangju-jeonnam/naju/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 1
+      "archivedCaseCount": 1,
+      "neighborhoods": [
+        "남평읍",
+        "세지면",
+        "왕곡면",
+        "반남면",
+        "공산면",
+        "동강면",
+        "다시면",
+        "문평면",
+        "노안면",
+        "금천면",
+        "산포면",
+        "다도면",
+        "봉황면",
+        "송월동",
+        "영강동",
+        "금남동",
+        "성북동",
+        "영산동",
+        "이창동",
+        "빛가람동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -314,8 +918,25 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gwangju-jeonnam/namgu/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "양림동",
+        "방림동",
+        "봉선동",
+        "사직동",
+        "월산동",
+        "백운동",
+        "주월동",
+        "진월동",
+        "효덕동",
+        "송암동",
+        "대촌동",
+        "노대동",
+        "행암동",
+        "임암동"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -325,7 +946,22 @@
       "path": "area/gwangju-jeonnam/damyang/",
       "consultationConfirmed": true,
       "searchIndexStatus": "index-enabled-case-backed",
-      "archivedCaseCount": 1
+      "archivedCaseCount": 1,
+      "neighborhoods": [
+        "담양읍",
+        "봉산면",
+        "고서면",
+        "가사문학면",
+        "창평면",
+        "대덕면",
+        "무정면",
+        "금성면",
+        "용면",
+        "월산면",
+        "수북면",
+        "대전면"
+      ],
+      "caseNeighborhoods": []
     },
     {
       "region": "전남광주통합특별시",
@@ -334,8 +970,23 @@
       "source": "2026-12-12 user supplied existing site screenshot; listing verified, live dispatch not independently verified",
       "path": "area/gwangju-jeonnam/donggu/",
       "consultationConfirmed": true,
-      "searchIndexStatus": "hold-no-local-case",
-      "archivedCaseCount": 0
+      "searchIndexStatus": "index-enabled-consultation",
+      "archivedCaseCount": 0,
+      "neighborhoods": [
+        "충장동",
+        "동명동",
+        "계림동",
+        "산수동",
+        "지산동",
+        "서남동",
+        "학동",
+        "학운동",
+        "지원동",
+        "소태동",
+        "용산동",
+        "운림동"
+      ],
+      "caseNeighborhoods": []
     }
   ],
   "reportedTotals": [
